@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="NES">
+<rect width="128" height="128" rx="24" fill="#7a1f2b"/><rect x="20" y="40" width="88" height="52" rx="10" fill="#e9e4dc"/>
+<rect x="32" y="56" width="22" height="8" rx="2" fill="#7a1f2b"/><rect x="39" y="49" width="8" height="22" rx="2" fill="#7a1f2b"/>
+<circle cx="84" cy="66" r="7" fill="#7a1f2b"/><circle cx="98" cy="58" r="7" fill="#7a1f2b"/>
+<text x="64" y="114" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#e9e4dc" text-anchor="middle">NES</text></svg>

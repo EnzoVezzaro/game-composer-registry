@@ -1,0 +1,1525 @@
+{
+  "schemaVersion": 1,
+  "name": "game-composer-registry",
+  "version": "1.0.0",
+  "kinds": [
+    "template",
+    "console",
+    "game",
+    "controller"
+  ],
+  "policy": "Only freely redistributable homebrew games. No commercial ROMs, BIOS, firmware or box art.",
+  "entries": [
+    {
+      "kind": "template",
+      "id": "01-nes-url-homebrew",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "NES URL homebrew",
+      "description": "NES 8-Bit Table Tennis from a pinned URL. The default starter.",
+      "consoles": [
+        "nes"
+      ],
+      "tags": [
+        "starter",
+        "url-source"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "jsnes-nes"
+        ],
+        "games": [
+          "8bit-table-tennis"
+        ],
+        "controllers": [
+          "nes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/01-nes-url-homebrew/gamecomposer.yml",
+        "size": 1353,
+        "sha256": "113a0cfdff147735dde49d2c5fbd5373fb6096d5e634440d7e9c810005a1c7c0"
+      },
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "8-Bit Table Tennis",
+          "bundled": false,
+          "url": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes",
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+          "size": 40976,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "JSNES 2.1.0",
+          "bundled": false,
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "license": "Apache-2.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/01-nes-url-homebrew/README.md",
+          "size": 306,
+          "sha256": "37c2b8be5a987fe4b7303ca7d6af0d43d1e0bc37a1672b538d5e5e2116d39b48"
+        },
+        {
+          "path": "templates/01-nes-url-homebrew/gamecomposer.yml",
+          "size": 1353,
+          "sha256": "113a0cfdff147735dde49d2c5fbd5373fb6096d5e634440d7e9c810005a1c7c0"
+        },
+        {
+          "path": "templates/01-nes-url-homebrew/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/01-nes-url-homebrew/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/01-nes-url-homebrew/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/01-nes-url-homebrew/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/01-nes-url-homebrew/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        }
+      ],
+      "size": 184457,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "02-nes-local-homebrew",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "NES local homebrew",
+      "description": "Same NES game bundled as a local asset; runs offline.",
+      "consoles": [
+        "nes"
+      ],
+      "tags": [
+        "offline",
+        "local-asset"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "jsnes-nes"
+        ],
+        "games": [
+          "8bit-table-tennis"
+        ],
+        "controllers": [
+          "nes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/02-nes-local-homebrew/gamecomposer.yml",
+        "size": 1191,
+        "sha256": "8b05a6cb0541e7a61f16f55fc69e6b82f5a363c88a36df9666dd34e21a6e124e"
+      },
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "8-Bit Table Tennis",
+          "target": "assets/table_tennis_v1.0.nes",
+          "bundled": true,
+          "path": "templates/02-nes-local-homebrew/assets/table_tennis_v1.0.nes",
+          "size": 40976,
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+          "license": "MIT",
+          "sourceUrl": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes"
+        },
+        {
+          "kind": "emulator",
+          "title": "JSNES 2.1.0",
+          "bundled": false,
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "license": "Apache-2.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/02-nes-local-homebrew/README.md",
+          "size": 320,
+          "sha256": "1036eebd1f4caed52626c24258482ba7a37cfd9eafefbaf6ae655b9c61f60d10"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/assets/table_tennis_v1.0.nes",
+          "size": 40976,
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/gamecomposer.yml",
+          "size": 1191,
+          "sha256": "8b05a6cb0541e7a61f16f55fc69e6b82f5a363c88a36df9666dd34e21a6e124e"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/02-nes-local-homebrew/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        }
+      ],
+      "size": 184309,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "03-nes-keyboard-first",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "NES keyboard first",
+      "description": "No gamepads, minimal controls, small footprint.",
+      "consoles": [
+        "nes"
+      ],
+      "tags": [
+        "keyboard",
+        "small"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "jsnes-nes"
+        ],
+        "games": [
+          "8bit-table-tennis"
+        ],
+        "controllers": [
+          "keyboard"
+        ]
+      },
+      "manifest": {
+        "path": "templates/03-nes-keyboard-first/gamecomposer.yml",
+        "size": 1336,
+        "sha256": "2bd244f49c4ab939af44e2f953ce2a3e96ba3fda7799021fcb1a3d34e5682cc8"
+      },
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "8-Bit Table Tennis",
+          "bundled": false,
+          "url": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes",
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+          "size": 40976,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "JSNES 2.1.0",
+          "bundled": false,
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "license": "Apache-2.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/03-nes-keyboard-first/README.md",
+          "size": 297,
+          "sha256": "a6b9c646262422daeaf1fe3dcd6f39b5191fb160329a27814253d12eead82ff6"
+        },
+        {
+          "path": "templates/03-nes-keyboard-first/gamecomposer.yml",
+          "size": 1336,
+          "sha256": "2bd244f49c4ab939af44e2f953ce2a3e96ba3fda7799021fcb1a3d34e5682cc8"
+        },
+        {
+          "path": "templates/03-nes-keyboard-first/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/03-nes-keyboard-first/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/03-nes-keyboard-first/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/03-nes-keyboard-first/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/03-nes-keyboard-first/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        }
+      ],
+      "size": 184431,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "04-nes-resource-boost",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "NES resource boost",
+      "description": "More CPU and memory, restart on failure, longer stop grace.",
+      "consoles": [
+        "nes"
+      ],
+      "tags": [
+        "resources"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "jsnes-nes"
+        ],
+        "games": [
+          "8bit-table-tennis"
+        ],
+        "controllers": [
+          "nes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/04-nes-resource-boost/gamecomposer.yml",
+        "size": 1361,
+        "sha256": "7adf68906866c07f80762d10178ea88fc203b587946ba3a797322bd2612d0085"
+      },
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "8-Bit Table Tennis",
+          "bundled": false,
+          "url": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes",
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+          "size": 40976,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "JSNES 2.1.0",
+          "bundled": false,
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "license": "Apache-2.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/04-nes-resource-boost/README.md",
+          "size": 295,
+          "sha256": "5a1099bd030f32b48b25880df6c81ce163b81125c3b7105559ce9292e0963b70"
+        },
+        {
+          "path": "templates/04-nes-resource-boost/gamecomposer.yml",
+          "size": 1361,
+          "sha256": "7adf68906866c07f80762d10178ea88fc203b587946ba3a797322bd2612d0085"
+        },
+        {
+          "path": "templates/04-nes-resource-boost/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/04-nes-resource-boost/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/04-nes-resource-boost/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/04-nes-resource-boost/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/04-nes-resource-boost/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        }
+      ],
+      "size": 184454,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "05-nes-no-network",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "NES no network",
+      "description": "Fully isolated network mode with a local asset.",
+      "consoles": [
+        "nes"
+      ],
+      "tags": [
+        "offline",
+        "isolated"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "jsnes-nes"
+        ],
+        "games": [
+          "8bit-table-tennis"
+        ],
+        "controllers": [
+          "nes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/05-nes-no-network/gamecomposer.yml",
+        "size": 1185,
+        "sha256": "d7aeacf2c5f89bb6b53ca01d47b0dea332d8157d496d7f38f1634cebc3bc007b"
+      },
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "8-Bit Table Tennis",
+          "target": "assets/table_tennis_v1.0.nes",
+          "bundled": true,
+          "path": "templates/05-nes-no-network/assets/table_tennis_v1.0.nes",
+          "size": 40976,
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+          "license": "MIT",
+          "sourceUrl": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes"
+        },
+        {
+          "kind": "emulator",
+          "title": "JSNES 2.1.0",
+          "bundled": false,
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "license": "Apache-2.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/05-nes-no-network/README.md",
+          "size": 280,
+          "sha256": "57972d163f813cfb120464fc23500af006e70c8e550b652d4fb315a13d749276"
+        },
+        {
+          "path": "templates/05-nes-no-network/assets/table_tennis_v1.0.nes",
+          "size": 40976,
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3"
+        },
+        {
+          "path": "templates/05-nes-no-network/gamecomposer.yml",
+          "size": 1185,
+          "sha256": "d7aeacf2c5f89bb6b53ca01d47b0dea332d8157d496d7f38f1634cebc3bc007b"
+        },
+        {
+          "path": "templates/05-nes-no-network/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/05-nes-no-network/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/05-nes-no-network/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/05-nes-no-network/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/05-nes-no-network/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        }
+      ],
+      "size": 184263,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "06-snes-url-homebrew",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "SNES URL homebrew",
+      "description": "SNES Pocket Bugs via EmulatorJS 4.2.3 from a pinned URL.",
+      "consoles": [
+        "snes"
+      ],
+      "tags": [
+        "starter",
+        "url-source"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "emulatorjs-snes"
+        ],
+        "games": [
+          "pocket-bugs"
+        ],
+        "controllers": [
+          "snes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/06-snes-url-homebrew/gamecomposer.yml",
+        "size": 1425,
+        "sha256": "4e9f8f55d9cafbbe227dcade2383d5d2da71b8d4b5ae895f75a5c870b350db19"
+      },
+      "icon": {
+        "path": "consoles/emulatorjs-snes/icon.svg",
+        "size": 582,
+        "sha256": "a7bccafaa244f25294a1acdef7bcb4c3db2f6cbf800b433baf6ecb13b78a3625"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "Pocket Bugs",
+          "bundled": false,
+          "url": "https://raw.githubusercontent.com/eoinjordan/snes-studio/6582d92d990ab91bed24064a431c757c576b16f4/web/public/roms/pocket-bugs.sfc",
+          "sha256": "f1e3c67382b2de3a4dc25fffe0f026085977b0ab4169d9b5181b93674a69efad",
+          "size": 262144,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "EmulatorJS 4.2.3 loader",
+          "bundled": false,
+          "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+          "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+          "license": "GPL-3.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/06-snes-url-homebrew/README.md",
+          "size": 300,
+          "sha256": "9e352635cc167d4845170709ee0800a2cf502d00f4b73917819e255feb181021"
+        },
+        {
+          "path": "templates/06-snes-url-homebrew/gamecomposer.yml",
+          "size": 1425,
+          "sha256": "4e9f8f55d9cafbbe227dcade2383d5d2da71b8d4b5ae895f75a5c870b350db19"
+        },
+        {
+          "path": "templates/06-snes-url-homebrew/image/Dockerfile",
+          "size": 147,
+          "sha256": "ab952362f197a531f6bfd0d384796854347dbde9239e8b0e1f8ad353f94d7511"
+        },
+        {
+          "path": "templates/06-snes-url-homebrew/image/player.html",
+          "size": 2457,
+          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+        },
+        {
+          "path": "templates/06-snes-url-homebrew/image/serve.py",
+          "size": 2022,
+          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+        }
+      ],
+      "size": 268495,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "07-snes-local-homebrew",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "SNES local homebrew",
+      "description": "Pocket Bugs as a local asset; fetched from upstream and digest verified at create time.",
+      "consoles": [
+        "snes"
+      ],
+      "tags": [
+        "local-asset"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "emulatorjs-snes"
+        ],
+        "games": [
+          "pocket-bugs"
+        ],
+        "controllers": [
+          "snes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/07-snes-local-homebrew/gamecomposer.yml",
+        "size": 1216,
+        "sha256": "f24f92c81c8291e20cb1d33388a1e81f98585263f3cf2056c3b1c7b650193d69"
+      },
+      "icon": {
+        "path": "consoles/emulatorjs-snes/icon.svg",
+        "size": 582,
+        "sha256": "a7bccafaa244f25294a1acdef7bcb4c3db2f6cbf800b433baf6ecb13b78a3625"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "Pocket Bugs",
+          "target": "assets/pocket-bugs.sfc",
+          "bundled": false,
+          "url": "https://raw.githubusercontent.com/eoinjordan/snes-studio/6582d92d990ab91bed24064a431c757c576b16f4/web/public/roms/pocket-bugs.sfc",
+          "size": 262144,
+          "sha256": "f1e3c67382b2de3a4dc25fffe0f026085977b0ab4169d9b5181b93674a69efad",
+          "license": "MIT",
+          "sourceUrl": "https://github.com/eoinjordan/snes-studio"
+        },
+        {
+          "kind": "emulator",
+          "title": "EmulatorJS 4.2.3 loader",
+          "bundled": false,
+          "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+          "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+          "license": "GPL-3.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/07-snes-local-homebrew/README.md",
+          "size": 331,
+          "sha256": "3fdfe0be8f59e5c752199e1ea201cbb624e873beb92286571009312fa9aab217"
+        },
+        {
+          "path": "templates/07-snes-local-homebrew/gamecomposer.yml",
+          "size": 1216,
+          "sha256": "f24f92c81c8291e20cb1d33388a1e81f98585263f3cf2056c3b1c7b650193d69"
+        },
+        {
+          "path": "templates/07-snes-local-homebrew/image/Dockerfile",
+          "size": 147,
+          "sha256": "ab952362f197a531f6bfd0d384796854347dbde9239e8b0e1f8ad353f94d7511"
+        },
+        {
+          "path": "templates/07-snes-local-homebrew/image/player.html",
+          "size": 2457,
+          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+        },
+        {
+          "path": "templates/07-snes-local-homebrew/image/serve.py",
+          "size": 2022,
+          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+        }
+      ],
+      "size": 268317,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "08-snes-six-button",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "SNES six button",
+      "description": "Two gamepads and full six-button SNES mapping.",
+      "consoles": [
+        "snes"
+      ],
+      "tags": [
+        "multiplayer",
+        "six-button"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "emulatorjs-snes"
+        ],
+        "games": [
+          "pocket-bugs"
+        ],
+        "controllers": [
+          "snes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/08-snes-six-button/gamecomposer.yml",
+        "size": 1430,
+        "sha256": "c2004b7008b4611ef574aabe146e7b282fd3d9f47bcb64db7fdc8640ad858f43"
+      },
+      "icon": {
+        "path": "consoles/emulatorjs-snes/icon.svg",
+        "size": 582,
+        "sha256": "a7bccafaa244f25294a1acdef7bcb4c3db2f6cbf800b433baf6ecb13b78a3625"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "Pocket Bugs",
+          "bundled": false,
+          "url": "https://raw.githubusercontent.com/eoinjordan/snes-studio/6582d92d990ab91bed24064a431c757c576b16f4/web/public/roms/pocket-bugs.sfc",
+          "sha256": "f1e3c67382b2de3a4dc25fffe0f026085977b0ab4169d9b5181b93674a69efad",
+          "size": 262144,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "EmulatorJS 4.2.3 loader",
+          "bundled": false,
+          "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+          "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+          "license": "GPL-3.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/08-snes-six-button/README.md",
+          "size": 277,
+          "sha256": "57e1c6b1251a8792df6f0771959c4ebda096f69cc77eb3810a55aefa33a67ba9"
+        },
+        {
+          "path": "templates/08-snes-six-button/gamecomposer.yml",
+          "size": 1430,
+          "sha256": "c2004b7008b4611ef574aabe146e7b282fd3d9f47bcb64db7fdc8640ad858f43"
+        },
+        {
+          "path": "templates/08-snes-six-button/image/Dockerfile",
+          "size": 147,
+          "sha256": "ab952362f197a531f6bfd0d384796854347dbde9239e8b0e1f8ad353f94d7511"
+        },
+        {
+          "path": "templates/08-snes-six-button/image/player.html",
+          "size": 2457,
+          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+        },
+        {
+          "path": "templates/08-snes-six-button/image/serve.py",
+          "size": 2022,
+          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+        }
+      ],
+      "size": 268477,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "09-snes-audio-off",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "SNES audio off",
+      "description": "Browser video with audio disabled.",
+      "consoles": [
+        "snes"
+      ],
+      "tags": [
+        "quiet"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "emulatorjs-snes"
+        ],
+        "games": [
+          "pocket-bugs"
+        ],
+        "controllers": [
+          "snes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/09-snes-audio-off/gamecomposer.yml",
+        "size": 1413,
+        "sha256": "45535f071b17c255bd45fe48977054a26d8aa75d38403f4ed20108f4520c90f2"
+      },
+      "icon": {
+        "path": "consoles/emulatorjs-snes/icon.svg",
+        "size": 582,
+        "sha256": "a7bccafaa244f25294a1acdef7bcb4c3db2f6cbf800b433baf6ecb13b78a3625"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "Pocket Bugs",
+          "bundled": false,
+          "url": "https://raw.githubusercontent.com/eoinjordan/snes-studio/6582d92d990ab91bed24064a431c757c576b16f4/web/public/roms/pocket-bugs.sfc",
+          "sha256": "f1e3c67382b2de3a4dc25fffe0f026085977b0ab4169d9b5181b93674a69efad",
+          "size": 262144,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "EmulatorJS 4.2.3 loader",
+          "bundled": false,
+          "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+          "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+          "license": "GPL-3.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/09-snes-audio-off/README.md",
+          "size": 290,
+          "sha256": "3137b0a950538f5d4bdb91c39fa9d47eb6cb661fb23cd266631b0867c2ae805a"
+        },
+        {
+          "path": "templates/09-snes-audio-off/gamecomposer.yml",
+          "size": 1413,
+          "sha256": "45535f071b17c255bd45fe48977054a26d8aa75d38403f4ed20108f4520c90f2"
+        },
+        {
+          "path": "templates/09-snes-audio-off/image/Dockerfile",
+          "size": 147,
+          "sha256": "ab952362f197a531f6bfd0d384796854347dbde9239e8b0e1f8ad353f94d7511"
+        },
+        {
+          "path": "templates/09-snes-audio-off/image/player.html",
+          "size": 2457,
+          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+        },
+        {
+          "path": "templates/09-snes-audio-off/image/serve.py",
+          "size": 2022,
+          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+        }
+      ],
+      "size": 268473,
+      "verified": true
+    },
+    {
+      "kind": "template",
+      "id": "10-console-duo",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "Console duo",
+      "description": "Two sandboxes in one manifest: NES then SNES, dependency ordered.",
+      "consoles": [
+        "nes",
+        "snes"
+      ],
+      "tags": [
+        "multi-service"
+      ],
+      "license": "MIT",
+      "uses": {
+        "consoles": [
+          "jsnes-nes",
+          "emulatorjs-snes"
+        ],
+        "games": [
+          "8bit-table-tennis",
+          "pocket-bugs"
+        ],
+        "controllers": [
+          "snes-pad"
+        ]
+      },
+      "manifest": {
+        "path": "templates/10-console-duo/gamecomposer.yml",
+        "size": 2699,
+        "sha256": "d680b1dadfc3bdaff12c26ca394b4c811ce317dcec117d306a9d20e41dd9e466"
+      },
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "assets": [
+        {
+          "kind": "game",
+          "title": "8-Bit Table Tennis",
+          "bundled": false,
+          "url": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes",
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+          "size": 40976,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "game",
+          "title": "Pocket Bugs",
+          "bundled": false,
+          "url": "https://raw.githubusercontent.com/eoinjordan/snes-studio/6582d92d990ab91bed24064a431c757c576b16f4/web/public/roms/pocket-bugs.sfc",
+          "sha256": "f1e3c67382b2de3a4dc25fffe0f026085977b0ab4169d9b5181b93674a69efad",
+          "size": 262144,
+          "license": "MIT",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "JSNES 2.1.0",
+          "bundled": false,
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "license": "Apache-2.0",
+          "fetchedAt": "run"
+        },
+        {
+          "kind": "emulator",
+          "title": "EmulatorJS 4.2.3 loader",
+          "bundled": false,
+          "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+          "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+          "license": "GPL-3.0",
+          "fetchedAt": "run"
+        }
+      ],
+      "files": [
+        {
+          "path": "templates/10-console-duo/README.md",
+          "size": 284,
+          "sha256": "07ebee5432b9cd6b254be7bc1810813b3912d662d75dbb39aa53865a1803fd53"
+        },
+        {
+          "path": "templates/10-console-duo/gamecomposer.yml",
+          "size": 2699,
+          "sha256": "d680b1dadfc3bdaff12c26ca394b4c811ce317dcec117d306a9d20e41dd9e466"
+        },
+        {
+          "path": "templates/10-console-duo/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/10-console-duo/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/10-console-duo/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/10-console-duo/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/10-console-duo/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        },
+        {
+          "path": "templates/10-console-duo/image-nes/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "templates/10-console-duo/image-nes/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "templates/10-console-duo/image-nes/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "templates/10-console-duo/image-nes/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "templates/10-console-duo/image-nes/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        },
+        {
+          "path": "templates/10-console-duo/image-snes/Dockerfile",
+          "size": 147,
+          "sha256": "ab952362f197a531f6bfd0d384796854347dbde9239e8b0e1f8ad353f94d7511"
+        },
+        {
+          "path": "templates/10-console-duo/image-snes/player.html",
+          "size": 2457,
+          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+        },
+        {
+          "path": "templates/10-console-duo/image-snes/serve.py",
+          "size": 2022,
+          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+        }
+      ],
+      "size": 594373,
+      "verified": true
+    },
+    {
+      "kind": "console",
+      "id": "jsnes-nes",
+      "version": "2.1.0",
+      "publisher": "Game Composer",
+      "name": "JSNES (NES)",
+      "description": "Browser NES emulator JSNES 2.1.0 served from a tiny Python player inside the sandbox.",
+      "platform": "nes",
+      "model": "NES-compatible",
+      "emulator": {
+        "name": "JSNES",
+        "version": "2.1.0",
+        "source": {
+          "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+          "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+          "maxBytes": 1048576
+        },
+        "license": "Apache-2.0",
+        "sourceUrl": "https://github.com/bfirsh/jsnes"
+      },
+      "license": "Apache-2.0",
+      "licenseFile": "licenses/jsnes-Apache-2.0.txt",
+      "supportedControls": [
+        "a",
+        "b",
+        "start",
+        "select",
+        "dpad"
+      ],
+      "tags": [
+        "nes",
+        "8-bit",
+        "browser"
+      ],
+      "icon": {
+        "path": "consoles/jsnes-nes/icon.svg",
+        "size": 580,
+        "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+      },
+      "buildContext": "consoles/jsnes-nes/image",
+      "manifest": {
+        "environment": {
+          "os": "linux",
+          "distribution": "alpine",
+          "build": "./image",
+          "command": [
+            "/usr/bin/env"
+          ],
+          "args": [],
+          "workingDir": "/gamecomposer",
+          "env": {}
+        },
+        "emulator": {
+          "source": {
+            "url": "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js",
+            "sha256": "84946f0dae4bcf3b2dfebe84ad3bfeb1dbcb413bd9b1a69e1f45910a95fd7b41",
+            "maxBytes": 1048576
+          },
+          "executable": "/usr/local/bin/python",
+          "args": [
+            "/opt/player/serve.py",
+            "{game}"
+          ]
+        },
+        "resources": {
+          "cpus": 1,
+          "memory": "256MiB"
+        },
+        "outputs": {
+          "video": "browser-local",
+          "audio": "browser-local",
+          "port": 8080
+        }
+      },
+      "files": [
+        {
+          "path": "consoles/jsnes-nes/icon.svg",
+          "size": 580,
+          "sha256": "36c65536e7c213516118f6d508ece740299785fa2870476f43dc5412941490a8"
+        },
+        {
+          "path": "consoles/jsnes-nes/image/Dockerfile",
+          "size": 161,
+          "sha256": "dee8e141eab66e517343d17808aa4c5484fd1739edf22355cc285538462c2f82"
+        },
+        {
+          "path": "consoles/jsnes-nes/image/JSNES-LICENSE",
+          "size": 10758,
+          "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+        },
+        {
+          "path": "consoles/jsnes-nes/image/jsnes.min.js",
+          "size": 125207,
+          "sha256": "574f7181c68a3e26fd60744a09e9a7b671d1bc5a6a19f191d7362f10cd76578e"
+        },
+        {
+          "path": "consoles/jsnes-nes/image/player.html",
+          "size": 3544,
+          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+        },
+        {
+          "path": "consoles/jsnes-nes/image/serve.py",
+          "size": 2152,
+          "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
+        }
+      ],
+      "size": 142402,
+      "verified": true
+    },
+    {
+      "kind": "console",
+      "id": "emulatorjs-snes",
+      "version": "4.2.3",
+      "publisher": "Game Composer",
+      "name": "EmulatorJS (SNES)",
+      "description": "EmulatorJS 4.2.3 SNES core loaded by the browser from the pinned EmulatorJS CDN.",
+      "platform": "snes",
+      "model": "SNES-compatible",
+      "emulator": {
+        "name": "EmulatorJS",
+        "version": "4.2.3",
+        "source": {
+          "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+          "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+          "maxBytes": 1048576
+        },
+        "license": "GPL-3.0",
+        "sourceUrl": "https://github.com/EmulatorJS/EmulatorJS"
+      },
+      "license": "GPL-3.0",
+      "licenseNote": "Emulator is fetched from the EmulatorJS CDN at run time; it is not redistributed here.",
+      "supportedControls": [
+        "a",
+        "b",
+        "x",
+        "y",
+        "l",
+        "r",
+        "start",
+        "select",
+        "dpad"
+      ],
+      "tags": [
+        "snes",
+        "16-bit",
+        "browser"
+      ],
+      "icon": {
+        "path": "consoles/emulatorjs-snes/icon.svg",
+        "size": 582,
+        "sha256": "a7bccafaa244f25294a1acdef7bcb4c3db2f6cbf800b433baf6ecb13b78a3625"
+      },
+      "buildContext": "consoles/emulatorjs-snes/image",
+      "manifest": {
+        "environment": {
+          "os": "linux",
+          "distribution": "alpine",
+          "build": "./image",
+          "command": [
+            "/usr/bin/env"
+          ],
+          "args": [],
+          "workingDir": "/gamecomposer",
+          "env": {}
+        },
+        "emulator": {
+          "source": {
+            "url": "https://cdn.emulatorjs.org/4.2.3/data/loader.js",
+            "sha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+            "maxBytes": 1048576
+          },
+          "executable": "/usr/local/bin/python",
+          "args": [
+            "/opt/player/serve.py",
+            "{game}"
+          ]
+        },
+        "resources": {
+          "cpus": 1,
+          "memory": "512MiB"
+        },
+        "outputs": {
+          "video": "browser-local",
+          "audio": "browser-local",
+          "port": 8084
+        }
+      },
+      "files": [
+        {
+          "path": "consoles/emulatorjs-snes/icon.svg",
+          "size": 582,
+          "sha256": "a7bccafaa244f25294a1acdef7bcb4c3db2f6cbf800b433baf6ecb13b78a3625"
+        },
+        {
+          "path": "consoles/emulatorjs-snes/image/Dockerfile",
+          "size": 147,
+          "sha256": "ab952362f197a531f6bfd0d384796854347dbde9239e8b0e1f8ad353f94d7511"
+        },
+        {
+          "path": "consoles/emulatorjs-snes/image/player.html",
+          "size": 2457,
+          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+        },
+        {
+          "path": "consoles/emulatorjs-snes/image/serve.py",
+          "size": 2022,
+          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+        }
+      ],
+      "size": 5208,
+      "verified": true
+    },
+    {
+      "kind": "game",
+      "id": "8bit-table-tennis",
+      "version": "1.0",
+      "publisher": "Michael Billington (mike42)",
+      "name": "8-Bit Table Tennis",
+      "description": "Two-player table tennis homebrew for the NES. Up/Down to move, A to serve.",
+      "platform": "nes",
+      "consoles": [
+        "jsnes-nes"
+      ],
+      "license": "MIT",
+      "licenseFile": "licenses/8bit-table-tennis-MIT.txt",
+      "sourceUrl": "https://github.com/mike42/8bit-table-tennis",
+      "tags": [
+        "nes",
+        "sports",
+        "homebrew",
+        "2-player"
+      ],
+      "cover": {
+        "path": "games/8bit-table-tennis/cover.svg",
+        "size": 810,
+        "sha256": "5966d2ee1f8bb8345f3a35b69d9ef4fffd7c578bfcae7cb81e085de1818242ed"
+      },
+      "rom": {
+        "fileName": "table_tennis_v1.0.nes",
+        "bundled": true,
+        "path": "games/8bit-table-tennis/table_tennis_v1.0.nes",
+        "url": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes",
+        "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3",
+        "size": 40976
+      },
+      "files": [
+        {
+          "path": "games/8bit-table-tennis/cover.svg",
+          "size": 810,
+          "sha256": "5966d2ee1f8bb8345f3a35b69d9ef4fffd7c578bfcae7cb81e085de1818242ed"
+        },
+        {
+          "path": "games/8bit-table-tennis/table_tennis_v1.0.nes",
+          "size": 40976,
+          "sha256": "05122457672f95fcf2ee518c3f37e506617725c2d031100b1b1c8b7785068ea3"
+        }
+      ],
+      "size": 41786,
+      "verified": true
+    },
+    {
+      "kind": "game",
+      "id": "pocket-bugs",
+      "version": "1.1.1",
+      "publisher": "Eoin Jordan (snes-studio)",
+      "name": "Pocket Bugs",
+      "description": "Garden-bug battler for the SNES built with SNES Studio. Catch bugs, battle in backyard tournaments.",
+      "platform": "snes",
+      "consoles": [
+        "emulatorjs-snes"
+      ],
+      "license": "MIT",
+      "licenseFile": "licenses/snes-studio-MIT.txt",
+      "sourceUrl": "https://github.com/eoinjordan/snes-studio",
+      "licenseNote": "Repository is MIT with CC0 art; the ROM is fetched from the pinned upstream commit and not re-hosted here.",
+      "tags": [
+        "snes",
+        "rpg",
+        "homebrew"
+      ],
+      "cover": {
+        "path": "games/pocket-bugs/cover.svg",
+        "size": 797,
+        "sha256": "2bdfb076c9e0035d7b2d2cb72f45056e7b2e62f00fbaa619a95dd734659f0573"
+      },
+      "rom": {
+        "fileName": "pocket-bugs.sfc",
+        "bundled": false,
+        "url": "https://raw.githubusercontent.com/eoinjordan/snes-studio/6582d92d990ab91bed24064a431c757c576b16f4/web/public/roms/pocket-bugs.sfc",
+        "sha256": "f1e3c67382b2de3a4dc25fffe0f026085977b0ab4169d9b5181b93674a69efad",
+        "size": 262144
+      },
+      "files": [
+        {
+          "path": "games/pocket-bugs/cover.svg",
+          "size": 797,
+          "sha256": "2bdfb076c9e0035d7b2d2cb72f45056e7b2e62f00fbaa619a95dd734659f0573"
+        }
+      ],
+      "size": 262941,
+      "verified": true
+    },
+    {
+      "kind": "controller",
+      "id": "nes-pad",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "NES-style pad",
+      "description": "Four buttons and a D-pad. Maps onto any W3C standard browser gamepad.",
+      "license": "MIT",
+      "tags": [
+        "nes",
+        "gamepad"
+      ],
+      "gamepads": 1,
+      "buttons": [
+        "a",
+        "b",
+        "start",
+        "select",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "nes": {
+          "a": "south",
+          "b": "east",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "X",
+        "b": "Z",
+        "start": "Enter",
+        "select": "Shift",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "start",
+        "back",
+        "dpad",
+        "lb",
+        "rb"
+      ],
+      "layout": {
+        "path": "controllers/nes-pad/layout.svg",
+        "size": 1132,
+        "sha256": "885a38d58325f754d0a641b854f189f51fbfc9a2ae383eadc204a2daaf7226c6"
+      },
+      "files": [
+        {
+          "path": "controllers/nes-pad/layout.svg",
+          "size": 1132,
+          "sha256": "885a38d58325f754d0a641b854f189f51fbfc9a2ae383eadc204a2daaf7226c6"
+        }
+      ],
+      "size": 1132,
+      "verified": true
+    },
+    {
+      "kind": "controller",
+      "id": "snes-pad",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "SNES-style pad",
+      "description": "Six face/shoulder buttons, Start, Select and D-pad.",
+      "license": "MIT",
+      "tags": [
+        "snes",
+        "gamepad",
+        "six-button"
+      ],
+      "gamepads": 1,
+      "buttons": [
+        "a",
+        "b",
+        "x",
+        "y",
+        "l",
+        "r",
+        "start",
+        "select",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "snes": {
+          "a": "south",
+          "b": "east",
+          "x": "west",
+          "y": "north",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "nes": {
+          "a": "south",
+          "b": "east",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "X",
+        "b": "Z",
+        "x": "S",
+        "y": "A",
+        "l": "Q",
+        "r": "W",
+        "start": "Enter",
+        "select": "Shift",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "start",
+        "back",
+        "dpad",
+        "lb",
+        "rb"
+      ],
+      "layout": {
+        "path": "controllers/snes-pad/layout.svg",
+        "size": 1758,
+        "sha256": "462d3154df2aad12e8e7aacdf0a06c67c849ab0122911336b19ca37be7478b83"
+      },
+      "files": [
+        {
+          "path": "controllers/snes-pad/layout.svg",
+          "size": 1758,
+          "sha256": "462d3154df2aad12e8e7aacdf0a06c67c849ab0122911336b19ca37be7478b83"
+        }
+      ],
+      "size": 1758,
+      "verified": true
+    },
+    {
+      "kind": "controller",
+      "id": "keyboard",
+      "version": "1.0.0",
+      "publisher": "Game Composer",
+      "name": "Keyboard only",
+      "description": "No gamepad. The player page reads the keyboard.",
+      "license": "MIT",
+      "tags": [
+        "keyboard",
+        "nes",
+        "snes"
+      ],
+      "gamepads": 0,
+      "buttons": [
+        "a",
+        "b",
+        "start",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "nes": {
+          "a": "south",
+          "b": "east",
+          "start": "start",
+          "dpad": "dpad"
+        },
+        "snes": {
+          "a": "south",
+          "b": "east",
+          "start": "start",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "X",
+        "b": "Z",
+        "start": "Enter",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "layout": {
+        "path": "controllers/keyboard/layout.svg",
+        "size": 985,
+        "sha256": "aa44c9f8cdf32e179ebef6cbe298c6374076f5a59b058f279bdfaea948e123bc"
+      },
+      "files": [
+        {
+          "path": "controllers/keyboard/layout.svg",
+          "size": 985,
+          "sha256": "aa44c9f8cdf32e179ebef6cbe298c6374076f5a59b058f279bdfaea948e123bc"
+        }
+      ],
+      "size": 985,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Pocket Bugs">
+<defs><pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#ffffff" opacity=".18"/></pattern></defs>
+<rect width="300" height="400" fill="#8a5a12"/><rect width="300" height="400" fill="url(#p)"/>
+<text x="150" y="190" font-family="system-ui,sans-serif" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">Pocket Bugs</text>
+<text x="150" y="226" font-family="system-ui,sans-serif" font-size="16" fill="#fff" opacity=".85" text-anchor="middle">SNES homebrew · MIT</text>
+<text x="150" y="376" font-family="system-ui,sans-serif" font-size="12" fill="#fff" opacity=".7" text-anchor="middle">Placeholder cover · generated</text></svg>

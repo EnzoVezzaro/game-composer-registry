@@ -1,0 +1,55 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # Every Monday 06:00 UTC: download every pinned upstream URL and check its SHA-256.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      online:
+        description: "Also download pinned URLs (--online)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  offline:
+    name: Offline checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Index and README catalog are up to date
+        run: python tools/build_index.py --check
+      - name: Validate (schema, pins, licenses, cross-references, denylist)
+        run: python tools/validate.py
+      - name: Tool tests
+        run: python -m unittest discover -s tools -p 'test_*.py' -v
+      - name: Whitespace
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --no-tags --depth=1 origin "${{ github.base_ref }}"
+          git diff --check "origin/${{ github.base_ref }}" HEAD
+
+  online:
+    name: Online pin check
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.online)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate with downloads
+        run: python tools/validate.py --online

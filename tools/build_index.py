@@ -1,19 +1,33 @@
 #!/usr/bin/env python3
 """Rebuild index.json from the files in this repository.
 
-Run from the repository root:  python3 tools/build_index.py
-Every file listed in the index carries its size and SHA-256, so clients can
-verify each download.  Metadata (names, licenses, upstream sources) lives in
-this script; file hashes are always computed, never typed by hand.
+Run from the repository root:
+
+    python3 tools/build_index.py           # write index.json
+    python3 tools/build_index.py --check   # fail if index.json is stale
+
+This is the only generator. Every file listed in the index carries its size and
+SHA-256, so clients can verify each download. Metadata (names, licenses,
+upstream sources) lives in this script for the original entries and in
+tools/catalog-spec.json for the EmulatorJS expansion. File hashes are always
+computed from the repository, never typed by hand, and no network is used, so
+the same commit always produces the same index.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+INDEX = ROOT / "index.json"
+SPEC = json.loads((ROOT / "tools" / "catalog-spec.json").read_text(encoding="utf-8"))
+# Entry version for the original entries (unchanged since 1.0.0).
 REGISTRY_VERSION = "1.0.0"
+# Catalog release: date-based, matches the git tag (YYYY.MM.DD). Bump on release.
+CATALOG_VERSION = "2026.11.29"
 PUBLISHER = "Game Composer"
 
 JSNES_URL = "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js"
@@ -230,19 +244,166 @@ def template_entry(tid: str) -> dict:
     )
 
 
-def main() -> None:
-    entries = [template_entry(t) for t in TEMPLATE_META] + CONSOLES + GAMES + CONTROLLERS
-    index = {
+# ------------------------------------------- EmulatorJS expansion (spec)
+def _unique(items: list) -> list:
+    return list(dict.fromkeys(items))
+
+
+def spec_console(console: dict) -> dict:
+    cid = console["id"]
+    files = files_under(f"consoles/{cid}")
+    source = {"url": EJS_URL, "sha256": EJS_SHA, "maxBytes": 1048576}
+    return {
+        "kind": "console", "id": cid, "version": console["version"], "publisher": PUBLISHER,
+        "name": console["name"],
+        "description": f"{console['emulatorName']} for {console['platform'].upper()} in a Linux guest, served to the browser.",
+        "license": console["license"], "licenseNote": console["licenseNote"],
+        "platform": console["platform"], "model": console["model"],
+        "emulator": {"name": console["emulatorName"], "version": "4.2.3", "source": dict(source),
+                     "license": "GPL-3.0", "sourceUrl": "https://github.com/EmulatorJS/EmulatorJS"},
+        "core": console["core"],
+        "supportedControls": sorted({button for c in SPEC["controllers"]
+                                     for platform, mapping in c["defaultMapping"].items()
+                                     if platform == console["platform"] for button in mapping}),
+        "tags": _unique([console["platform"], "emulatorjs", "browser", console["core"]]),
+        "icon": file_entry(ROOT / f"consoles/{cid}/icon.svg"),
+        "buildContext": f"consoles/{cid}/image",
+        "manifest": {
+            "environment": {"os": "linux", "distribution": "alpine", "build": "./image",
+                            "command": ["/usr/bin/env"], "args": [], "workingDir": "/gamecomposer", "env": {}},
+            "emulator": {"source": dict(source), "executable": "/usr/local/bin/python",
+                         "args": ["/opt/player/serve.py", "{game}"]},
+            "resources": {"cpus": 1, "memory": "512MiB"},
+            "outputs": {"video": "browser-local", "audio": "browser-local", "port": console["port"]},
+        },
+        "files": files, "size": sum(f["size"] for f in files), "verified": True,
+    }
+
+
+def spec_controller(controller: dict) -> dict:
+    cid = controller["id"]
+    entry = {k: v for k, v in controller.items() if k not in ("core", "files")}
+    entry.update(kind="controller", publisher=PUBLISHER,
+                 layout=file_entry(ROOT / f"controllers/{cid}/layout.svg"),
+                 files=files_under(f"controllers/{cid}"))
+    entry["size"] = sum(f["size"] for f in entry["files"])
+    entry["verified"] = True
+    return entry
+
+
+def spec_game(game: dict) -> dict:
+    lic = file_entry(ROOT / game["licenseFile"])
+    return {
+        "kind": "game", "id": game["id"], "version": game.get("version", "1.0.0"),
+        "publisher": game["publisher"], "name": game["name"], "description": game["description"],
+        "platform": game["platform"], "consoles": game["consoles"], "license": game["license"],
+        "licenseFile": game["licenseFile"], "sourceUrl": game["sourceUrl"], "tags": game["tags"],
+        "rom": {"fileName": game["fileName"], "bundled": False, "url": game["url"],
+                "sha256": game["sha256"], "size": game["size"]},
+        "files": [lic], "size": game["size"], "verified": True,
+    }
+
+
+def build() -> dict:
+    live = [g for g in SPEC["games"] if not g.get("hold")]
+    entries = ([template_entry(t) for t in TEMPLATE_META]
+               + CONSOLES + [spec_console(c) for c in SPEC["consoles"]]
+               + GAMES + [spec_game(g) for g in live]
+               + CONTROLLERS + [spec_controller(c) for c in SPEC["controllers"]])
+    return {
         "schemaVersion": 1,
-        "name": "game-composer-registry",
-        "version": REGISTRY_VERSION,
+        "name": "kitty-registry",
+        "version": CATALOG_VERSION,
         "kinds": ["template", "console", "game", "controller"],
         "policy": "Only freely redistributable homebrew games. No commercial ROMs, BIOS, firmware or box art.",
         "entries": entries,
     }
-    (ROOT / "index.json").write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
-    print(f"index.json: {len(entries)} entries")
+
+
+def render(index: dict) -> str:
+    return json.dumps(index, indent=2, ensure_ascii=False) + "\n"
+
+
+# ------------------------------------------------- README catalog section
+README = ROOT / "README.md"
+CATALOG_START = "<!-- catalog:start (generated by tools/build_index.py, do not edit) -->"
+CATALOG_END = "<!-- catalog:end -->"
+
+
+def _cell(text) -> str:
+    return str(text).replace("|", "\\|").replace("\n", " ")
+
+
+def catalog_markdown(index: dict) -> str:
+    by_kind = {k: [e for e in index["entries"] if e["kind"] == k] for k in index["kinds"]}
+    consoles = {e["id"]: e for e in by_kind["console"]}
+    lines = [CATALOG_START, "",
+             f"Catalog `{index['version']}`: **{len(by_kind['console'])} consoles**, "
+             f"**{len(by_kind['game'])} games**, **{len(by_kind['controller'])} controllers**, "
+             f"**{len(by_kind['template'])} templates** ({len(index['entries'])} entries).", ""]
+    lines += [f"### Consoles ({len(by_kind['console'])})", "",
+              "| id | Name | Platform | Emulator / core | License |", "|---|---|---|---|---|"]
+    for e in by_kind["console"]:
+        emu = e["emulator"]
+        core = (f"EmulatorJS {emu['version']} / {emu['name']} (`{e['core']}`)" if e.get("core")
+                else f"{emu['name']} {emu['version']}")
+        lines.append(f"| `{e['id']}` | {_cell(e['name'])} | {e['platform']} | {_cell(core)} | {e['license']} |")
+    lines += ["", f"### Games ({len(by_kind['game'])})", "",
+              "| id | Name | Platform | Author | License | ROM |", "|---|---|---|---|---|---|"]
+    for e in sorted(by_kind["game"], key=lambda g: (g["platform"], g["name"].lower())):
+        rom = "stored here" if e["rom"].get("bundled") else "URL + SHA-256"
+        lines.append(f"| `{e['id']}` | [{_cell(e['name'])}]({e['sourceUrl']}) | {e['platform']} | "
+                     f"{_cell(e['publisher'])} | [{e['license']}]({e['licenseFile']}) | {rom} |")
+    lines += ["", f"### Controllers ({len(by_kind['controller'])})", "",
+              "| id | Name | Platforms | Buttons |", "|---|---|---|---|"]
+    for e in by_kind["controller"]:
+        known = [p for p in e["defaultMapping"] if any(c["platform"] == p for c in consoles.values())]
+        lines.append(f"| `{e['id']}` | {_cell(e['name'])} | {', '.join(known)} | {', '.join(e['buttons'])} |")
+    lines += ["", f"### Templates ({len(by_kind['template'])})", "",
+              "| id | Name | Platforms | What it shows |", "|---|---|---|---|"]
+    for e in by_kind["template"]:
+        lines.append(f"| `{e['id']}` | {_cell(e['name'])} | {', '.join(e['consoles'])} | {_cell(e['description'])} |")
+    lines += ["", CATALOG_END]
+    return "\n".join(lines)
+
+
+def render_readme(index: dict) -> str | None:
+    if not README.is_file():
+        return None
+    text = README.read_text(encoding="utf-8")
+    start, end = text.find(CATALOG_START), text.find(CATALOG_END)
+    if start < 0 or end < start:
+        return None
+    return text[:start] + catalog_markdown(index) + text[end + len(CATALOG_END):]
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--check", action="store_true", help="exit 1 if index.json differs from a fresh build")
+    args = parser.parse_args(argv)
+    index = build()
+    text = render(index)
+    counts = {k: sum(1 for e in index["entries"] if e["kind"] == k) for k in index["kinds"]}
+    summary = ", ".join(f"{n} {k}s" for k, n in counts.items())
+    readme = render_readme(index)
+    if args.check:
+        current = INDEX.read_text(encoding="utf-8") if INDEX.is_file() else ""
+        stale = []
+        if current != text:
+            stale.append("index.json")
+        if readme is not None and readme != README.read_text(encoding="utf-8"):
+            stale.append("README.md catalog section")
+        if stale:
+            print(f"{' and '.join(stale)} out of date: run python3 tools/build_index.py", file=sys.stderr)
+            return 1
+        print(f"index.json and README catalog are up to date ({summary})")
+        return 0
+    INDEX.write_text(text, encoding="utf-8")
+    if readme is not None:
+        README.write_text(readme, encoding="utf-8")
+    print(f"index.json: {len(index['entries'])} entries ({summary})")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

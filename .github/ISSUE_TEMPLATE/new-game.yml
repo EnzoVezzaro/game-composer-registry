@@ -1,0 +1,67 @@
+name: New game
+description: Propose an open-licensed homebrew game for the registry.
+title: "game: <name> (<platform>)"
+labels: ["new-entry", "game"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only homebrew whose **author** published it under a license that allows redistribution. No commercial ROMs, hacks of commercial games, BIOS, firmware or abandonware. Read [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) first.
+  - type: input
+    id: name
+    attributes: {label: Game name, placeholder: "Annalog"}
+    validations: {required: true}
+  - type: input
+    id: author
+    attributes: {label: Author(s)}
+    validations: {required: true}
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [nes, snes, gb, gbc, gba, a2600, sms, ngp, ws, vb, other (needs a new console)]
+    validations: {required: true}
+  - type: input
+    id: license
+    attributes:
+      label: SPDX license id
+      description: Exactly as on https://spdx.org/licenses/, for example MIT, Zlib, GPL-3.0-or-later, CC-BY-4.0.
+    validations: {required: true}
+  - type: input
+    id: license_proof
+    attributes:
+      label: Where the author states that license
+      description: Link to the LICENSE file or statement by the author. A license on an unrelated bundle or mirror does not count.
+    validations: {required: true}
+  - type: input
+    id: rom_url
+    attributes:
+      label: Canonical ROM URL (HTTPS)
+      description: A release asset or a raw URL at a fixed commit. Branch URLs (master/main) can change and are discouraged.
+    validations: {required: true}
+  - type: input
+    id: sha256
+    attributes: {label: ROM SHA-256, description: "shasum -a 256 <file>"}
+    validations: {required: true}
+  - type: input
+    id: size
+    attributes: {label: ROM size in bytes}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Source / project page}
+  - type: textarea
+    id: tested
+    attributes:
+      label: How you tested it
+      description: Which registry console you ran it on, and what you saw (title screen, input works).
+    validations: {required: true}
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is not a commercial title, a hack of one, or a game that uses commercial characters or trademarks.
+          required: true
+        - label: The game runs without a BIOS or firmware file.
+          required: true

@@ -1,0 +1,29 @@
+name: New controller
+description: Propose a new input profile (controller) for the registry.
+title: "controller: <name>"
+labels: ["new-entry", "controller"]
+body:
+  - type: markdown
+    attributes:
+      value: Read [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) first. Every platform in the default mapping should have a console in the registry.
+  - type: input
+    id: name
+    attributes: {label: Controller name, placeholder: "Mega Drive 6-button pad"}
+    validations: {required: true}
+  - type: input
+    id: platforms
+    attributes: {label: Platforms it maps, placeholder: "md, sms"}
+    validations: {required: true}
+  - type: textarea
+    id: mapping
+    attributes:
+      label: Buttons, default mapping and keyboard fallback
+      description: Button names, which W3C standard-gamepad target each maps to (south, east, west, north, lb, rb, start, back, dpad), and a keyboard key for each.
+      render: json
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Session evidence
+      description: The console and game you tested on, and proof that input reached the game.
+    validations: {required: true}

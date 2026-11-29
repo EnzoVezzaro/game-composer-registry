@@ -1,0 +1,39 @@
+name: New console
+description: Propose a new emulator player (console) for the registry.
+title: "console: <platform> (<emulator/core>)"
+labels: ["new-entry", "console"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A console must run in a Linux guest and serve a browser player, with the emulator pinned by URL + SHA-256. It must not need a BIOS or firmware file. Read [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) first.
+  - type: input
+    id: platform
+    attributes: {label: Platform id, placeholder: "gg, md, pce …"}
+    validations: {required: true}
+  - type: input
+    id: emulator
+    attributes: {label: Emulator and core, placeholder: "EmulatorJS 4.2.3 / genesis_plus_gx"}
+    validations: {required: true}
+  - type: input
+    id: license
+    attributes: {label: Emulator / core SPDX license}
+    validations: {required: true}
+  - type: dropdown
+    id: bios
+    attributes:
+      label: BIOS or firmware
+      options: [None needed, Optional (core runs without it), Required (cannot be accepted)]
+    validations: {required: true}
+  - type: input
+    id: game
+    attributes:
+      label: Open-licensed game to prove it
+      description: A registry game, or a new game proposed in the same PR, that runs on this console.
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Session evidence
+      description: Container up, player page HTTP 200, emulator started, input delivered, frame changed. Screenshots or logs.
+    validations: {required: true}

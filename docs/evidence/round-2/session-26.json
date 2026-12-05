@@ -1,0 +1,326 @@
+{
+  "session": 26,
+  "sandbox": "kr2-26-ejs-lynx-handy",
+  "consoleId": "ejs-lynx-handy",
+  "gameId": "tree-jumper-lynx",
+  "controllerId": "lynx-pad",
+  "platform": "lynx",
+  "start": "2026-12-05T12:14:21+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "lynx: started http://127.0.0.1:52826/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:14:43.937Z",
+    "entry": "s26-ejs-lynx-handy__tree-jumper-lynx__lynx-pad",
+    "platform": "lynx",
+    "core": "lynx",
+    "profile": "lynx-pad",
+    "playerUrl": "http://127.0.0.1:52826/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-lynx-handy",
+        "engine": "emulatorjs",
+        "core": "lynx",
+        "platform": "lynx"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "lynx",
+      "core": "handy"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "9fe3b9c9d735289c3a511da388e0565f4ed76acbda4212782eb93aa272efda88",
+      "idle": "28db0e8243fdb24bb3099e78728b484081e0d5238523b42e6f328f237134667f",
+      "staticWithoutInput": false
+    },
+    "inputs": [
+      {
+        "button": "pause",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "pause",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "b",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "a",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "pause",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "65e386707c25226a99cfa8973433c6f989b6ac024839798c94d752dbd8ea854a",
+      "537df83dda00232165a33d6a15c0a8a24456518fba046ad3650035935a727ca5",
+      "537df83dda00232165a33d6a15c0a8a24456518fba046ad3650035935a727ca5",
+      "537df83dda00232165a33d6a15c0a8a24456518fba046ad3650035935a727ca5",
+      "537df83dda00232165a33d6a15c0a8a24456518fba046ad3650035935a727ca5",
+      "537df83dda00232165a33d6a15c0a8a24456518fba046ad3650035935a727ca5",
+      "c8330b65837076e57e42cbbf54dba25e295f9f26a7f7905c2123b1c084b6b16a"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s26-ejs-lynx-handy__tree-jumper-lynx__lynx-pad-before.png",
+        "bytes": 17923,
+        "sha256": "9fe3b9c9d735289c3a511da388e0565f4ed76acbda4212782eb93aa272efda88",
+        "frameCount": 308
+      },
+      "idle": {
+        "file": "frames/s26-ejs-lynx-handy__tree-jumper-lynx__lynx-pad-idle.png",
+        "bytes": 17149,
+        "sha256": "28db0e8243fdb24bb3099e78728b484081e0d5238523b42e6f328f237134667f",
+        "frameCount": 465
+      },
+      "after": {
+        "file": "frames/s26-ejs-lynx-handy__tree-jumper-lynx__lynx-pad-after.png",
+        "bytes": 17528,
+        "sha256": "510b9d3736e5d38adb243679b2542efff9f7906d1ac248e67fff38dbef6867cf",
+        "frameCount": 1020
+      }
+    },
+    "distinctFrames": 5,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:34.686Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:34.991Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:35.786Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:36.089Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:36.884Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:37.189Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:37.967Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:38.270Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:39.051Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:39.354Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:40.153Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:40.457Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:14:41.253Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:14:41.555Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472874702,
+          "iso": "2026-12-05T12:14:34.702Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472875000,
+          "iso": "2026-12-05T12:14:35.000Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472875798,
+          "iso": "2026-12-05T12:14:35.798Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472876098,
+          "iso": "2026-12-05T12:14:36.098Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472876886,
+          "iso": "2026-12-05T12:14:36.886Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472877198,
+          "iso": "2026-12-05T12:14:37.198Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472877969,
+          "iso": "2026-12-05T12:14:37.969Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472878282,
+          "iso": "2026-12-05T12:14:38.282Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472879069,
+          "iso": "2026-12-05T12:14:39.069Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472879365,
+          "iso": "2026-12-05T12:14:39.365Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472880165,
+          "iso": "2026-12-05T12:14:40.165Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472880469,
+          "iso": "2026-12-05T12:14:40.469Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472881265,
+          "iso": "2026-12-05T12:14:41.265Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472881565,
+          "iso": "2026-12-05T12:14:41.565Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:14:24.931Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:14:25.141Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "lynx: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:14:44+00:00"
+}

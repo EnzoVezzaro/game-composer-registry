@@ -1,0 +1,390 @@
+{
+  "session": 17,
+  "sandbox": "kr2-17-ejs-md-picodrive",
+  "consoleId": "ejs-md-picodrive",
+  "gameId": "royal-game-of-ur-md",
+  "controllerId": "8bitdo-pad",
+  "platform": "md",
+  "start": "2026-12-05T12:10:53+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "md: started http://127.0.0.1:52573/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:11:16.588Z",
+    "entry": "s17-ejs-md-picodrive__royal-game-of-ur-md__8bitdo-pad",
+    "platform": "md",
+    "core": "picodrive",
+    "profile": "8bitdo-pad",
+    "playerUrl": "http://127.0.0.1:52573/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-md-picodrive",
+        "engine": "emulatorjs",
+        "core": "picodrive",
+        "platform": "md"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "picodrive",
+      "core": "picodrive"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "5ba4597b604d4a5ff244bdd0a8ec433474848ac23bb074af3a467eac5fc9af79",
+      "idle": "5ba4597b604d4a5ff244bdd0a8ec433474848ac23bb074af3a467eac5fc9af79",
+      "staticWithoutInput": true
+    },
+    "inputs": [
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "b",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "a",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "y",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "x",
+        "target": "north",
+        "index": 3
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "cb71d2318a1fead66b68fdbb890f82825610a9613a17578245e725da0d80159b",
+      "a4af3a57182e02840bd6aa2b3a9e4585a4509b1a422add87653ace26848a87bb",
+      "e14c76ea45042a2cafcc396e75c6dbe2dc9b56643f7e64f376132fc75371042a",
+      "f8016ffa38ee748cabd0be0b987cb4ba915b253439befe76a36290e7f6b75635",
+      "f8016ffa38ee748cabd0be0b987cb4ba915b253439befe76a36290e7f6b75635",
+      "f8016ffa38ee748cabd0be0b987cb4ba915b253439befe76a36290e7f6b75635",
+      "d3de6d090629f158bdbacdb677a80118119932a7deabd65b4c3d00f98f599516",
+      "d3de6d090629f158bdbacdb677a80118119932a7deabd65b4c3d00f98f599516",
+      "11e20541a1df0c558de88ef816d3f3356f004aa30ba1b6249c0a9ff20ae574bc"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s17-ejs-md-picodrive__royal-game-of-ur-md__8bitdo-pad-before.png",
+        "bytes": 17515,
+        "sha256": "5ba4597b604d4a5ff244bdd0a8ec433474848ac23bb074af3a467eac5fc9af79",
+        "frameCount": 307
+      },
+      "idle": {
+        "file": "frames/s17-ejs-md-picodrive__royal-game-of-ur-md__8bitdo-pad-idle.png",
+        "bytes": 17515,
+        "sha256": "5ba4597b604d4a5ff244bdd0a8ec433474848ac23bb074af3a467eac5fc9af79",
+        "frameCount": 463
+      },
+      "after": {
+        "file": "frames/s17-ejs-md-picodrive__royal-game-of-ur-md__8bitdo-pad-after.png",
+        "bytes": 18849,
+        "sha256": "11e20541a1df0c558de88ef816d3f3356f004aa30ba1b6249c0a9ff20ae574bc",
+        "frameCount": 1153
+      }
+    },
+    "distinctFrames": 7,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:05.082Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:05.385Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:06.187Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:06.492Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:07.288Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:07.591Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:08.384Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:08.687Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:09.490Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:09.793Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:10.587Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:10.890Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:11.682Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:11.985Z"
+        },
+        {
+          "index": 3,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:12.787Z"
+        },
+        {
+          "index": 3,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:13.090Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:11:13.885Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:11:14.189Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472665096,
+          "iso": "2026-12-05T12:11:05.096Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472665396,
+          "iso": "2026-12-05T12:11:05.396Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472666196,
+          "iso": "2026-12-05T12:11:06.196Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472666496,
+          "iso": "2026-12-05T12:11:06.496Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472667298,
+          "iso": "2026-12-05T12:11:07.298Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472667596,
+          "iso": "2026-12-05T12:11:07.596Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472668396,
+          "iso": "2026-12-05T12:11:08.396Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472668696,
+          "iso": "2026-12-05T12:11:08.696Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472669500,
+          "iso": "2026-12-05T12:11:09.500Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472669796,
+          "iso": "2026-12-05T12:11:09.796Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472670596,
+          "iso": "2026-12-05T12:11:10.596Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472670896,
+          "iso": "2026-12-05T12:11:10.896Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472671696,
+          "iso": "2026-12-05T12:11:11.696Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472671996,
+          "iso": "2026-12-05T12:11:11.996Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472672796,
+          "iso": "2026-12-05T12:11:12.796Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472673096,
+          "iso": "2026-12-05T12:11:13.096Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472673896,
+          "iso": "2026-12-05T12:11:13.896Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472674196,
+          "iso": "2026-12-05T12:11:14.196Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:10:56.079Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:10:56.336Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "md: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:11:16+00:00"
+}

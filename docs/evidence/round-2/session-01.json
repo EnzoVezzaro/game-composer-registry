@@ -1,0 +1,390 @@
+{
+  "session": 1,
+  "sandbox": "kr2-01-ejs-md-genesis",
+  "consoleId": "ejs-md-genesis",
+  "gameId": "genesis-dungeon-md",
+  "controllerId": "md-pad",
+  "platform": "md",
+  "start": "2026-12-05T12:04:29+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "md: started http://127.0.0.1:52104/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:05:00.270Z",
+    "entry": "s01-ejs-md-genesis__genesis-dungeon-md__md-pad",
+    "platform": "md",
+    "core": "segaMD",
+    "profile": "md-pad",
+    "playerUrl": "http://127.0.0.1:52104/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-md-genesis",
+        "engine": "emulatorjs",
+        "core": "segaMD",
+        "platform": "md"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "segaMD",
+      "core": "genesis_plus_gx"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "c6885c0b417d03cb0732bc6b6321f0c7decba50eaf3a1200a5ed8d26c5ecb681",
+      "idle": "42f639d2c0a517127c1df64d966b482a6be228ebc9b8927c0a4217e16f657db5",
+      "staticWithoutInput": false
+    },
+    "inputs": [
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "b",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "a",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "c",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "y",
+        "target": "north",
+        "index": 3
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "3bb824b3b7fbf66ab3691f5b6359d5e7c96b58c4e4920a01359e4f462c5e1f02",
+      "2457eed66920ba81e5e224a40ce77eeead7c28fe4da593c097d6f1e1faa73777",
+      "577e5c330a9ab57bd35e084a91196d40d82a74b55c947be4fb36eccbfec3f468",
+      "eb8aa3c1c1bb57ea2c40b06d8df9471a2a704fa14b4be5369ed992bd9557ce80",
+      "47f16b5767fb3907c6a823058af9182a3013635b81a5417bfc66c86c48353b57",
+      "cb1ea13383b4262e29a4980191c0188407c1427bdcfbc59b157f7781dd5da937",
+      "344b7de94c4520835ca30bb15bf5dc218d122cbb58cc76149bdff79cb2b7f190",
+      "344b7de94c4520835ca30bb15bf5dc218d122cbb58cc76149bdff79cb2b7f190",
+      "c2e397c9ae3f846374e92f79b28751a5229a3fbb62c65829e721d14cff7a2eec"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s01-ejs-md-genesis__genesis-dungeon-md__md-pad-before.png",
+        "bytes": 20756,
+        "sha256": "c6885c0b417d03cb0732bc6b6321f0c7decba50eaf3a1200a5ed8d26c5ecb681",
+        "frameCount": 297
+      },
+      "idle": {
+        "file": "frames/s01-ejs-md-genesis__genesis-dungeon-md__md-pad-idle.png",
+        "bytes": 21078,
+        "sha256": "42f639d2c0a517127c1df64d966b482a6be228ebc9b8927c0a4217e16f657db5",
+        "frameCount": 453
+      },
+      "after": {
+        "file": "frames/s01-ejs-md-genesis__genesis-dungeon-md__md-pad-after.png",
+        "bytes": 21107,
+        "sha256": "c2e397c9ae3f846374e92f79b28751a5229a3fbb62c65829e721d14cff7a2eec",
+        "frameCount": 1140
+      }
+    },
+    "distinctFrames": 9,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:48.804Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:49.108Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:49.904Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:50.207Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:51.007Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:51.309Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:52.104Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:52.407Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:53.201Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:53.505Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:54.293Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:54.596Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:55.390Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:55.691Z"
+        },
+        {
+          "index": 3,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:56.488Z"
+        },
+        {
+          "index": 3,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:56.790Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:04:57.587Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:04:57.890Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472288818,
+          "iso": "2026-12-05T12:04:48.818Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472289118,
+          "iso": "2026-12-05T12:04:49.118Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472289918,
+          "iso": "2026-12-05T12:04:49.918Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472290218,
+          "iso": "2026-12-05T12:04:50.218Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472291018,
+          "iso": "2026-12-05T12:04:51.018Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472291318,
+          "iso": "2026-12-05T12:04:51.318Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472292118,
+          "iso": "2026-12-05T12:04:52.118Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472292418,
+          "iso": "2026-12-05T12:04:52.418Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472293202,
+          "iso": "2026-12-05T12:04:53.202Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472293518,
+          "iso": "2026-12-05T12:04:53.518Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472294302,
+          "iso": "2026-12-05T12:04:54.302Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472294602,
+          "iso": "2026-12-05T12:04:54.602Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472295402,
+          "iso": "2026-12-05T12:04:55.402Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472295702,
+          "iso": "2026-12-05T12:04:55.702Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472296502,
+          "iso": "2026-12-05T12:04:56.502Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472296802,
+          "iso": "2026-12-05T12:04:56.802Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472297602,
+          "iso": "2026-12-05T12:04:57.602Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472297902,
+          "iso": "2026-12-05T12:04:57.902Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:04:37.357Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:04:38.734Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "md: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:05:00+00:00"
+}

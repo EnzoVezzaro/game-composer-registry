@@ -1,0 +1,390 @@
+{
+  "session": 5,
+  "sandbox": "kr2-05-ejs-nes-nestopia",
+  "consoleId": "ejs-nes-nestopia",
+  "gameId": "roborun-nes",
+  "controllerId": "xbox-pad",
+  "platform": "nes",
+  "start": "2026-12-05T12:06:15+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "nes: started http://127.0.0.1:52225/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:06:40.106Z",
+    "entry": "s05-ejs-nes-nestopia__roborun-nes__xbox-pad",
+    "platform": "nes",
+    "core": "nestopia",
+    "profile": "xbox-pad",
+    "playerUrl": "http://127.0.0.1:52225/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-nes-nestopia",
+        "engine": "emulatorjs",
+        "core": "nestopia",
+        "platform": "nes"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "nestopia",
+      "core": "nestopia"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "0be35892903b57e36bc20f63e047c3f35d8f26efda6b9c9033c65ff3702b93fa",
+      "idle": "65125f4a913cc652b9e7bcbb3fd661767a96f8d55106abb0bb8d7687cee1fdee",
+      "staticWithoutInput": false
+    },
+    "inputs": [
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "a",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "b",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "x",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "y",
+        "target": "north",
+        "index": 3
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "0be35892903b57e36bc20f63e047c3f35d8f26efda6b9c9033c65ff3702b93fa",
+      "58886235df54aeb4d0633bcd065e91a3122431ee4f8db85959649a05796f8846",
+      "65125f4a913cc652b9e7bcbb3fd661767a96f8d55106abb0bb8d7687cee1fdee",
+      "65125f4a913cc652b9e7bcbb3fd661767a96f8d55106abb0bb8d7687cee1fdee",
+      "0be35892903b57e36bc20f63e047c3f35d8f26efda6b9c9033c65ff3702b93fa",
+      "65125f4a913cc652b9e7bcbb3fd661767a96f8d55106abb0bb8d7687cee1fdee",
+      "b96d5c16d10491a48e454fe935dbbe0f3d0f060330bd244fd50985b62f7051ff",
+      "b96d5c16d10491a48e454fe935dbbe0f3d0f060330bd244fd50985b62f7051ff",
+      "65125f4a913cc652b9e7bcbb3fd661767a96f8d55106abb0bb8d7687cee1fdee"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s05-ejs-nes-nestopia__roborun-nes__xbox-pad-before.png",
+        "bytes": 17093,
+        "sha256": "0be35892903b57e36bc20f63e047c3f35d8f26efda6b9c9033c65ff3702b93fa",
+        "frameCount": 308
+      },
+      "idle": {
+        "file": "frames/s05-ejs-nes-nestopia__roborun-nes__xbox-pad-idle.png",
+        "bytes": 17093,
+        "sha256": "65125f4a913cc652b9e7bcbb3fd661767a96f8d55106abb0bb8d7687cee1fdee",
+        "frameCount": 463
+      },
+      "after": {
+        "file": "frames/s05-ejs-nes-nestopia__roborun-nes__xbox-pad-after.png",
+        "bytes": 17604,
+        "sha256": "58886235df54aeb4d0633bcd065e91a3122431ee4f8db85959649a05796f8846",
+        "frameCount": 1147
+      }
+    },
+    "distinctFrames": 4,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:28.706Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:29.009Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:29.804Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:30.107Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:30.885Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:31.190Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:31.973Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:32.277Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:33.071Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:33.375Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:34.173Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:34.476Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:35.269Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:35.573Z"
+        },
+        {
+          "index": 3,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:36.354Z"
+        },
+        {
+          "index": 3,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:36.658Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:06:37.435Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:06:37.739Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472388719,
+          "iso": "2026-12-05T12:06:28.719Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472389019,
+          "iso": "2026-12-05T12:06:29.019Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472389819,
+          "iso": "2026-12-05T12:06:29.819Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472390119,
+          "iso": "2026-12-05T12:06:30.119Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472390886,
+          "iso": "2026-12-05T12:06:30.886Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472391203,
+          "iso": "2026-12-05T12:06:31.203Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472391986,
+          "iso": "2026-12-05T12:06:31.986Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472392286,
+          "iso": "2026-12-05T12:06:32.286Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472393086,
+          "iso": "2026-12-05T12:06:33.086Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472393386,
+          "iso": "2026-12-05T12:06:33.386Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472394186,
+          "iso": "2026-12-05T12:06:34.186Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472394486,
+          "iso": "2026-12-05T12:06:34.486Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472395269,
+          "iso": "2026-12-05T12:06:35.269Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472395586,
+          "iso": "2026-12-05T12:06:35.586Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472396369,
+          "iso": "2026-12-05T12:06:36.369Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472396669,
+          "iso": "2026-12-05T12:06:36.669Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472397436,
+          "iso": "2026-12-05T12:06:37.436Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472397752,
+          "iso": "2026-12-05T12:06:37.752Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:06:18.870Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:06:19.075Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "nes: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:06:40+00:00"
+}

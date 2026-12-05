@@ -7,6 +7,10 @@
 Checks:
   * index.json shape and per-kind schema
   * ids are unique and well formed
+  * every file source is local ({path, size, sha256}, checked against the bytes
+    here) or remote ({url, sha256, size|maxBytes}, https only, checked by --online),
+    for every kind: console emulators and build contexts, game ROMs,
+    controller layouts, template manifests and assets
   * every file has a size and sha256 that match the bytes in this repository,
     and no file under an entry folder is left out of the index
   * every license is a known SPDX id and every licenseFile exists
@@ -45,6 +49,10 @@ SPDX = {
     "LGPL-2.1", "LGPL-2.1-only", "LGPL-2.1-or-later", "LGPL-3.0", "LGPL-3.0-only", "LGPL-3.0-or-later",
     "AGPL-3.0", "AGPL-3.0-only", "AGPL-3.0-or-later",
 }
+# Emulator cores with their own non-SPDX licence. Accepted only on console
+# entries, which must then explain the terms in licenseNote. The core bytes are
+# never stored here: the player fetches them from a pinned CDN at run time.
+CORE_LICENSE_REFS = {"LicenseRef-Genesis-Plus-GX", "LicenseRef-PicoDrive", "LicenseRef-Snes9x"}
 # Licences under which this repository may store a game's own bytes. Copyleft
 # licences are excluded on purpose: re-hosting them carries source obligations,
 # so those games stay URL + SHA-256 pinned.
@@ -72,7 +80,7 @@ COMMON = {"kind": str, "id": str, "name": str, "version": str, "publisher": str,
 SCHEMA = {
     "template": {"manifest": dict, "consoles": list, "uses": dict, "assets": list, "icon": dict},
     "console": {"platform": str, "model": str, "emulator": dict, "supportedControls": list,
-                "buildContext": str, "manifest": dict, "icon": dict},
+                "buildContext": (str, dict), "manifest": dict, "icon": dict},
     "game": {"platform": str, "consoles": list, "rom": dict, "sourceUrl": str, "licenseFile": str},
     "controller": {"buttons": list, "defaultMapping": dict, "keyboardFallback": dict, "targets": list,
                    "gamepads": int, "layout": dict},
@@ -143,12 +151,38 @@ def check_url_pin(rep: Report, where: str, item, *, size_key: str = "size") -> N
         rep.error(where, f"{size_key} must be a positive integer")
 
 
+def is_remote(item) -> bool:
+    return isinstance(item, dict) and "url" in item and "path" not in item
+
+
+def check_source(rep: Report, where: str, item, *, size_key: str = "size") -> None:
+    """A file source is either local or remote, never both:
+
+    * local:  {"path", "size", "sha256"} - a repo-relative file, checked against the bytes here
+    * remote: {"url", "sha256", "size" or "maxBytes"} - an https:// URL, checked by --online
+    """
+    if not isinstance(item, dict):
+        rep.error(where, "must be an object with either path (local) or url (remote)")
+        return
+    if "path" in item and "url" in item:
+        rep.error(where, "give either path (local file) or url (remote file), not both")
+    elif "path" in item:
+        check_pin(rep, where, item, local=True)
+    elif "url" in item:
+        check_url_pin(rep, where, item, size_key=size_key)
+        if size_key not in item and "size" not in item and "maxBytes" not in item:
+            rep.error(where, "a remote source needs size or maxBytes")
+    else:
+        rep.error(where, "needs path (local file) or url (remote file)")
+
+
 def check_schema(rep: Report, where: str, entry: dict) -> None:
     for key, typ in {**COMMON, **SCHEMA[entry["kind"]]}.items():
         if key not in entry:
             rep.error(where, f"missing field {key!r}")
         elif not isinstance(entry[key], typ) or (typ is int and isinstance(entry[key], bool)):
-            rep.error(where, f"field {key!r} must be {typ.__name__}")
+            names = " or ".join(t.__name__ for t in typ) if isinstance(typ, tuple) else typ.__name__
+            rep.error(where, f"field {key!r} must be {names}")
     if isinstance(entry.get("name"), str) and not entry["name"].strip():
         rep.error(where, "name is empty")
     if isinstance(entry.get("tags"), list) and len(set(map(str, entry["tags"]))) != len(entry["tags"]):
@@ -159,6 +193,11 @@ def check_license(rep: Report, where: str, entry: dict) -> None:
     lic = entry.get("license")
     if not isinstance(lic, str) or not lic:
         rep.error(where, "license (SPDX id) is required")
+    elif lic in CORE_LICENSE_REFS:
+        if entry.get("kind") != "console":
+            rep.error(where, f"license {lic!r} is only accepted for console entries")
+        elif not str(entry.get("licenseNote", "")).strip():
+            rep.error(where, f"license {lic!r} needs a licenseNote that states the core's terms")
     elif lic not in SPDX:
         rep.error(where, f"license {lic!r} is not an accepted SPDX id (see SPDX in tools/validate.py)")
     lic_file = entry.get("licenseFile")
@@ -185,7 +224,13 @@ def check_game_policy(rep: Report, where: str, entry: dict) -> None:
         return
     if not isinstance(rom.get("fileName"), str) or not rom.get("fileName"):
         rep.error(where, "rom.fileName is required")
-    check_url_pin(rep, f"{where}.rom", rom)
+    if rom.get("bundled") and "url" not in rom:
+        # Local form: the ROM is stored here; its bytes are checked through files[].
+        if not isinstance(rom.get("sha256"), str) or not SHA256.match(rom["sha256"]):
+            rep.error(f"{where}.rom", "sha256 must be 64 lowercase hex characters")
+    else:
+        # Remote form (an optional upstream url may also accompany a bundled ROM).
+        check_url_pin(rep, f"{where}.rom", rom)
     if rom.get("bundled"):
         if entry.get("license") not in REHOST_OK:
             rep.error(where, f"ROM bytes are stored here but {entry.get('license')!r} is not in REHOST_OK; "
@@ -207,6 +252,14 @@ def collect_pins(entry: dict) -> list[tuple[str, dict]]:
         if isinstance(value, dict) and "path" in value:
             pins.append((key, value))
     return pins
+
+
+def remote_sources(entry: dict) -> list[tuple[str, dict]]:
+    """Asset fields given as a remote {url, sha256, size} instead of a local path."""
+    found = [(key, entry[key]) for key in ("icon", "cover", "layout", "manifest") if is_remote(entry.get(key))]
+    if is_remote(entry.get("buildContext")):
+        found.append(("buildContext", entry["buildContext"]))
+    return found
 
 
 def check_entry(rep: Report, n: int, entry, seen: set) -> None:
@@ -234,6 +287,8 @@ def check_entry(rep: Report, n: int, entry, seen: set) -> None:
         if not label.startswith("files[") and isinstance(pin, dict) and pin.get("path") not in listed \
                 and not str(pin.get("path", "")).startswith(("consoles/", "licenses/")):
             rep.warn(where, f"{label} {pin.get('path')} is not in files")
+    for label, source in remote_sources(entry):
+        check_source(rep, f"{where}.{label}", source)
     files = [f for f in entry.get("files", []) if isinstance(f, dict)]
     if isinstance(entry.get("size"), int) and entry["kind"] != "template":
         expected = sum(f.get("size", 0) for f in files if isinstance(f.get("size"), int))
@@ -251,7 +306,7 @@ def check_entry(rep: Report, n: int, entry, seen: set) -> None:
         check_game_policy(rep, where, entry)
     elif kind == "console":
         emu = entry.get("emulator") if isinstance(entry.get("emulator"), dict) else {}
-        check_url_pin(rep, f"{where}.emulator.source", emu.get("source"), size_key="maxBytes")
+        check_source(rep, f"{where}.emulator.source", emu.get("source"), size_key="maxBytes")
         manifest = entry.get("manifest") if isinstance(entry.get("manifest"), dict) else {}
         msrc = (manifest.get("emulator") or {}).get("source")
         if msrc != emu.get("source"):
@@ -260,8 +315,13 @@ def check_entry(rep: Report, n: int, entry, seen: set) -> None:
         if not isinstance(port, int) or not 1 <= port <= 65535:
             rep.error(where, "manifest.outputs.port must be 1-65535")
         ctx = entry.get("buildContext")
-        if isinstance(ctx, str) and not (ROOT / ctx / "Dockerfile").is_file():
-            rep.error(where, f"buildContext {ctx} has no Dockerfile")
+        if isinstance(ctx, str):
+            if not safe_path(ctx):
+                rep.error(where, f"buildContext {ctx!r} must be a safe repo-relative path")
+            elif not (ROOT / ctx / "Dockerfile").is_file():
+                rep.error(where, f"buildContext {ctx} has no Dockerfile")
+        elif not is_remote(ctx):
+            rep.error(where, "buildContext must be a repo-relative folder or a remote {url, sha256, size} archive")
     elif kind == "template":
         for m, asset in enumerate(entry.get("assets", [])):
             if isinstance(asset, dict) and asset.get("url"):
@@ -375,6 +435,8 @@ def url_pins(entries: list[dict]) -> dict[str, tuple[str, int | None, int | None
         for asset in e.get("assets", []) if isinstance(e.get("assets"), list) else []:
             if isinstance(asset, dict) and asset.get("url"):
                 add(asset["url"], asset.get("sha256"), asset.get("size"), None, owner)
+        for _, source in remote_sources(e):
+            add(source.get("url"), source.get("sha256"), source.get("size"), source.get("maxBytes"), owner)
     return pins
 
 

@@ -10,10 +10,10 @@
       "model": "NES / Famicom",
       "core": "nes",
       "emulatorName": "fceumm",
-      "emulatorLicense": "GPL-3.0",
+      "emulatorLicense": "GPL-2.0",
       "version": "1.0.0",
       "port": 8090,
-      "license": "GPL-3.0",
+      "license": "GPL-2.0",
       "licenseNote": "EmulatorJS is GPL-3.0; each libretro core is fetched from the pinned CDN at run time and is not re-hosted here."
     },
     {
@@ -38,11 +38,11 @@
       "model": "SNES",
       "core": "snes9x",
       "emulatorName": "snes9x",
-      "emulatorLicense": "GPL-2.0",
+      "emulatorLicense": "LicenseRef-Snes9x",
       "version": "1.0.0",
       "port": 8092,
-      "license": "GPL-2.0",
-      "licenseNote": "EmulatorJS is GPL-3.0; each libretro core is fetched from the pinned CDN at run time and is not re-hosted here."
+      "license": "LicenseRef-Snes9x",
+      "licenseNote": "Snes9x uses its own non-commercial licence (not GPL). The core is fetched from the pinned EmulatorJS CDN at run time and is not re-hosted here; EmulatorJS itself is GPL-3.0."
     },
     {
       "id": "ejs-gb-gambatte",
@@ -183,6 +183,76 @@
       "port": 8108,
       "license": "GPL-2.0",
       "licenseNote": "EmulatorJS is GPL-3.0; each libretro core is fetched from the pinned CDN at run time and is not re-hosted here."
+    },
+    {
+      "id": "ejs-md-genesis",
+      "kind": "console",
+      "name": "Mega Drive / Genesis (EmulatorJS Genesis Plus GX)",
+      "platform": "md",
+      "model": "Mega Drive / Genesis",
+      "core": "segaMD",
+      "emulatorName": "Genesis Plus GX",
+      "emulatorLicense": "LicenseRef-Genesis-Plus-GX",
+      "version": "1.0.0",
+      "port": 8110,
+      "license": "LicenseRef-Genesis-Plus-GX",
+      "licenseNote": "Genesis Plus GX uses its own non-commercial licence (not GPL). The core is fetched from the pinned EmulatorJS CDN at run time and is not re-hosted here; EmulatorJS itself is GPL-3.0."
+    },
+    {
+      "id": "ejs-md-picodrive",
+      "kind": "console",
+      "name": "Mega Drive / Genesis (EmulatorJS PicoDrive)",
+      "platform": "md",
+      "model": "Mega Drive / Genesis",
+      "core": "picodrive",
+      "emulatorName": "PicoDrive",
+      "emulatorLicense": "LicenseRef-PicoDrive",
+      "version": "1.0.0",
+      "port": 8111,
+      "license": "LicenseRef-PicoDrive",
+      "licenseNote": "PicoDrive uses its own non-commercial licence (MAME-style, not GPL). The core is fetched from the pinned EmulatorJS CDN at run time and is not re-hosted here; EmulatorJS itself is GPL-3.0."
+    },
+    {
+      "id": "ejs-sms-picodrive",
+      "kind": "console",
+      "name": "Sega Master System (EmulatorJS PicoDrive)",
+      "platform": "sms",
+      "model": "Sega Master System",
+      "core": "picodrive",
+      "emulatorName": "PicoDrive",
+      "emulatorLicense": "LicenseRef-PicoDrive",
+      "version": "1.0.0",
+      "port": 8112,
+      "license": "LicenseRef-PicoDrive",
+      "licenseNote": "PicoDrive uses its own non-commercial licence (MAME-style, not GPL). The core is fetched from the pinned EmulatorJS CDN at run time and is not re-hosted here; EmulatorJS itself is GPL-3.0."
+    },
+    {
+      "id": "ejs-lynx-handy",
+      "kind": "console",
+      "name": "Atari Lynx (EmulatorJS Handy)",
+      "platform": "lynx",
+      "model": "Atari Lynx",
+      "core": "lynx",
+      "emulatorName": "Handy",
+      "emulatorLicense": "Zlib",
+      "version": "1.0.0",
+      "port": 8113,
+      "license": "Zlib",
+      "licenseNote": "EmulatorJS is GPL-3.0; each libretro core is fetched from the pinned CDN at run time and is not re-hosted here. No lynxboot.img is supplied: the core runs headerless .lnx carts with its built-in boot emulation."
+    },
+    {
+      "id": "ejs-a5200-a5200",
+      "kind": "console",
+      "name": "Atari 5200 (EmulatorJS a5200)",
+      "platform": "a5200",
+      "model": "Atari 5200",
+      "core": "atari5200",
+      "emulatorName": "a5200",
+      "emulatorLicense": "GPL-2.0",
+      "version": "1.0.0",
+      "port": 8114,
+      "license": "GPL-2.0",
+      "licenseNote": "EmulatorJS is GPL-3.0; each libretro core is fetched from the pinned CDN at run time and is not re-hosted here. No 5200 BIOS is supplied: the a5200 core uses its built-in replacement BIOS."
     }
   ],
   "controllers": [
@@ -792,6 +862,17 @@
           "start": "start",
           "back": "back",
           "dpad": "dpad"
+        },
+        "lynx": {
+          "a": "south",
+          "b": "east",
+          "x": "west",
+          "y": "north",
+          "lb": "lb",
+          "rb": "rb",
+          "start": "start",
+          "back": "back",
+          "dpad": "dpad"
         }
       },
       "keyboardFallback": {
@@ -1031,6 +1112,17 @@
           "start": "start",
           "select": "back",
           "dpad": "dpad"
+        },
+        "lynx": {
+          "cross": "south",
+          "circle": "east",
+          "square": "west",
+          "triangle": "north",
+          "l1": "lb",
+          "r1": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
         }
       },
       "keyboardFallback": {
@@ -1149,6 +1241,817 @@
       "files": [],
       "virtual": true,
       "note": "Item 187 QR phone controller: buttons use the A/B/SELECT/START/UP/DOWN/LEFT/RIGHT wire names from desktop/virtual-controller/input-map.cjs."
+    },
+    {
+      "id": "md-pad",
+      "kind": "controller",
+      "name": "Mega Drive 6-button pad",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Mega Drive / Genesis six-button pad. Positions follow the Kitty player shell: A on east, B on south, C on west; X/Y/Z on LB/north/RB; Mode on Back.",
+      "tags": [
+        "md",
+        "genesis",
+        "gamepad",
+        "six-button"
+      ],
+      "gamepads": 1,
+      "buttons": [
+        "a",
+        "b",
+        "c",
+        "x",
+        "y",
+        "z",
+        "start",
+        "mode",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "md": {
+          "a": "east",
+          "b": "south",
+          "c": "west",
+          "x": "lb",
+          "y": "north",
+          "z": "rb",
+          "start": "start",
+          "mode": "back",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "Z",
+        "b": "X",
+        "c": "C",
+        "x": "S",
+        "y": "A",
+        "z": "D",
+        "start": "Enter",
+        "mode": "Shift",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "files": []
+    },
+    {
+      "id": "lynx-pad",
+      "kind": "controller",
+      "name": "Atari Lynx pad",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Atari Lynx: A and B, Option 1 and 2, Pause, D-pad. Positions follow the Kitty player shell (Lynx A on west, B on south).",
+      "tags": [
+        "lynx",
+        "atari",
+        "gamepad"
+      ],
+      "gamepads": 1,
+      "buttons": [
+        "a",
+        "b",
+        "option1",
+        "option2",
+        "pause",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "lynx": {
+          "a": "west",
+          "b": "south",
+          "option1": "lb",
+          "option2": "rb",
+          "pause": "start",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "C",
+        "b": "Z",
+        "option1": "S",
+        "option2": "D",
+        "pause": "Enter",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "files": []
+    },
+    {
+      "id": "a5200-pad",
+      "kind": "controller",
+      "name": "Atari 5200 controller",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Atari 5200: two fire buttons, Start, Pause, Reset and the analogue stick read as a D-pad.",
+      "tags": [
+        "a5200",
+        "atari",
+        "gamepad"
+      ],
+      "gamepads": 1,
+      "buttons": [
+        "fire1",
+        "fire2",
+        "start",
+        "pause",
+        "reset",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "a5200": {
+          "fire1": "south",
+          "fire2": "east",
+          "start": "start",
+          "pause": "back",
+          "reset": "north",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "fire1": "Z",
+        "fire2": "X",
+        "start": "Enter",
+        "pause": "Shift",
+        "reset": "A",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "files": []
+    },
+    {
+      "id": "8bitdo-pad",
+      "kind": "controller",
+      "name": "8BitDo-style pad (SN30 / Pro 2)",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "8BitDo SN30 / Pro 2 class pads in X-input or D-input mode: Nintendo button labels (A right, B bottom), shoulders, Start/Select. Reports the W3C standard mapping in browsers.",
+      "tags": [
+        "generic",
+        "8bitdo",
+        "gamepad"
+      ],
+      "gamepads": 4,
+      "buttons": [
+        "a",
+        "b",
+        "x",
+        "y",
+        "l",
+        "r",
+        "start",
+        "select",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "nes": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "snes": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "gb": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "gbc": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "gba": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "sms": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "md": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "a2600": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "a5200": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "lynx": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "ngp": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "ws": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        },
+        "vb": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "start": "start",
+          "select": "back",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "X",
+        "b": "Z",
+        "x": "Y",
+        "y": "A",
+        "l": "W",
+        "r": "Q",
+        "start": "Enter",
+        "select": "Shift",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "files": []
+    },
+    {
+      "id": "switch-pro-pad",
+      "kind": "controller",
+      "name": "Switch Pro-style pad",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Nintendo Switch Pro-style controller: Nintendo labels (A right, B bottom, X top, Y left), L/R, ZL/ZR, Plus/Minus. Browsers expose it with the W3C standard mapping.",
+      "tags": [
+        "generic",
+        "switch",
+        "gamepad"
+      ],
+      "gamepads": 4,
+      "buttons": [
+        "a",
+        "b",
+        "x",
+        "y",
+        "l",
+        "r",
+        "zl",
+        "zr",
+        "plus",
+        "minus",
+        "dpad"
+      ],
+      "defaultMapping": {
+        "nes": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "snes": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "gb": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "gbc": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "gba": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "sms": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "md": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "a2600": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "a5200": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "lynx": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "ngp": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "ws": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        },
+        "vb": {
+          "a": "east",
+          "b": "south",
+          "x": "north",
+          "y": "west",
+          "l": "lb",
+          "r": "rb",
+          "zl": "lt",
+          "zr": "rt",
+          "plus": "start",
+          "minus": "back",
+          "dpad": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "a": "X",
+        "b": "Z",
+        "x": "Y",
+        "y": "A",
+        "l": "W",
+        "r": "Q",
+        "plus": "Enter",
+        "minus": "Shift",
+        "dpad": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "files": []
+    },
+    {
+      "id": "arcade-stick",
+      "kind": "controller",
+      "name": "Arcade stick (8-button)",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Eight-button arcade stick or fight pad in standard mapping: top row 1-2-3, bottom row 4-5-6, plus two extra buttons, Start and Select. Bottom row carries the console's main buttons.",
+      "tags": [
+        "generic",
+        "arcade",
+        "stick"
+      ],
+      "gamepads": 2,
+      "buttons": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "start",
+        "select",
+        "stick"
+      ],
+      "defaultMapping": {
+        "nes": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "snes": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "gb": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "gbc": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "gba": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "sms": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "md": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "a2600": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "a5200": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "lynx": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "ngp": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "ws": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        },
+        "vb": {
+          "b1": "west",
+          "b2": "north",
+          "b3": "rb",
+          "b4": "south",
+          "b5": "east",
+          "b6": "rt",
+          "b7": "lb",
+          "b8": "lt",
+          "start": "start",
+          "select": "back",
+          "stick": "dpad"
+        }
+      },
+      "keyboardFallback": {
+        "b4": "Z",
+        "b5": "X",
+        "b1": "A",
+        "b2": "Y",
+        "start": "Enter",
+        "select": "Shift",
+        "stick": "Arrow keys"
+      },
+      "targets": [
+        "south",
+        "east",
+        "west",
+        "north",
+        "lb",
+        "rb",
+        "lt",
+        "rt",
+        "start",
+        "back",
+        "dpad"
+      ],
+      "files": []
     }
   ],
   "games": [
@@ -1838,7 +2741,7 @@
       "licenseFile": "licenses/galaxy-patrol-MIT.txt",
       "licenseMetaSource": "https://github.com/rlannon/NES_GalaxyPatrol",
       "sourceUrl": "https://github.com/rlannon/NES_GalaxyPatrol",
-      "url": "https://raw.githubusercontent.com/rlannon/NES_GalaxyPatrol/master/galaxypatrol.nes",
+      "url": "https://raw.githubusercontent.com/rlannon/NES_GalaxyPatrol/f969ada9ee7fd4e6a403a6f2fad58f9ff1f40f1c/galaxypatrol.nes",
       "fileName": "galaxypatrol.nes",
       "sha256": "97c1757ffd6a5bc1a591809b2b0f8988741f61f6abd82889c148ecae8a2f471f",
       "size": 49168,
@@ -1864,7 +2767,7 @@
       "licenseFile": "licenses/falling-nes-MIT.txt",
       "licenseMetaSource": "https://github.com/xram64/falling-nes",
       "sourceUrl": "https://github.com/xram64/falling-nes",
-      "url": "https://raw.githubusercontent.com/xram64/falling-nes/master/falling.nes",
+      "url": "https://raw.githubusercontent.com/xram64/falling-nes/48f22c8c5479d28ee9d664409d7f947d7b49e037/falling.nes",
       "fileName": "falling.nes",
       "sha256": "e22b947542c2d7e595bf84725b333be7af8189c5965b9c53e356a249c7d79943",
       "size": 40976,
@@ -1967,7 +2870,7 @@
       "licenseFile": "licenses/roborun-nes-GPL-3.0.txt",
       "licenseMetaSource": "https://github.com/heaven-hm/roborun-nes",
       "sourceUrl": "https://github.com/heaven-hm/roborun-nes",
-      "url": "https://raw.githubusercontent.com/heaven-hm/roborun-nes/master/build/RoboRun-NES_1.1.nes",
+      "url": "https://raw.githubusercontent.com/heaven-hm/roborun-nes/9fbc4643aac1fce6c4284fc1ef7cc54c8a659acd/build/RoboRun-NES_1.1.nes",
       "fileName": "RoboRun-NES_1.1.nes",
       "sha256": "16a3c5d52d8f4d71322e2e24530c66292c015f5969d38ace826a9231eb5ea516",
       "size": 40976,
@@ -2018,7 +2921,7 @@
       "licenseFile": "licenses/pipes-2600-MIT.txt",
       "licenseMetaSource": "https://github.com/albf/pipes-2600",
       "sourceUrl": "https://github.com/albf/pipes-2600",
-      "url": "https://raw.githubusercontent.com/albf/pipes-2600/master/pipe2600.bin",
+      "url": "https://raw.githubusercontent.com/albf/pipes-2600/bc049416280b311873265b1f8563507a39844f8e/pipe2600.bin",
       "fileName": "pipe2600.bin",
       "sha256": "5313fe8d2733d7d8e0ce5b53c4708552b8fb4daffe25fb5fb841cee350e7ff60",
       "size": 8192,
@@ -2068,7 +2971,7 @@
       "licenseFile": "licenses/cyloid-MIT.txt",
       "licenseMetaSource": "https://github.com/keithadler/cyloid",
       "sourceUrl": "https://github.com/keithadler/cyloid",
-      "url": "https://raw.githubusercontent.com/keithadler/cyloid/main/cyloid.rom",
+      "url": "https://raw.githubusercontent.com/keithadler/cyloid/3c76f17675b1c08e90b24d059439e9a0358a35e4/cyloid.rom",
       "fileName": "cyloid.rom",
       "sha256": "1f000378288dedd61cbb4970f53d66cbd82406bad5f48127db683d2c3954e12a",
       "size": 4096,
@@ -2180,6 +3083,221 @@
         "gpl-3.0"
       ],
       "hold": "License is inferred from the GPL-3.0 licence of the ps5-payload-dev/websrv repository that bundles the ROM, not stated by the game's own author. Held until the author's licence is confirmed."
+    },
+    {
+      "id": "genesis-dungeon-md",
+      "kind": "game",
+      "name": "Genesis Dungeon",
+      "version": "1.0.0",
+      "publisher": "Haroldo de Oliveira Pinheiro",
+      "description": "First-person grid dungeon crawler for the Mega Drive, a port of the author's own SMS game.",
+      "platform": "md",
+      "consoles": [
+        "ejs-md-genesis"
+      ],
+      "license": "MIT",
+      "licenseFile": "licenses/genesis-dungeon-md-MIT.txt",
+      "licenseMetaSource": "https://github.com/haroldo-ok/dungeon-crawler-md",
+      "sourceUrl": "https://github.com/haroldo-ok/dungeon-crawler-md",
+      "url": "https://raw.githubusercontent.com/haroldo-ok/dungeon-crawler-md/f228e04112534cbad52f66538516367e588d1cdd/genesis-dungeon.bin",
+      "fileName": "genesis-dungeon.bin",
+      "sha256": "ac965f60e3c0d307f2cb6697ffa537f463c3c5e6667a0691580e81b903971c5b",
+      "size": 1703936,
+      "tags": [
+        "md",
+        "homebrew",
+        "open-license",
+        "rpg"
+      ]
+    },
+    {
+      "id": "tuxemon-md",
+      "kind": "game",
+      "name": "Tuxemon MD",
+      "version": "1.0.0",
+      "publisher": "Haroldo de Oliveira Pinheiro (port), Tuxemon contributors (art and data)",
+      "description": "Work-in-progress Mega Drive port of the free monster-catching RPG Tuxemon (GPL-3.0, like Tuxemon itself).",
+      "platform": "md",
+      "consoles": [
+        "ejs-md-genesis",
+        "ejs-md-picodrive"
+      ],
+      "license": "GPL-3.0",
+      "licenseFile": "licenses/tuxemon-md-GPL-3.0.txt",
+      "licenseMetaSource": "https://github.com/haroldo-ok/tuxemon-md",
+      "sourceUrl": "https://github.com/haroldo-ok/tuxemon-md",
+      "url": "https://raw.githubusercontent.com/haroldo-ok/tuxemon-md/5a1e964587dc3a46c94003562b1cf494667ca52c/tuxemon-md.bin",
+      "fileName": "tuxemon-md.bin",
+      "sha256": "f50c164fa699682c83ba9037a45a9d13b93edb3556d6019be7a1204d7f57dbfe",
+      "size": 655360,
+      "tags": [
+        "md",
+        "homebrew",
+        "open-license",
+        "rpg",
+        "wip"
+      ]
+    },
+    {
+      "id": "royal-game-of-ur-md",
+      "kind": "game",
+      "name": "The Royal Game of Ur (Mega Drive)",
+      "version": "1.0.0",
+      "publisher": "slaapliedje",
+      "description": "The ancient board game of Ur against the CPU, Mega Drive build of a multi-platform homebrew.",
+      "platform": "md",
+      "consoles": [
+        "ejs-md-genesis",
+        "ejs-md-picodrive"
+      ],
+      "license": "GPL-3.0",
+      "licenseFile": "licenses/royal-game-of-ur-GPL-3.0.txt",
+      "licenseMetaSource": "https://github.com/slaapliedje/ur",
+      "sourceUrl": "https://github.com/slaapliedje/ur",
+      "url": "https://github.com/slaapliedje/ur/releases/download/v0.1.7/ur-genesis-v0.1.7.bin",
+      "fileName": "ur-genesis-v0.1.7.bin",
+      "sha256": "5425311180b658e997da9f0565f914f18dfe051f16490b80f266459128280491",
+      "size": 131072,
+      "tags": [
+        "md",
+        "homebrew",
+        "open-license",
+        "board"
+      ]
+    },
+    {
+      "id": "royal-game-of-ur-sms",
+      "kind": "game",
+      "name": "The Royal Game of Ur (Master System)",
+      "version": "1.0.0",
+      "publisher": "slaapliedje",
+      "description": "The ancient board game of Ur against the CPU, Master System build of a multi-platform homebrew.",
+      "platform": "sms",
+      "consoles": [
+        "ejs-sms-smsplus",
+        "ejs-sms-picodrive"
+      ],
+      "license": "GPL-3.0",
+      "licenseFile": "licenses/royal-game-of-ur-GPL-3.0.txt",
+      "licenseMetaSource": "https://github.com/slaapliedje/ur",
+      "sourceUrl": "https://github.com/slaapliedje/ur",
+      "url": "https://github.com/slaapliedje/ur/releases/download/v0.1.7/ur-sms-v0.1.7.sms",
+      "fileName": "ur-sms-v0.1.7.sms",
+      "sha256": "43fc4612453dbe319655143b06ccfa20f07bf24b75c7e8740925fd2f405d7b69",
+      "size": 32768,
+      "tags": [
+        "sms",
+        "homebrew",
+        "open-license",
+        "board"
+      ]
+    },
+    {
+      "id": "scorched-sms",
+      "kind": "game",
+      "name": "Scorched SMS",
+      "version": "1.0.0",
+      "publisher": "Haroldo de Oliveira Pinheiro",
+      "description": "Turn-based artillery duel for the Master System; all code and graphics original.",
+      "platform": "sms",
+      "consoles": [
+        "ejs-sms-smsplus",
+        "ejs-sms-picodrive"
+      ],
+      "license": "MIT",
+      "licenseFile": "licenses/scorched-sms-MIT.txt",
+      "licenseMetaSource": "https://github.com/haroldo-ok/scorched-sms",
+      "sourceUrl": "https://github.com/haroldo-ok/scorched-sms",
+      "url": "https://raw.githubusercontent.com/haroldo-ok/scorched-sms/be26855daf6b1b51fd29046252427a0d2d295ef0/scorched-sms.sms",
+      "fileName": "scorched-sms.sms",
+      "sha256": "2b3d393edd1c5d7803eb028484724bcc98e17a82adb8cc0bd3f034292d0f1087",
+      "size": 49152,
+      "tags": [
+        "sms",
+        "homebrew",
+        "open-license",
+        "strategy",
+        "2-player"
+      ]
+    },
+    {
+      "id": "sms-dungeon",
+      "kind": "game",
+      "name": "SMS Dungeon",
+      "version": "1.0.0",
+      "publisher": "Haroldo de Oliveira Pinheiro",
+      "description": "First-person grid dungeon crawler for the Master System.",
+      "platform": "sms",
+      "consoles": [
+        "ejs-sms-smsplus",
+        "ejs-sms-picodrive"
+      ],
+      "license": "MIT",
+      "licenseFile": "licenses/sms-dungeon-MIT.txt",
+      "licenseMetaSource": "https://github.com/haroldo-ok/dungeon-crawler-sms",
+      "sourceUrl": "https://github.com/haroldo-ok/dungeon-crawler-sms",
+      "url": "https://raw.githubusercontent.com/haroldo-ok/dungeon-crawler-sms/f3bfcb703eb1ff85dc19f5b40067d126cda57d21/dungeon.sms",
+      "fileName": "dungeon.sms",
+      "sha256": "d31c1f2da0f6193341295a4f98e3bc4a8755a53397d3f8d2716f51dc70117f44",
+      "size": 1048576,
+      "tags": [
+        "sms",
+        "homebrew",
+        "open-license",
+        "rpg"
+      ]
+    },
+    {
+      "id": "tree-jumper-lynx",
+      "kind": "game",
+      "name": "Tree Jumper",
+      "version": "1.0.0",
+      "publisher": "OldAtAtari",
+      "description": "Jump over the rolling trees: a small, heavily commented Atari Lynx game.",
+      "platform": "lynx",
+      "consoles": [
+        "ejs-lynx-handy"
+      ],
+      "license": "GPL-3.0",
+      "licenseFile": "licenses/tree-jumper-lynx-GPL-3.0.txt",
+      "licenseMetaSource": "https://github.com/OldAtAtari/TreeJumper",
+      "sourceUrl": "https://github.com/OldAtAtari/TreeJumper",
+      "url": "https://raw.githubusercontent.com/OldAtAtari/TreeJumper/a5134a5e0a3bbf8ccf9e6ab7b12390bbfa1cb299/cart/treeJumper.lnx",
+      "fileName": "treeJumper.lnx",
+      "sha256": "dded012c69f5536b0b3046d23e378465c7d06aa18718a3cdc9e0f7220d4da77a",
+      "size": 27590,
+      "tags": [
+        "lynx",
+        "homebrew",
+        "open-license",
+        "action"
+      ]
+    },
+    {
+      "id": "lost-miner-5200",
+      "kind": "game",
+      "name": "Curse of the Lost Miner",
+      "version": "1.0.0",
+      "publisher": "8bitworkshop",
+      "description": "Platform game for the Atari 5200: climb ladders and jump rocks to escape the mine.",
+      "platform": "a5200",
+      "consoles": [
+        "ejs-a5200-a5200"
+      ],
+      "license": "CC0-1.0",
+      "licenseFile": "licenses/lost-miner-5200-CC0-1.0.txt",
+      "licenseMetaSource": "https://github.com/8bitworkshop/culomin5200",
+      "sourceUrl": "https://github.com/8bitworkshop/culomin5200",
+      "url": "https://raw.githubusercontent.com/8bitworkshop/culomin5200/264b79652bc4991ae1276fc8f12e23f28afcea30/bin/main.c.rom",
+      "fileName": "main.c.rom",
+      "sha256": "f8313f6f72c9fdb23cbc9ac2a2b7744bd47e539bcc2d073b555475e05e28e2b8",
+      "size": 16384,
+      "tags": [
+        "a5200",
+        "homebrew",
+        "open-license",
+        "platformer"
+      ]
     }
   ]
 }

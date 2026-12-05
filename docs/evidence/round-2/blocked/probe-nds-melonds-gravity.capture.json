@@ -1,0 +1,341 @@
+{
+  "at": "2026-12-05T12:27:50.124Z",
+  "entry": "probe-nds-melonds-gravity",
+  "platform": "nds",
+  "core": "melonds",
+  "profile": "probe",
+  "playerUrl": "http://127.0.0.1:9681/",
+  "shell": {
+    "marker": true,
+    "config": {
+      "id": "probe-melonds",
+      "engine": "emulatorjs",
+      "core": "melonds",
+      "platform": "nds"
+    }
+  },
+  "state": {
+    "started": true,
+    "paused": false,
+    "system": "melonds",
+    "core": "melonds"
+  },
+  "gamepadStatus": "Gamepad: connected",
+  "idleControl": {
+    "before": "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "idle": "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "staticWithoutInput": true
+  },
+  "inputs": [
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    },
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    },
+    {
+      "button": "b",
+      "target": "south",
+      "index": 0
+    },
+    {
+      "button": "right",
+      "target": "dpad-right",
+      "index": 15
+    },
+    {
+      "button": "a",
+      "target": "east",
+      "index": 1
+    },
+    {
+      "button": "down",
+      "target": "dpad-down",
+      "index": 13
+    },
+    {
+      "button": "c",
+      "target": "west",
+      "index": 2
+    },
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    }
+  ],
+  "stepFrames": [
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+    "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53"
+  ],
+  "frames": {
+    "before": {
+      "file": "frames/probe-nds-melonds-gravity-before.png",
+      "bytes": 56299,
+      "sha256": "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+      "frameCount": 305
+    },
+    "idle": {
+      "file": "frames/probe-nds-melonds-gravity-idle.png",
+      "bytes": 56299,
+      "sha256": "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+      "frameCount": 461
+    },
+    "after": {
+      "file": "frames/probe-nds-melonds-gravity-after.png",
+      "bytes": 56299,
+      "sha256": "b4d6948e1280fa9befe004f0863d469ff0b6b9869064ab3a34a3678e7d1c0d53",
+      "frameCount": 1089
+    }
+  },
+  "distinctFrames": 1,
+  "inputLog": {
+    "gamepad": [
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:39.643Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:39.946Z"
+      },
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:40.743Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:41.047Z"
+      },
+      {
+        "index": 0,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:41.842Z"
+      },
+      {
+        "index": 0,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:42.145Z"
+      },
+      {
+        "index": 15,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:42.943Z"
+      },
+      {
+        "index": 15,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:43.245Z"
+      },
+      {
+        "index": 1,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:44.045Z"
+      },
+      {
+        "index": 1,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:44.348Z"
+      },
+      {
+        "index": 13,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:45.160Z"
+      },
+      {
+        "index": 13,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:45.462Z"
+      },
+      {
+        "index": 2,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:46.280Z"
+      },
+      {
+        "index": 2,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:46.589Z"
+      },
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:47.393Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:47.696Z"
+      }
+    ],
+    "core": [
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473659654,
+        "iso": "2026-12-05T12:27:39.654Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473659949,
+        "iso": "2026-12-05T12:27:39.949Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473660753,
+        "iso": "2026-12-05T12:27:40.753Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473661049,
+        "iso": "2026-12-05T12:27:41.049Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473661853,
+        "iso": "2026-12-05T12:27:41.853Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473662149,
+        "iso": "2026-12-05T12:27:42.149Z"
+      },
+      {
+        "button": "DPAD_RIGHT",
+        "index": 7,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473662953,
+        "iso": "2026-12-05T12:27:42.953Z"
+      },
+      {
+        "button": "DPAD_RIGHT",
+        "index": 7,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473663249,
+        "iso": "2026-12-05T12:27:43.249Z"
+      },
+      {
+        "button": "BUTTON_4",
+        "index": 1,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473664049,
+        "iso": "2026-12-05T12:27:44.049Z"
+      },
+      {
+        "button": "BUTTON_4",
+        "index": 1,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473664349,
+        "iso": "2026-12-05T12:27:44.349Z"
+      },
+      {
+        "button": "DPAD_DOWN",
+        "index": 5,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473665169,
+        "iso": "2026-12-05T12:27:45.169Z"
+      },
+      {
+        "button": "DPAD_DOWN",
+        "index": 5,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473665470,
+        "iso": "2026-12-05T12:27:45.470Z"
+      },
+      {
+        "button": "BUTTON_1",
+        "index": 8,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473666285,
+        "iso": "2026-12-05T12:27:46.285Z"
+      },
+      {
+        "button": "BUTTON_1",
+        "index": 8,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473666599,
+        "iso": "2026-12-05T12:27:46.599Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473667400,
+        "iso": "2026-12-05T12:27:47.400Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473667700,
+        "iso": "2026-12-05T12:27:47.700Z"
+      }
+    ]
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 501 (Unsupported method ('HEAD'))"
+  ],
+  "events": [
+    {
+      "at": "2026-12-05T12:27:29.880Z",
+      "event": "goto",
+      "status": 200
+    },
+    {
+      "at": "2026-12-05T12:27:30.140Z",
+      "event": "shell-play-click"
+    }
+  ],
+  "checks": {
+    "player_http_ok": true,
+    "kitty_shell": true,
+    "emulator_started": true,
+    "core_matches": true,
+    "frame_captured": true,
+    "gamepad_seen_by_shell": true,
+    "input_reached_core": true,
+    "frame_changed_after_input": false
+  },
+  "status": "FAIL"
+}

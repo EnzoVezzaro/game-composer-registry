@@ -1,0 +1,390 @@
+{
+  "session": 31,
+  "sandbox": "kr2-31-ejs-snes-snes9x",
+  "consoleId": "ejs-snes-snes9x",
+  "gameId": "pocket-bugs",
+  "controllerId": "switch-pro-pad",
+  "platform": "snes",
+  "start": "2026-12-05T12:16:18+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "snes: started http://127.0.0.1:52972/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:16:42.483Z",
+    "entry": "s31-ejs-snes-snes9x__pocket-bugs__switch-pro-pad",
+    "platform": "snes",
+    "core": "snes9x",
+    "profile": "switch-pro-pad",
+    "playerUrl": "http://127.0.0.1:52972/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-snes-snes9x",
+        "engine": "emulatorjs",
+        "core": "snes9x",
+        "platform": "snes"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "snes9x",
+      "core": "snes9x"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "133910d25d50bf5c179c440e622e1cd401a15e6c35c0f1f309e6a3ca167bacf9",
+      "idle": "133910d25d50bf5c179c440e622e1cd401a15e6c35c0f1f309e6a3ca167bacf9",
+      "staticWithoutInput": true
+    },
+    "inputs": [
+      {
+        "button": "plus",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "plus",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "b",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "a",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "y",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "x",
+        "target": "north",
+        "index": 3
+      },
+      {
+        "button": "plus",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s31-ejs-snes-snes9x__pocket-bugs__switch-pro-pad-before.png",
+        "bytes": 33837,
+        "sha256": "133910d25d50bf5c179c440e622e1cd401a15e6c35c0f1f309e6a3ca167bacf9",
+        "frameCount": 304
+      },
+      "idle": {
+        "file": "frames/s31-ejs-snes-snes9x__pocket-bugs__switch-pro-pad-idle.png",
+        "bytes": 33837,
+        "sha256": "133910d25d50bf5c179c440e622e1cd401a15e6c35c0f1f309e6a3ca167bacf9",
+        "frameCount": 460
+      },
+      "after": {
+        "file": "frames/s31-ejs-snes-snes9x__pocket-bugs__switch-pro-pad-after.png",
+        "bytes": 15549,
+        "sha256": "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+        "frameCount": 1145
+      }
+    },
+    "distinctFrames": 2,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:31.052Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:31.356Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:32.133Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:32.437Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:33.234Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:33.536Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:34.330Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:34.635Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:35.415Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:35.720Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:36.517Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:36.819Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:37.618Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:37.919Z"
+        },
+        {
+          "index": 3,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:38.713Z"
+        },
+        {
+          "index": 3,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:39.020Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:16:39.801Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:16:40.104Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472991066,
+          "iso": "2026-12-05T12:16:31.066Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472991360,
+          "iso": "2026-12-05T12:16:31.360Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472992149,
+          "iso": "2026-12-05T12:16:32.149Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472992449,
+          "iso": "2026-12-05T12:16:32.449Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472993244,
+          "iso": "2026-12-05T12:16:33.244Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472993546,
+          "iso": "2026-12-05T12:16:33.546Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472994332,
+          "iso": "2026-12-05T12:16:34.332Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472994648,
+          "iso": "2026-12-05T12:16:34.648Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472995416,
+          "iso": "2026-12-05T12:16:35.416Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472995731,
+          "iso": "2026-12-05T12:16:35.731Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472996526,
+          "iso": "2026-12-05T12:16:36.526Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472996832,
+          "iso": "2026-12-05T12:16:36.832Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472997628,
+          "iso": "2026-12-05T12:16:37.628Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472997933,
+          "iso": "2026-12-05T12:16:37.933Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472998716,
+          "iso": "2026-12-05T12:16:38.716Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472999030,
+          "iso": "2026-12-05T12:16:39.030Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472999814,
+          "iso": "2026-12-05T12:16:39.814Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796473000115,
+          "iso": "2026-12-05T12:16:40.115Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:16:21.306Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:16:21.535Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "snes: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:16:42+00:00"
+}

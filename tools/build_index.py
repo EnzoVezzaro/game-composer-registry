@@ -27,7 +27,7 @@ SPEC = json.loads((ROOT / "tools" / "catalog-spec.json").read_text(encoding="utf
 # Entry version for the original entries (unchanged since 1.0.0).
 REGISTRY_VERSION = "1.0.0"
 # Catalog release: date-based, matches the git tag (YYYY.MM.DD). Bump on release.
-CATALOG_VERSION = "2026.11.29"
+CATALOG_VERSION = "2026.11.29.1"
 PUBLISHER = "Game Composer"
 
 JSNES_URL = "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js"
@@ -98,7 +98,7 @@ CONSOLES = [
         emulator={"name": "EmulatorJS", "version": "4.2.3",
                   "source": {"url": EJS_URL, "sha256": EJS_SHA, "maxBytes": 1048576},
                   "license": "GPL-3.0", "sourceUrl": "https://github.com/EmulatorJS/EmulatorJS"},
-        license="GPL-3.0", licenseNote="Emulator is fetched from the EmulatorJS CDN at run time; it is not redistributed here.",
+        license="GPL-3.0", licenseNote="Emulator is fetched from the EmulatorJS CDN at run time; it is not redistributed here. The license field is EmulatorJS's; its snes9x core has its own non-commercial licence.",
         supportedControls=SNES_BUTTONS, tags=["snes", "16-bit", "browser"],
         icon=file_entry(ROOT / "consoles/emulatorjs-snes/icon.svg"),
         buildContext="consoles/emulatorjs-snes/image",

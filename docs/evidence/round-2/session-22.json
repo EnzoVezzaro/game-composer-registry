@@ -1,0 +1,390 @@
+{
+  "session": 22,
+  "sandbox": "kr2-22-ejs-sms-smsplus",
+  "consoleId": "ejs-sms-smsplus",
+  "gameId": "scorched-sms",
+  "controllerId": "switch-pro-pad",
+  "platform": "sms",
+  "start": "2026-12-05T12:12:49+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "sms: started http://127.0.0.1:52713/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:13:12.380Z",
+    "entry": "s22-ejs-sms-smsplus__scorched-sms__switch-pro-pad",
+    "platform": "sms",
+    "core": "segaMS",
+    "profile": "switch-pro-pad",
+    "playerUrl": "http://127.0.0.1:52713/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-sms-smsplus",
+        "engine": "emulatorjs",
+        "core": "segaMS",
+        "platform": "sms"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "segaMS",
+      "core": "smsplus"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "1580dae410c069d2a5fa86d9f6bf9ef9e77ff87fa89ca185e9600dd5b3d1c184",
+      "idle": "1580dae410c069d2a5fa86d9f6bf9ef9e77ff87fa89ca185e9600dd5b3d1c184",
+      "staticWithoutInput": true
+    },
+    "inputs": [
+      {
+        "button": "plus",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "plus",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "b",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "a",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "y",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "x",
+        "target": "north",
+        "index": 3
+      },
+      {
+        "button": "plus",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "1580dae410c069d2a5fa86d9f6bf9ef9e77ff87fa89ca185e9600dd5b3d1c184",
+      "ad29a38e6895852b78ab4600efe4b347a01f3ff1590ed24f9403c1f607c8f24e",
+      "02f0960fda41833b0e58222bc712d57866b731eb417c3bef9dff348002332341",
+      "02f0960fda41833b0e58222bc712d57866b731eb417c3bef9dff348002332341",
+      "faa5cd7389da5eb72abe0b723e70b8d4a38d23aa5183725201b92c5851b76d1c",
+      "1bdcc7e2aff4a08e3adb3c18f30f132116282399727ad776c6ceeabd57677527",
+      "1bdcc7e2aff4a08e3adb3c18f30f132116282399727ad776c6ceeabd57677527",
+      "1bdcc7e2aff4a08e3adb3c18f30f132116282399727ad776c6ceeabd57677527",
+      "1bdcc7e2aff4a08e3adb3c18f30f132116282399727ad776c6ceeabd57677527"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s22-ejs-sms-smsplus__scorched-sms__switch-pro-pad-before.png",
+        "bytes": 21127,
+        "sha256": "1580dae410c069d2a5fa86d9f6bf9ef9e77ff87fa89ca185e9600dd5b3d1c184",
+        "frameCount": 307
+      },
+      "idle": {
+        "file": "frames/s22-ejs-sms-smsplus__scorched-sms__switch-pro-pad-idle.png",
+        "bytes": 21127,
+        "sha256": "1580dae410c069d2a5fa86d9f6bf9ef9e77ff87fa89ca185e9600dd5b3d1c184",
+        "frameCount": 463
+      },
+      "after": {
+        "file": "frames/s22-ejs-sms-smsplus__scorched-sms__switch-pro-pad-after.png",
+        "bytes": 19116,
+        "sha256": "1bdcc7e2aff4a08e3adb3c18f30f132116282399727ad776c6ceeabd57677527",
+        "frameCount": 1151
+      }
+    },
+    "distinctFrames": 5,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:00.915Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:01.217Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:02.014Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:02.318Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:03.113Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:03.417Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:04.211Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:04.512Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:05.312Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:05.613Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:06.412Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:06.715Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:07.512Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:07.816Z"
+        },
+        {
+          "index": 3,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:08.611Z"
+        },
+        {
+          "index": 3,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:08.915Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:13:09.708Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:13:10.011Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472780925,
+          "iso": "2026-12-05T12:13:00.925Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472781223,
+          "iso": "2026-12-05T12:13:01.223Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472782023,
+          "iso": "2026-12-05T12:13:02.023Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472782323,
+          "iso": "2026-12-05T12:13:02.323Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472783123,
+          "iso": "2026-12-05T12:13:03.123Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472783423,
+          "iso": "2026-12-05T12:13:03.423Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472784223,
+          "iso": "2026-12-05T12:13:04.223Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472784523,
+          "iso": "2026-12-05T12:13:04.523Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472785323,
+          "iso": "2026-12-05T12:13:05.323Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472785623,
+          "iso": "2026-12-05T12:13:05.623Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472786423,
+          "iso": "2026-12-05T12:13:06.423Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472786723,
+          "iso": "2026-12-05T12:13:06.723Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472787523,
+          "iso": "2026-12-05T12:13:07.523Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472787823,
+          "iso": "2026-12-05T12:13:07.823Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472788623,
+          "iso": "2026-12-05T12:13:08.623Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472788923,
+          "iso": "2026-12-05T12:13:08.923Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472789723,
+          "iso": "2026-12-05T12:13:09.723Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472790023,
+          "iso": "2026-12-05T12:13:10.023Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:12:52.071Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:12:52.279Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "sms: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:13:12+00:00"
+}

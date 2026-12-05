@@ -21,9 +21,31 @@ Where the bytes live:
 
 Emulators and cores are never re-hosted; consoles fetch them from a pinned CDN URL at run time.
 
+### Every source is a local path or a remote URL
+
+Any file an entry points at can be given in one of two forms, for every kind:
+
+| Form | Shape | Checked by |
+|---|---|---|
+| **Local** (bundled in this repo) | `{"path": "<repo-relative path>", "size": N, "sha256": "…"}` | the offline validator, against the bytes here |
+| **Remote** (upstream) | `{"url": "https://…", "sha256": "…", "size": N}` (or `maxBytes` when the exact size is not fixed) | `validate.py --online` and the client on every download |
+
+Never both in one object. Where it applies:
+
+| Kind | Field | Local example | Remote example |
+|---|---|---|---|
+| console | `emulator.source` (and the same object in `manifest.emulator.source`) | a script copied into the image folder | the pinned EmulatorJS `loader.js` (all EmulatorJS consoles) |
+| console | `buildContext` (the runtime image) | `"consoles/<id>/image"` (a folder with a `Dockerfile`) | `{url, sha256, size}` of a build-context archive |
+| game | `rom` | `"bundled": true, "path": "games/<id>/<file>"` (permissive licences only; an upstream `url` may be kept alongside) | `"bundled": false, "url", "sha256", "size"` |
+| controller | `layout` | `controllers/<id>/layout.svg` | `{url, sha256, size}` |
+| template | `manifest`, `assets[]` | `templates/<id>/gamecomposer.yml`, a bundled asset with `path` | `{url, sha256, size}`, an asset with `url` |
+| any | `icon`, `cover` | a file in the entry folder | `{url, sha256, size}` |
+
+Local files must also be listed in the entry's `files`; remote ones are downloaded by `--online`. URLs must be `https://`, and should point at a release asset or a fixed commit, not a branch.
+
 ## Adding an entry
 
-All tools are Python 3.10+ standard library. Nothing to install.
+The index tools are Python 3.10+ standard library. The player-page generator, `tools/build_players.cjs`, needs Node 18+ (no packages).
 
 ### A game, console or controller on EmulatorJS
 
@@ -46,7 +68,9 @@ Metadata lives in [`tools/catalog-spec.json`](tools/catalog-spec.json). File pin
 
 and put the license notice at `licenses/my-game-MIT.txt`.
 
-**Console:** copy an existing `consoles/ejs-*` folder to `consoles/<new-id>/`, then in `image/player.html` change the title, the aria label, the config block (`id`, `title`, `game`, `platform`, `core`, `width`, `height`) and `EJS_core`. Add an object to `consoles` with `id`, `name`, `platform`, `model`, `core`, `emulatorName`, `emulatorLicense`, `version`, `port` (unused by other consoles), `license` and `licenseNote`. Replace `icon.svg` with a placeholder (no console artwork).
+**Console:** add an object to `consoles` with `id`, `name`, `platform`, `model`, `core` (the `EJS_core` value: a system such as `segaMD` or a core name such as `picodrive`), `emulatorName`, `emulatorLicense`, `version`, `port` (unused by other consoles), `license` and `licenseNote`. Create `consoles/<new-id>/image/` with the `Dockerfile` and `serve.py` of an existing EmulatorJS console and a placeholder `icon.svg` (no console artwork), then run `node tools/build_players.cjs`: it writes `image/player.html` from the shared Kitty player shell in `tools/player-shell/`. Never edit a `player.html` by hand. A new platform also needs a row (resolution, keys) in `PLATFORMS` in that script.
+
+A core whose licence is not an SPDX id (Snes9x, Genesis Plus GX and PicoDrive have their own non-commercial terms) uses a `LicenseRef-…` id from `CORE_LICENSE_REFS` in the validator, and must explain the terms in `licenseNote`.
 
 **Controller:** add an object to `controllers` (`buttons`, `defaultMapping` per platform, `keyboardFallback`, `targets`, `gamepads`) and draw `controllers/<id>/layout.svg`.
 
@@ -61,6 +85,7 @@ Add `"hold": "<reason>"` to a spec entry to keep it out of `index.json` without 
 ## Running the validator
 
 ```sh
+node tools/build_players.cjs          # regenerate console player pages from tools/player-shell/
 python3 tools/build_index.py          # regenerate index.json and the README catalog
 python3 tools/validate.py             # must end with "0 errors"
 python3 tools/validate.py --online    # downloads every pinned URL; run it for new or changed URLs
@@ -74,11 +99,11 @@ CI runs the same offline checks on every push and pull request, and the online c
 
 ## Testing in a real session
 
-New consoles and controllers, and games on a new console, need proof that they actually run: in the Kitty app, create a sandbox from the console, game and controller, start it, and confirm the player page loads, the emulator starts, input reaches the game and the picture changes. Put what you saw (screenshots or logs) in the PR.
+New consoles and controllers, and games on a new console, need proof that they actually run: in the Kitty app, create a sandbox from the console, game and controller, start it, and confirm the player page loads, the emulator starts, input reaches the game and the picture changes. Put what you saw (screenshots or logs) in the PR. [`docs/ROUND-2.md`](docs/ROUND-2.md) shows the evidence format used for the catalog's own entries.
 
 ## Review checklist (for maintainers)
 
-- [ ] Validator offline and `--online` pass; `build_index.py --check` passes
+- [ ] Validator offline and `--online` pass; `build_index.py --check` and `build_players.cjs --check` pass
 - [ ] The license is the author's own, is an SPDX id, and its text is in `licenses/`
 - [ ] Not commercial, not a hack, no commercial characters or trademarks in name or art
 - [ ] No BIOS, firmware, box art or commercial assets anywhere in the diff

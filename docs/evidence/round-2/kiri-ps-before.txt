@@ -1,0 +1,38 @@
+gc-a71f1de93547-game Up 4 days
+gc-31077d5c63da-game Up 4 days
+gc-534269868c76-game Up 4 days
+gc-45bb216e066e-game Up 4 days
+gc-31782ebebf65-game Up 4 days
+gc-dc43ea573e9e-game Up 4 days
+gc-b789db4d8cb4-game Up 4 days
+gc-09d2de36aca4-game Up 4 days
+gc-a895763a2651-snes Exited (255) 5 days ago
+gc-92956360c851-nes Exited (0) 4 days ago
+gc-9a5f6aa5b095-gg Exited (255) 5 days ago
+gc-88ab51aabb12-md Exited (255) 5 days ago
+gc-7c345389a908_2-nes Exited (143) 4 days ago
+gc-48c2660f0130-snes Exited (255) 5 days ago
+gc-4bc8da8898f3-nes Exited (255) 5 days ago
+gc-379b34088a98-snes Exited (255) 5 days ago
+gc-379b34088a98-nes Exited (255) 5 days ago
+gc-16f69d203984-snes Exited (255) 5 days ago
+gc-41cc2c104eec-snes Exited (255) 5 days ago
+gc-probe-f783a722 Created
+gc-probe-159-temp2 Created
+gc-probe-159-temp5 Created
+gc-f9f907bb8480-nes Created
+gc-probe-159-b Created
+gc-probe-272ba8d5 Created
+gc-probe-159-temp3 Created
+gc-probe-159-a Created
+gc-probe-159-c Created
+gc-probe-159-temp Created
+gc-probe-159-temp4 Created
+gc-probe-159-temp6 Created
+gc-bac27303af6d-snes Created
+gc-c3936b76d0a4-nes Exited (255) 5 days ago
+gc-da3372f8c341-nes Exited (143) 7 days ago
+gc-2fd5246ce9d1-nes Exited (255) 5 days ago
+gc-e7b05b83e5f0-nes Exited (255) 5 days ago
+buildx_buildkit_kiri-build0 Up 5 days (Paused)
+machine-gamecomposer-probe Up 5 days

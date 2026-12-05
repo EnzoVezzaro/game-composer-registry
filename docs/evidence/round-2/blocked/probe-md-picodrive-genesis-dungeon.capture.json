@@ -1,0 +1,341 @@
+{
+  "at": "2026-12-05T12:27:05.722Z",
+  "entry": "probe-md-picodrive-genesis-dungeon",
+  "platform": "md",
+  "core": "picodrive",
+  "profile": "probe",
+  "playerUrl": "http://127.0.0.1:9471/",
+  "shell": {
+    "marker": true,
+    "config": {
+      "id": "probe-picodrive",
+      "engine": "emulatorjs",
+      "core": "picodrive",
+      "platform": "md"
+    }
+  },
+  "state": {
+    "started": true,
+    "paused": false,
+    "system": "picodrive",
+    "core": "picodrive"
+  },
+  "gamepadStatus": "Gamepad: connected",
+  "idleControl": {
+    "before": "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "idle": "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "staticWithoutInput": true
+  },
+  "inputs": [
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    },
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    },
+    {
+      "button": "b",
+      "target": "south",
+      "index": 0
+    },
+    {
+      "button": "right",
+      "target": "dpad-right",
+      "index": 15
+    },
+    {
+      "button": "a",
+      "target": "east",
+      "index": 1
+    },
+    {
+      "button": "down",
+      "target": "dpad-down",
+      "index": 13
+    },
+    {
+      "button": "c",
+      "target": "west",
+      "index": 2
+    },
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    }
+  ],
+  "stepFrames": [
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+    "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564"
+  ],
+  "frames": {
+    "before": {
+      "file": "frames/probe-md-picodrive-genesis-dungeon-before.png",
+      "bytes": 15549,
+      "sha256": "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "frameCount": 307
+    },
+    "idle": {
+      "file": "frames/probe-md-picodrive-genesis-dungeon-idle.png",
+      "bytes": 15549,
+      "sha256": "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "frameCount": 461
+    },
+    "after": {
+      "file": "frames/probe-md-picodrive-genesis-dungeon-after.png",
+      "bytes": 15549,
+      "sha256": "f74d14a72f843f8d934a463229239bb6c0c18aecce502ed651203eb25f272564",
+      "frameCount": 1085
+    }
+  },
+  "distinctFrames": 1,
+  "inputLog": {
+    "gamepad": [
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:26:55.332Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:26:55.636Z"
+      },
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:26:56.437Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:26:56.740Z"
+      },
+      {
+        "index": 0,
+        "pressed": true,
+        "iso": "2026-12-05T12:26:57.538Z"
+      },
+      {
+        "index": 0,
+        "pressed": false,
+        "iso": "2026-12-05T12:26:57.841Z"
+      },
+      {
+        "index": 15,
+        "pressed": true,
+        "iso": "2026-12-05T12:26:58.637Z"
+      },
+      {
+        "index": 15,
+        "pressed": false,
+        "iso": "2026-12-05T12:26:58.941Z"
+      },
+      {
+        "index": 1,
+        "pressed": true,
+        "iso": "2026-12-05T12:26:59.738Z"
+      },
+      {
+        "index": 1,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:00.040Z"
+      },
+      {
+        "index": 13,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:00.836Z"
+      },
+      {
+        "index": 13,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:01.139Z"
+      },
+      {
+        "index": 2,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:01.936Z"
+      },
+      {
+        "index": 2,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:02.239Z"
+      },
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:27:03.041Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:27:03.344Z"
+      }
+    ],
+    "core": [
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473615348,
+        "iso": "2026-12-05T12:26:55.348Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473615648,
+        "iso": "2026-12-05T12:26:55.648Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473616448,
+        "iso": "2026-12-05T12:26:56.448Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473616748,
+        "iso": "2026-12-05T12:26:56.748Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473617548,
+        "iso": "2026-12-05T12:26:57.548Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473617848,
+        "iso": "2026-12-05T12:26:57.848Z"
+      },
+      {
+        "button": "DPAD_RIGHT",
+        "index": 7,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473618648,
+        "iso": "2026-12-05T12:26:58.648Z"
+      },
+      {
+        "button": "DPAD_RIGHT",
+        "index": 7,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473618948,
+        "iso": "2026-12-05T12:26:58.948Z"
+      },
+      {
+        "button": "BUTTON_4",
+        "index": 1,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473619748,
+        "iso": "2026-12-05T12:26:59.748Z"
+      },
+      {
+        "button": "BUTTON_4",
+        "index": 1,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473620049,
+        "iso": "2026-12-05T12:27:00.049Z"
+      },
+      {
+        "button": "DPAD_DOWN",
+        "index": 5,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473620848,
+        "iso": "2026-12-05T12:27:00.848Z"
+      },
+      {
+        "button": "DPAD_DOWN",
+        "index": 5,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473621148,
+        "iso": "2026-12-05T12:27:01.148Z"
+      },
+      {
+        "button": "BUTTON_1",
+        "index": 8,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473621948,
+        "iso": "2026-12-05T12:27:01.948Z"
+      },
+      {
+        "button": "BUTTON_1",
+        "index": 8,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473622248,
+        "iso": "2026-12-05T12:27:02.248Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473623048,
+        "iso": "2026-12-05T12:27:03.048Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473623348,
+        "iso": "2026-12-05T12:27:03.348Z"
+      }
+    ]
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 501 (Unsupported method ('HEAD'))"
+  ],
+  "events": [
+    {
+      "at": "2026-12-05T12:26:45.524Z",
+      "event": "goto",
+      "status": 200
+    },
+    {
+      "at": "2026-12-05T12:26:45.806Z",
+      "event": "shell-play-click"
+    }
+  ],
+  "checks": {
+    "player_http_ok": true,
+    "kitty_shell": true,
+    "emulator_started": true,
+    "core_matches": true,
+    "frame_captured": true,
+    "gamepad_seen_by_shell": true,
+    "input_reached_core": true,
+    "frame_changed_after_input": false
+  },
+  "status": "FAIL"
+}

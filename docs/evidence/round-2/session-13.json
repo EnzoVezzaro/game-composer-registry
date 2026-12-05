@@ -1,0 +1,326 @@
+{
+  "session": 13,
+  "sandbox": "kr2-13-ejs-sms-smsplus",
+  "consoleId": "ejs-sms-smsplus",
+  "gameId": "robozzle-sms",
+  "controllerId": "sms-pad",
+  "platform": "sms",
+  "start": "2026-12-05T12:09:16+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "sms: started http://127.0.0.1:52466/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:09:40.118Z",
+    "entry": "s13-ejs-sms-smsplus__robozzle-sms__sms-pad",
+    "platform": "sms",
+    "core": "segaMS",
+    "profile": "sms-pad",
+    "playerUrl": "http://127.0.0.1:52466/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-sms-smsplus",
+        "engine": "emulatorjs",
+        "core": "segaMS",
+        "platform": "sms"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "segaMS",
+      "core": "smsplus"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "f44bd7d1d906d3f4728106cc44a1c509625056b6b606154f0b75d26b82679914",
+      "idle": "f44bd7d1d906d3f4728106cc44a1c509625056b6b606154f0b75d26b82679914",
+      "staticWithoutInput": true
+    },
+    "inputs": [
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "1",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "2",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "f44bd7d1d906d3f4728106cc44a1c509625056b6b606154f0b75d26b82679914",
+      "f44bd7d1d906d3f4728106cc44a1c509625056b6b606154f0b75d26b82679914",
+      "bc61b3705e7516fc8db57964b9e471d4158b5c15e1732018445a106a56c23526",
+      "bc61b3705e7516fc8db57964b9e471d4158b5c15e1732018445a106a56c23526",
+      "bc61b3705e7516fc8db57964b9e471d4158b5c15e1732018445a106a56c23526",
+      "bc61b3705e7516fc8db57964b9e471d4158b5c15e1732018445a106a56c23526",
+      "bc61b3705e7516fc8db57964b9e471d4158b5c15e1732018445a106a56c23526"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s13-ejs-sms-smsplus__robozzle-sms__sms-pad-before.png",
+        "bytes": 20455,
+        "sha256": "f44bd7d1d906d3f4728106cc44a1c509625056b6b606154f0b75d26b82679914",
+        "frameCount": 307
+      },
+      "idle": {
+        "file": "frames/s13-ejs-sms-smsplus__robozzle-sms__sms-pad-idle.png",
+        "bytes": 20455,
+        "sha256": "f44bd7d1d906d3f4728106cc44a1c509625056b6b606154f0b75d26b82679914",
+        "frameCount": 463
+      },
+      "after": {
+        "file": "frames/s13-ejs-sms-smsplus__robozzle-sms__sms-pad-after.png",
+        "bytes": 16848,
+        "sha256": "bc61b3705e7516fc8db57964b9e471d4158b5c15e1732018445a106a56c23526",
+        "frameCount": 1021
+      }
+    },
+    "distinctFrames": 2,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:30.820Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:31.124Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:31.916Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:32.219Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:33.017Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:33.320Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:34.118Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:34.422Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:35.215Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:35.518Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:36.317Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:36.621Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:09:37.417Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:09:37.720Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472570829,
+          "iso": "2026-12-05T12:09:30.829Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472571129,
+          "iso": "2026-12-05T12:09:31.129Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472571929,
+          "iso": "2026-12-05T12:09:31.929Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472572229,
+          "iso": "2026-12-05T12:09:32.229Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472573029,
+          "iso": "2026-12-05T12:09:33.029Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472573329,
+          "iso": "2026-12-05T12:09:33.329Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472574129,
+          "iso": "2026-12-05T12:09:34.129Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472574429,
+          "iso": "2026-12-05T12:09:34.429Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472575229,
+          "iso": "2026-12-05T12:09:35.229Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472575529,
+          "iso": "2026-12-05T12:09:35.529Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472576329,
+          "iso": "2026-12-05T12:09:36.329Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472576629,
+          "iso": "2026-12-05T12:09:36.629Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472577429,
+          "iso": "2026-12-05T12:09:37.429Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472577729,
+          "iso": "2026-12-05T12:09:37.729Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:09:20.976Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:09:21.327Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "sms: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:09:40+00:00"
+}

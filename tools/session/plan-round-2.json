@@ -1,0 +1,188 @@
+[
+ {
+  "n": 1,
+  "console": "ejs-md-genesis",
+  "game": "genesis-dungeon-md",
+  "controller": "md-pad"
+ },
+ {
+  "n": 2,
+  "console": "jsnes-nes",
+  "game": "8bit-table-tennis",
+  "controller": "nes-pad"
+ },
+ {
+  "n": 3,
+  "console": "emulatorjs-snes",
+  "game": "pocket-bugs",
+  "controller": "snes-pad"
+ },
+ {
+  "n": 4,
+  "console": "ejs-nes-fceumm",
+  "game": "db-annalog",
+  "controller": "playstation-pad"
+ },
+ {
+  "n": 5,
+  "console": "ejs-nes-nestopia",
+  "game": "roborun-nes",
+  "controller": "xbox-pad"
+ },
+ {
+  "n": 6,
+  "console": "ejs-snes-snes9x",
+  "game": "poachermon",
+  "controller": "snes-pad"
+ },
+ {
+  "n": 7,
+  "console": "ejs-gb-gambatte",
+  "game": "db-tobutobugirl",
+  "controller": "gb-pad"
+ },
+ {
+  "n": 8,
+  "console": "ejs-gb-mgba",
+  "game": "db-porklike-gb",
+  "controller": "gb-pad"
+ },
+ {
+  "n": 9,
+  "console": "ejs-gbc-gambatte",
+  "game": "db-tobutobugirldeluxe",
+  "controller": "gbc-pad"
+ },
+ {
+  "n": 10,
+  "console": "ejs-gbc-mgba",
+  "game": "db-gbhack",
+  "controller": "gbc-pad"
+ },
+ {
+  "n": 11,
+  "console": "ejs-gba-mgba",
+  "game": "db-meteorain-gba-jam-2021",
+  "controller": "gba-pad"
+ },
+ {
+  "n": 12,
+  "console": "ejs-a2600-stella",
+  "game": "cyloid",
+  "controller": "a2600-pad"
+ },
+ {
+  "n": 13,
+  "console": "ejs-sms-smsplus",
+  "game": "robozzle-sms",
+  "controller": "sms-pad"
+ },
+ {
+  "n": 14,
+  "console": "ejs-md-genesis",
+  "game": "tuxemon-md",
+  "controller": "xbox-pad"
+ },
+ {
+  "n": 15,
+  "console": "ejs-md-genesis",
+  "game": "royal-game-of-ur-md",
+  "controller": "switch-pro-pad"
+ },
+ {
+  "n": 16,
+  "console": "ejs-md-picodrive",
+  "game": "tuxemon-md",
+  "controller": "md-pad"
+ },
+ {
+  "n": 17,
+  "console": "ejs-md-picodrive",
+  "game": "royal-game-of-ur-md",
+  "controller": "8bitdo-pad"
+ },
+ {
+  "n": 18,
+  "console": "ejs-sms-picodrive",
+  "game": "robozzle-sms",
+  "controller": "sms-pad"
+ },
+ {
+  "n": 19,
+  "console": "ejs-sms-picodrive",
+  "game": "scorched-sms",
+  "controller": "playstation-pad"
+ },
+ {
+  "n": 20,
+  "console": "ejs-sms-picodrive",
+  "game": "sms-dungeon",
+  "controller": "arcade-stick"
+ },
+ {
+  "n": 21,
+  "console": "ejs-sms-smsplus",
+  "game": "royal-game-of-ur-sms",
+  "controller": "8bitdo-pad"
+ },
+ {
+  "n": 22,
+  "console": "ejs-sms-smsplus",
+  "game": "scorched-sms",
+  "controller": "switch-pro-pad"
+ },
+ {
+  "n": 23,
+  "console": "ejs-sms-smsplus",
+  "game": "sms-dungeon",
+  "controller": "sms-pad"
+ },
+ {
+  "n": 24,
+  "console": "ejs-sms-picodrive",
+  "game": "royal-game-of-ur-sms",
+  "controller": "xbox-pad"
+ },
+ {
+  "n": 25,
+  "console": "ejs-md-genesis",
+  "game": "genesis-dungeon-md",
+  "controller": "arcade-stick"
+ },
+ {
+  "n": 26,
+  "console": "ejs-lynx-handy",
+  "game": "tree-jumper-lynx",
+  "controller": "lynx-pad"
+ },
+ {
+  "n": 27,
+  "console": "ejs-lynx-handy",
+  "game": "tree-jumper-lynx",
+  "controller": "xbox-pad"
+ },
+ {
+  "n": 28,
+  "console": "ejs-a5200-a5200",
+  "game": "lost-miner-5200",
+  "controller": "a5200-pad"
+ },
+ {
+  "n": 29,
+  "console": "ejs-a5200-a5200",
+  "game": "lost-miner-5200",
+  "controller": "playstation-pad"
+ },
+ {
+  "n": 30,
+  "console": "ejs-gba-mgba",
+  "game": "db-xniq",
+  "controller": "8bitdo-pad"
+ },
+ {
+  "n": 31,
+  "console": "ejs-snes-snes9x",
+  "game": "pocket-bugs",
+  "controller": "switch-pro-pad"
+ }
+]

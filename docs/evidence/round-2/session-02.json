@@ -1,0 +1,212 @@
+{
+  "session": 2,
+  "sandbox": "kr2-02-jsnes-nes",
+  "consoleId": "jsnes-nes",
+  "gameId": "8bit-table-tennis",
+  "controllerId": "nes-pad",
+  "platform": "nes",
+  "start": "2026-12-05T12:05:05+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "nes: started http://127.0.0.1:52139/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:05:25.945Z",
+    "entry": "s02-jsnes-nes__8bit-table-tennis__nes-pad",
+    "platform": "nes",
+    "core": "",
+    "profile": "nes-pad",
+    "playerUrl": "http://127.0.0.1:52139/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "jsnes-nes",
+        "engine": "jsnes",
+        "core": null,
+        "platform": "nes"
+      }
+    },
+    "state": {
+      "started": true,
+      "system": "jsnes",
+      "core": "jsnes"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "89ff740cf64aa4dbda5d4923892ee2022a049101c9f94d0326c7fc93a653c984",
+      "idle": "89ff740cf64aa4dbda5d4923892ee2022a049101c9f94d0326c7fc93a653c984",
+      "staticWithoutInput": true
+    },
+    "inputs": [
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "a",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "b",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "dpad:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "dpad:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "dabb7fd18e299d64f3b04764418a6c548e010620750658ee6004784dbbc434dc",
+      "dabb7fd18e299d64f3b04764418a6c548e010620750658ee6004784dbbc434dc",
+      "0e4f896863321a09a4777a53fe34c7137efcf7341394f53daab41a2e91d9bde2",
+      "0e4f896863321a09a4777a53fe34c7137efcf7341394f53daab41a2e91d9bde2",
+      "9969dc213de163eea8c8271974a8fcc4acdd6c5330abcbcfa2dbfc6cc9198359",
+      "9969dc213de163eea8c8271974a8fcc4acdd6c5330abcbcfa2dbfc6cc9198359",
+      "9969dc213de163eea8c8271974a8fcc4acdd6c5330abcbcfa2dbfc6cc9198359"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s02-jsnes-nes__8bit-table-tennis__nes-pad-before.png",
+        "bytes": 4552,
+        "sha256": "89ff740cf64aa4dbda5d4923892ee2022a049101c9f94d0326c7fc93a653c984",
+        "frameCount": null
+      },
+      "idle": {
+        "file": "frames/s02-jsnes-nes__8bit-table-tennis__nes-pad-idle.png",
+        "bytes": 4552,
+        "sha256": "89ff740cf64aa4dbda5d4923892ee2022a049101c9f94d0326c7fc93a653c984",
+        "frameCount": null
+      },
+      "after": {
+        "file": "frames/s02-jsnes-nes__8bit-table-tennis__nes-pad-after.png",
+        "bytes": 4017,
+        "sha256": "9969dc213de163eea8c8271974a8fcc4acdd6c5330abcbcfa2dbfc6cc9198359",
+        "frameCount": null
+      }
+    },
+    "distinctFrames": 4,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:16.775Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:17.083Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:17.857Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:18.160Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:18.944Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:19.249Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:20.025Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:20.330Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:21.106Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:21.411Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:22.194Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:22.501Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:05:23.273Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:05:23.580Z"
+        }
+      ],
+      "core": []
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:05:08.677Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:05:08.868Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "nes: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:05:26+00:00"
+}

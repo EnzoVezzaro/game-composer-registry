@@ -29,6 +29,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Player pages match the shared player shell
+        run: node tools/build_players.cjs --check
       - name: Index and README catalog are up to date
         run: python tools/build_index.py --check
       - name: Validate (schema, pins, licenses, cross-references, denylist)

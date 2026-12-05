@@ -1,0 +1,390 @@
+{
+  "session": 20,
+  "sandbox": "kr2-20-ejs-sms-picodrive",
+  "consoleId": "ejs-sms-picodrive",
+  "gameId": "sms-dungeon",
+  "controllerId": "arcade-stick",
+  "platform": "sms",
+  "start": "2026-12-05T12:12:01+00:00",
+  "up": {
+    "exit": 0,
+    "tail": "sms: started http://127.0.0.1:52657/\n\n"
+  },
+  "capture": {
+    "at": "2026-12-05T12:12:24.789Z",
+    "entry": "s20-ejs-sms-picodrive__sms-dungeon__arcade-stick",
+    "platform": "sms",
+    "core": "picodrive",
+    "profile": "arcade-stick",
+    "playerUrl": "http://127.0.0.1:52657/",
+    "shell": {
+      "marker": true,
+      "config": {
+        "id": "ejs-sms-picodrive",
+        "engine": "emulatorjs",
+        "core": "picodrive",
+        "platform": "sms"
+      }
+    },
+    "state": {
+      "started": true,
+      "paused": false,
+      "system": "picodrive",
+      "core": "picodrive"
+    },
+    "gamepadStatus": "Gamepad: connected",
+    "idleControl": {
+      "before": "825e86ef58a604d77ebdec9007e5b9bae6d459773f68545d7ca9358944430911",
+      "idle": "77c0128e3fcaa2b4215acf87b8fc9662eb6739d382cf66132a4d2da5aa800b32",
+      "staticWithoutInput": false
+    },
+    "inputs": [
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      },
+      {
+        "button": "b4",
+        "target": "south",
+        "index": 0
+      },
+      {
+        "button": "b5",
+        "target": "east",
+        "index": 1
+      },
+      {
+        "button": "stick:right",
+        "target": "dpad-right",
+        "index": 15
+      },
+      {
+        "button": "stick:down",
+        "target": "dpad-down",
+        "index": 13
+      },
+      {
+        "button": "b1",
+        "target": "west",
+        "index": 2
+      },
+      {
+        "button": "b2",
+        "target": "north",
+        "index": 3
+      },
+      {
+        "button": "start",
+        "target": "start",
+        "index": 9
+      }
+    ],
+    "stepFrames": [
+      "d53cd53ab9d3943aaf44256abf870748271893fdb52c1fab9220468b3ab9653d",
+      "59300ea99c93ddcff7336cf3410287aa8364d71e6ccca92def76323d05fd121c",
+      "2ec2f439c1e75bac43f473f9951c63e3b1e49c77f29ae15859c436d93b092404",
+      "2ec2f439c1e75bac43f473f9951c63e3b1e49c77f29ae15859c436d93b092404",
+      "f1b06922ecfd029894220fb4a699894ae98093f47c16612dca4755649c4a974c",
+      "67ee26b9aaa9ce6049cbfbe2b31997b8959e51735fd2e889a8033d589eb7bfd8",
+      "0f84503f49399b1ee73f37e804d4766e4e4dc82146810200ca85f910609d366e",
+      "0f84503f49399b1ee73f37e804d4766e4e4dc82146810200ca85f910609d366e",
+      "0f84503f49399b1ee73f37e804d4766e4e4dc82146810200ca85f910609d366e"
+    ],
+    "frames": {
+      "before": {
+        "file": "frames/s20-ejs-sms-picodrive__sms-dungeon__arcade-stick-before.png",
+        "bytes": 21138,
+        "sha256": "825e86ef58a604d77ebdec9007e5b9bae6d459773f68545d7ca9358944430911",
+        "frameCount": 307
+      },
+      "idle": {
+        "file": "frames/s20-ejs-sms-picodrive__sms-dungeon__arcade-stick-idle.png",
+        "bytes": 21200,
+        "sha256": "77c0128e3fcaa2b4215acf87b8fc9662eb6739d382cf66132a4d2da5aa800b32",
+        "frameCount": 463
+      },
+      "after": {
+        "file": "frames/s20-ejs-sms-picodrive__sms-dungeon__arcade-stick-after.png",
+        "bytes": 22674,
+        "sha256": "0f84503f49399b1ee73f37e804d4766e4e4dc82146810200ca85f910609d366e",
+        "frameCount": 1147
+      }
+    },
+    "distinctFrames": 7,
+    "inputLog": {
+      "gamepad": [
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:13.378Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:13.680Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:14.469Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:14.773Z"
+        },
+        {
+          "index": 0,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:15.558Z"
+        },
+        {
+          "index": 0,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:15.860Z"
+        },
+        {
+          "index": 1,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:16.639Z"
+        },
+        {
+          "index": 1,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:16.943Z"
+        },
+        {
+          "index": 15,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:17.725Z"
+        },
+        {
+          "index": 15,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:18.027Z"
+        },
+        {
+          "index": 13,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:18.827Z"
+        },
+        {
+          "index": 13,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:19.131Z"
+        },
+        {
+          "index": 2,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:19.919Z"
+        },
+        {
+          "index": 2,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:20.223Z"
+        },
+        {
+          "index": 3,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:21.024Z"
+        },
+        {
+          "index": 3,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:21.328Z"
+        },
+        {
+          "index": 9,
+          "pressed": true,
+          "iso": "2026-12-05T12:12:22.122Z"
+        },
+        {
+          "index": 9,
+          "pressed": false,
+          "iso": "2026-12-05T12:12:22.426Z"
+        }
+      ],
+      "core": [
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472733388,
+          "iso": "2026-12-05T12:12:13.388Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472733688,
+          "iso": "2026-12-05T12:12:13.688Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472734472,
+          "iso": "2026-12-05T12:12:14.472Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472734788,
+          "iso": "2026-12-05T12:12:14.788Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472735567,
+          "iso": "2026-12-05T12:12:15.567Z"
+        },
+        {
+          "button": "BUTTON_2",
+          "index": 0,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472735872,
+          "iso": "2026-12-05T12:12:15.872Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472736650,
+          "iso": "2026-12-05T12:12:16.650Z"
+        },
+        {
+          "button": "BUTTON_4",
+          "index": 1,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472736955,
+          "iso": "2026-12-05T12:12:16.955Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472737735,
+          "iso": "2026-12-05T12:12:17.735Z"
+        },
+        {
+          "button": "DPAD_RIGHT",
+          "index": 7,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472738038,
+          "iso": "2026-12-05T12:12:18.038Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472738838,
+          "iso": "2026-12-05T12:12:18.838Z"
+        },
+        {
+          "button": "DPAD_DOWN",
+          "index": 5,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472739138,
+          "iso": "2026-12-05T12:12:19.138Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472739922,
+          "iso": "2026-12-05T12:12:19.922Z"
+        },
+        {
+          "button": "BUTTON_1",
+          "index": 8,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472740238,
+          "iso": "2026-12-05T12:12:20.238Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472741035,
+          "iso": "2026-12-05T12:12:21.035Z"
+        },
+        {
+          "button": "BUTTON_3",
+          "index": 9,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472741335,
+          "iso": "2026-12-05T12:12:21.335Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": true,
+          "ok": true,
+          "t": 1796472742122,
+          "iso": "2026-12-05T12:12:22.122Z"
+        },
+        {
+          "button": "START",
+          "index": 3,
+          "pressed": false,
+          "ok": true,
+          "t": 1796472742438,
+          "iso": "2026-12-05T12:12:22.438Z"
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "events": [
+      {
+        "at": "2026-12-05T12:12:04.370Z",
+        "event": "goto",
+        "status": 200
+      },
+      {
+        "at": "2026-12-05T12:12:04.578Z",
+        "event": "shell-play-click"
+      }
+    ],
+    "checks": {
+      "player_http_ok": true,
+      "kitty_shell": true,
+      "emulator_started": true,
+      "core_matches": true,
+      "frame_captured": true,
+      "gamepad_seen_by_shell": true,
+      "input_reached_core": true,
+      "frame_changed_after_input": true
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "down": {
+    "exit": 0,
+    "tail": "sms: removed; saves and user data preserved\n\n"
+  },
+  "end": "2026-12-05T12:12:25+00:00"
+}

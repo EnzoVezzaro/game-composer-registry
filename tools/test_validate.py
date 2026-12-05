@@ -145,11 +145,125 @@ class ValidatorTests(unittest.TestCase):
         index["version"] = "1.0.0"
         self.assertFails(index, "version must be date based")
 
+    # ---- every source may be local (repo path) or remote (URL + SHA-256) ----
+    def local_pin(self, path: str) -> dict:
+        data = (validate.ROOT / path).read_bytes()
+        return {"path": path, "size": len(data), "sha256": validate.sha256_bytes(data)}
+
+    def remote_pin(self) -> dict:
+        return {"url": "https://example.com/file.bin", "sha256": "b" * 64, "size": 10}
+
+    def test_console_emulator_local_form(self):
+        index = self.mutated()
+        console = entry(index, "console", "jsnes-nes")
+        source = dict(self.local_pin("consoles/jsnes-nes/image/jsnes.min.js"), maxBytes=1048576)
+        console["emulator"]["source"] = source
+        console["manifest"]["emulator"]["source"] = dict(source)
+        code, out = run(index)
+        self.assertEqual(code, 0, out)
+
+    def test_console_emulator_remote_form_is_the_default(self):
+        source = entry(self.mutated(), "console", "ejs-md-genesis")["emulator"]["source"]
+        self.assertTrue(source["url"].startswith("https://"))
+        self.assertNotIn("path", source)
+
+    def test_source_cannot_be_both_local_and_remote(self):
+        index = self.mutated()
+        console = entry(index, "console", "ejs-gb-mgba")
+        source = dict(console["emulator"]["source"], path="consoles/ejs-gb-mgba/image/serve.py")
+        console["emulator"]["source"] = source
+        console["manifest"]["emulator"]["source"] = dict(source)
+        self.assertFails(index, "not both")
+
+    def test_source_needs_path_or_url(self):
+        index = self.mutated()
+        console = entry(index, "console", "ejs-gb-mgba")
+        console["emulator"]["source"] = {"sha256": "c" * 64}
+        console["manifest"]["emulator"]["source"] = {"sha256": "c" * 64}
+        self.assertFails(index, "needs path (local file) or url (remote file)")
+
+    def test_console_build_context_remote_form(self):
+        index = self.mutated()
+        entry(index, "console", "ejs-lynx-handy")["buildContext"] = self.remote_pin()
+        code, out = run(index)
+        self.assertEqual(code, 0, out)
+
+    def test_console_build_context_remote_must_be_https(self):
+        index = self.mutated()
+        entry(index, "console", "ejs-lynx-handy")["buildContext"] = dict(self.remote_pin(), url="ftp://x/ctx.tar")
+        self.assertFails(index, "url must be https://")
+
+    def test_console_build_context_local_must_be_safe(self):
+        index = self.mutated()
+        entry(index, "console", "ejs-lynx-handy")["buildContext"] = "../outside"
+        self.assertFails(index, "safe repo-relative path")
+
+    def test_game_rom_local_form_without_url(self):
+        index = self.mutated()
+        rom = entry(index, "game", "8bit-table-tennis")["rom"]
+        rom.pop("url")
+        code, out = run(index)
+        self.assertEqual(code, 0, out)
+
+    def test_game_rom_remote_form(self):
+        rom = entry(self.mutated(), "game", "tree-jumper-lynx")["rom"]
+        self.assertFalse(rom["bundled"])
+        self.assertTrue(rom["url"].startswith("https://raw.githubusercontent.com/"))
+
+    def test_controller_layout_remote_form(self):
+        index = self.mutated()
+        controller = entry(index, "controller", "md-pad")
+        controller["layout"] = self.remote_pin()
+        code, out = run(index)
+        self.assertEqual(code, 0, out)
+        self.assertIn("https://example.com/file.bin", validate.url_pins(index["entries"]))
+
+    def test_controller_layout_remote_needs_sha(self):
+        index = self.mutated()
+        controller = entry(index, "controller", "md-pad")
+        controller["layout"] = {"url": "https://example.com/layout.svg", "size": 10}
+        self.assertFails(index, "sha256 must be 64 lowercase hex characters")
+
+    def test_template_manifest_remote_form(self):
+        index = self.mutated()
+        entry(index, "template", "06-snes-url-homebrew")["manifest"] = self.remote_pin()
+        code, out = run(index)
+        self.assertEqual(code, 0, out)
+
+    def test_template_asset_local_and_remote_forms(self):
+        assets = entry(self.mutated(), "template", "02-nes-local-homebrew")["assets"]
+        self.assertTrue(any(a.get("bundled") and a.get("path") for a in assets))
+        assets = entry(self.mutated(), "template", "07-snes-local-homebrew")["assets"]
+        self.assertTrue(any(not a.get("bundled") and a.get("url") for a in assets))
+
+    # ---- emulator cores with their own licence ----
+    def test_core_license_ref_needs_note(self):
+        index = self.mutated()
+        entry(index, "console", "ejs-md-picodrive")["licenseNote"] = ""
+        self.assertFails(index, "needs a licenseNote")
+
+    def test_core_license_ref_only_for_consoles(self):
+        index = self.mutated()
+        entry(index, "game", "db-flooder")["license"] = "LicenseRef-PicoDrive"
+        self.assertFails(index, "only accepted for console entries")
+
     def test_url_pins_dedupe(self):
         pins = validate.url_pins(INDEX["entries"])
         loader = "https://cdn.emulatorjs.org/4.2.3/data/loader.js"
         self.assertIn(loader, pins)
         self.assertGreater(len(pins[loader][3]), 10)
+
+
+class BuildPlayersTests(unittest.TestCase):
+    def test_player_pages_are_up_to_date(self):
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if node is None:
+            self.skipTest("node is not installed")
+        done = subprocess.run([node, str(validate.ROOT / "tools" / "build_players.cjs"), "--check"],
+                              capture_output=True, text=True)
+        self.assertEqual(done.returncode, 0, done.stderr)
 
 
 class BuildIndexTests(unittest.TestCase):

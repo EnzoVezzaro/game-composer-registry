@@ -1,0 +1,277 @@
+{
+  "at": "2026-12-05T12:29:14.430Z",
+  "entry": "probe-a5200-a5200-ur",
+  "platform": "a5200",
+  "core": "atari5200",
+  "profile": "probe",
+  "playerUrl": "http://127.0.0.1:9717/",
+  "shell": {
+    "marker": true,
+    "config": {
+      "id": "probe-atari5200",
+      "engine": "emulatorjs",
+      "core": "atari5200",
+      "platform": "a5200"
+    }
+  },
+  "state": {
+    "started": true,
+    "paused": false,
+    "system": "atari5200",
+    "core": "a5200"
+  },
+  "gamepadStatus": "Gamepad: connected",
+  "idleControl": {
+    "before": "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "idle": "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "staticWithoutInput": true
+  },
+  "inputs": [
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    },
+    {
+      "button": "fire1",
+      "target": "south",
+      "index": 0
+    },
+    {
+      "button": "right",
+      "target": "dpad-right",
+      "index": 15
+    },
+    {
+      "button": "fire2",
+      "target": "east",
+      "index": 1
+    },
+    {
+      "button": "start",
+      "target": "start",
+      "index": 9
+    },
+    {
+      "button": "fire1",
+      "target": "south",
+      "index": 0
+    }
+  ],
+  "stepFrames": [
+    "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+    "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24"
+  ],
+  "frames": {
+    "before": {
+      "file": "frames/probe-a5200-a5200-ur-before.png",
+      "bytes": 18579,
+      "sha256": "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+      "frameCount": 307
+    },
+    "idle": {
+      "file": "frames/probe-a5200-a5200-ur-idle.png",
+      "bytes": 18579,
+      "sha256": "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+      "frameCount": 463
+    },
+    "after": {
+      "file": "frames/probe-a5200-a5200-ur-after.png",
+      "bytes": 18579,
+      "sha256": "a8c3e91ae0b25fe5dbc2368f5340e09eeae85eb87efec73bb67d2c386ef90e24",
+      "frameCount": 955
+    }
+  },
+  "distinctFrames": 1,
+  "inputLog": {
+    "gamepad": [
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:29:06.231Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:29:06.534Z"
+      },
+      {
+        "index": 0,
+        "pressed": true,
+        "iso": "2026-12-05T12:29:07.328Z"
+      },
+      {
+        "index": 0,
+        "pressed": false,
+        "iso": "2026-12-05T12:29:07.633Z"
+      },
+      {
+        "index": 15,
+        "pressed": true,
+        "iso": "2026-12-05T12:29:08.429Z"
+      },
+      {
+        "index": 15,
+        "pressed": false,
+        "iso": "2026-12-05T12:29:08.732Z"
+      },
+      {
+        "index": 1,
+        "pressed": true,
+        "iso": "2026-12-05T12:29:09.525Z"
+      },
+      {
+        "index": 1,
+        "pressed": false,
+        "iso": "2026-12-05T12:29:09.828Z"
+      },
+      {
+        "index": 9,
+        "pressed": true,
+        "iso": "2026-12-05T12:29:10.631Z"
+      },
+      {
+        "index": 9,
+        "pressed": false,
+        "iso": "2026-12-05T12:29:10.934Z"
+      },
+      {
+        "index": 0,
+        "pressed": true,
+        "iso": "2026-12-05T12:29:11.728Z"
+      },
+      {
+        "index": 0,
+        "pressed": false,
+        "iso": "2026-12-05T12:29:12.032Z"
+      }
+    ],
+    "core": [
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473746241,
+        "iso": "2026-12-05T12:29:06.241Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473746542,
+        "iso": "2026-12-05T12:29:06.542Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473747341,
+        "iso": "2026-12-05T12:29:07.341Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473747641,
+        "iso": "2026-12-05T12:29:07.641Z"
+      },
+      {
+        "button": "DPAD_RIGHT",
+        "index": 7,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473748441,
+        "iso": "2026-12-05T12:29:08.441Z"
+      },
+      {
+        "button": "DPAD_RIGHT",
+        "index": 7,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473748741,
+        "iso": "2026-12-05T12:29:08.741Z"
+      },
+      {
+        "button": "BUTTON_4",
+        "index": 1,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473749527,
+        "iso": "2026-12-05T12:29:09.527Z"
+      },
+      {
+        "button": "BUTTON_4",
+        "index": 1,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473749841,
+        "iso": "2026-12-05T12:29:09.841Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473750641,
+        "iso": "2026-12-05T12:29:10.641Z"
+      },
+      {
+        "button": "START",
+        "index": 3,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473750941,
+        "iso": "2026-12-05T12:29:10.941Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": true,
+        "ok": true,
+        "t": 1796473751741,
+        "iso": "2026-12-05T12:29:11.741Z"
+      },
+      {
+        "button": "BUTTON_2",
+        "index": 0,
+        "pressed": false,
+        "ok": true,
+        "t": 1796473752041,
+        "iso": "2026-12-05T12:29:12.041Z"
+      }
+    ]
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 501 (Unsupported method ('HEAD'))"
+  ],
+  "events": [
+    {
+      "at": "2026-12-05T12:28:56.504Z",
+      "event": "goto",
+      "status": 200
+    },
+    {
+      "at": "2026-12-05T12:28:56.830Z",
+      "event": "shell-play-click"
+    }
+  ],
+  "checks": {
+    "player_http_ok": true,
+    "kitty_shell": true,
+    "emulator_started": true,
+    "core_matches": true,
+    "frame_captured": true,
+    "gamepad_seen_by_shell": true,
+    "input_reached_core": true,
+    "frame_changed_after_input": false
+  },
+  "status": "FAIL"
+}

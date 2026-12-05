@@ -4,6 +4,35 @@ Releases are date-based tags (`YYYY.MM.DD`); see [Versioning](README.md#versioni
 
 ## Unreleased
 
+## 2026.11.29.1
+
+Round 2: review of every entry, the shared player shell on every console, five new consoles, eight new games and six new controllers. Evidence: [`docs/ROUND-2.md`](docs/ROUND-2.md).
+
+### Added
+
+- **5 consoles**, all on EmulatorJS 4.2.3 with no BIOS: `ejs-md-genesis` (Mega Drive, Genesis Plus GX), `ejs-md-picodrive` (Mega Drive, PicoDrive), `ejs-sms-picodrive` (Master System, PicoDrive), `ejs-lynx-handy` (Atari Lynx, Handy, built-in boot code instead of `lynxboot.img`), `ejs-a5200-a5200` (Atari 5200, built-in BIOS replacement). New platform ids: `md`, `lynx`, `a5200`.
+- **8 games**, each pinned by URL + SHA-256 + size with the author's own licence in `licenses/`: Genesis Dungeon (MIT), Tuxemon MD (GPL-3.0), The Royal Game of Ur for Mega Drive and Master System (GPL-3.0), Scorched SMS (MIT), SMS Dungeon (MIT), Tree Jumper for Lynx (GPL-3.0), Curse of the Lost Miner for the 5200 (CC0-1.0).
+- **6 controllers**: `md-pad` (six-button), `lynx-pad`, `a5200-pad`, and the generic `8bitdo-pad`, `switch-pro-pad`, `arcade-stick`. `xbox-pad` and `playstation-pad` now also map `lynx`.
+- `tools/build_players.cjs` and `tools/player-shell/` (byte copies of the app's shared Kitty player shell): every console `player.html` is generated, and `--check` runs in CI and in the unit tests.
+- Validator: every file source may be **local** (`{path, size, sha256}`) or **remote** (`{url, sha256, size|maxBytes}`) for every kind (console emulator and build context, game ROM, controller layout, template manifest and assets, icon, cover); remote sources are included in `--online`. A bundled ROM no longer needs an upstream URL. Tests for both forms.
+- Validator: `CORE_LICENSE_REFS` (`LicenseRef-Snes9x`, `LicenseRef-Genesis-Plus-GX`, `LicenseRef-PicoDrive`) for cores with their own non-commercial licence; accepted only on consoles with a `licenseNote`.
+
+### Changed
+
+- All 20 console player pages now use the current Kitty player shell (overlay, save slots, help, contrast fixes and the W3C standard gamepad mapping fix from app commit `feffeb7`: Select/Start on buttons 8/9, X/Y/L/R mapped). The 13 EmulatorJS pages shared with the app are byte-identical to the app's copies; `jsnes-nes` and `emulatorjs-snes` moved from their old hand-written pages to the shell (the SNES page keeps `window.__GC_SNES_INPUT__` and now also writes `window.__GC_INPUT_LOG__`).
+- Five game URLs pointed at a branch (`master`/`main`) and now point at the commit that serves the pinned bytes: `galaxy-patrol`, `falling-nes`, `roborun-nes` (its branch was renamed), `pipes-2600`, `cyloid`. Bytes and SHA-256 unchanged.
+- Licence corrections: `ejs-nes-fceumm` is GPL-2.0 (was GPL-3.0); `ejs-snes-snes9x` is `LicenseRef-Snes9x` (Snes9x is non-commercial, not GPL-2.0); the `emulatorjs-snes` note now says its core has its own licence.
+- CI also sets up Node and runs `node tools/build_players.cjs --check`.
+
+### Held back (unchanged)
+
+- `fast-and-fourier-ngp`, `hover-vb`: no statement from the authors was found. `ihmesorsa-ws` is a demo by Dekadence; their MIT licence covers the `dekadencedemo/wonderswan-tools` repository, not the demo binary, so it stays held.
+- `tortimer`: MIT from its author, but its console `gopher64-n64` is still only in the app's local catalog.
+
+### Blocked (tried, not added)
+
+See [`docs/ROUND-2.md`](docs/ROUND-2.md#blocked) for the exact errors: Game Gear and Master System on Genesis Plus GX (black canvas), PicoDrive with Genesis Dungeon (black canvas), Nintendo DS (desmume and melonDS boot, but touch input does not reach the core in the player), PC Engine, Atari 7800, PlayStation, ZX Spectrum, Jaguar, 32X (no open-licensed game found), and two keyboard-only profiles (the player shell ignores a controller's `keyboardFallback`).
+
 ## 2026.11.29
 
 Renamed to **Kitty Registry** and set up to be maintained separately from the app.

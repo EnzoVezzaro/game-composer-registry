@@ -6,15 +6,19 @@ Releases are date-based tags (`YYYY.MM.DD`); see [Versioning](README.md#versioni
 
 ## 2026.12.05
 
-Player shell update only: no entry added, removed or re-licensed, and no ROM, emulator or licence file changed.
+Player shell and player server update only: no entry added, removed or re-licensed, and no ROM, emulator, Dockerfile or licence file changed.
 
 ### Changed
 
-- All 20 console player pages are regenerated from the Kitty player shell at app commit `89f2179` (`tools/player-shell/shell.js`; `shell.css` is unchanged). The 13 EmulatorJS pages shared with the app are byte-identical to the app's `build.cjs --registry-dir` output.
+- All 20 console player pages are regenerated from the Kitty player shell at app commit `ba06dd9` (`tools/player-shell/shell.js`; `shell.css` is unchanged). The 13 EmulatorJS pages and servers shared with the app are byte-identical to the app's `build.cjs --registry-dir` output.
   - EmulatorJS consoles: Play pressed before the EmulatorJS loader has arrived now waits for it instead of failing with "EmulatorJS loader is not ready". The player says Playing only after EmulatorJS reports the game started, shows EmulatorJS's own load error, and ignores a second Play or Enter while starting.
   - `jsnes-nes` and other non-stream pages only take the shared changes; the stream-engine resume and last-frame fix applies to the app's template 02 host, not to registry consoles.
 - The 12 player pages in the 10 templates (`templates/*/image*/player.html`) now come from the same shell. Until now they were the original pre-shell pages from the first registry commit. `tools/build_players.cjs` writes them and takes each page's game name and platform from the template manifest service that builds that image folder (`templates/10-console-duo/image`, which no service builds, keeps the NES service's page). NES templates use the jsnes engine, including the existing `/checkpoint` save; SNES templates use EmulatorJS snes9x. Page titles change from `<game> · Game Composer` to `<game> · Kitty player`. A tool test checks that every shipped template player is generated and names a game the template lists.
-- `index.json` pins the new page sizes and SHA-256 values.
+- EmulatorJS Save and Load now keep a real checkpoint. Before, on EmulatorJS 4.2.3 both buttons did nothing but still said "Saved" and "Restored". Save now sends the core's state to the player's own server, which writes it to the world's save folder (`emulatorjs/<core>/<ROM SHA-256>/slot-<n>.state`, with a format header and checksum). The player says "Saved" only after the write succeeds, and "Restored" only after the core reads back the saved state. A missing, damaged or unreachable checkpoint gets its own message instead of a false success.
+  - Every EmulatorJS image folder (19 consoles and the 5 SNES template images) ships `tools/player-shell/emulatorjs-serve.py` as its `serve.py`, a byte copy of the app's `templates/_shared/player-shell/emulatorjs-serve.py` at `ba06dd9`. It keeps the `/`, `/emulator.js` and `/rom` routes, the `HEAD` probe, `GAMECOMPOSER_PORT` and `GAMECOMPOSER_EMULATOR_SOURCE`, and writes only under `GAMECOMPOSER_SAVE_DIR`. Checkpoint requests must come from the player's own loopback page. JSNES folders keep their own `serve.py`.
+  - Existing worlds keep the player pair they were created with until their player files are refreshed.
+  - Tool tests check that every EmulatorJS image ships that server, and run a save, read and damaged-file round trip against it.
+- `index.json` pins the new page and server sizes and SHA-256 values.
 
 ## 2026.11.29.1
 

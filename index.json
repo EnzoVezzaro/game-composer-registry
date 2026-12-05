@@ -95,8 +95,8 @@
         },
         {
           "path": "templates/01-nes-url-homebrew/image/player.html",
-          "size": 36632,
-          "sha256": "9bfa323cdd0dca1c1c0916e24c84f0ac928f673a4e02113fd64e08993305407f"
+          "size": 40442,
+          "sha256": "9dd68bf58fe09c553eef58ff2806739747ff670cbb09631451ecc6535a329f4c"
         },
         {
           "path": "templates/01-nes-url-homebrew/image/serve.py",
@@ -104,7 +104,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 217545,
+      "size": 221355,
       "verified": true
     },
     {
@@ -198,8 +198,8 @@
         },
         {
           "path": "templates/02-nes-local-homebrew/image/player.html",
-          "size": 36634,
-          "sha256": "9f3954f2b80472d71152d13452667118fd8c6f503a1ab334827c883d37f46517"
+          "size": 40444,
+          "sha256": "0a4c96684cd95901d277284154e3eb47b05755167de631fa9e7685f6040c99ab"
         },
         {
           "path": "templates/02-nes-local-homebrew/image/serve.py",
@@ -207,7 +207,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 217399,
+      "size": 221209,
       "verified": true
     },
     {
@@ -295,8 +295,8 @@
         },
         {
           "path": "templates/03-nes-keyboard-first/image/player.html",
-          "size": 36634,
-          "sha256": "4eb037d5aba09962522d236d61db9dd3b15898b9649d944fdde7c34fdd77b454"
+          "size": 40444,
+          "sha256": "897b8dab3d00595ea0e52e7d46de2ced89b01c6806875ff29b17a6db03fecce2"
         },
         {
           "path": "templates/03-nes-keyboard-first/image/serve.py",
@@ -304,7 +304,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 217521,
+      "size": 221331,
       "verified": true
     },
     {
@@ -391,8 +391,8 @@
         },
         {
           "path": "templates/04-nes-resource-boost/image/player.html",
-          "size": 36634,
-          "sha256": "d2ed008b8df6d6429a67cce3134857fd8f1f4084160b0cddbf7cf1d9028f8bc4"
+          "size": 40444,
+          "sha256": "823a25bedfce36196140eea05d5f1d435655ef42e8c75a1d38896e26ad368a1c"
         },
         {
           "path": "templates/04-nes-resource-boost/image/serve.py",
@@ -400,7 +400,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 217544,
+      "size": 221354,
       "verified": true
     },
     {
@@ -494,8 +494,8 @@
         },
         {
           "path": "templates/05-nes-no-network/image/player.html",
-          "size": 36630,
-          "sha256": "fdc9933d7d1415bf2f3d0f942ba588296356585528da949f1a3d71d4def1a123"
+          "size": 40440,
+          "sha256": "c4c1d8848a48fadd4b7e8559170e25d295f0d75121cb4b8b177469e6bd3d327b"
         },
         {
           "path": "templates/05-nes-no-network/image/serve.py",
@@ -503,7 +503,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 217349,
+      "size": 221159,
       "verified": true
     },
     {
@@ -581,16 +581,16 @@
         },
         {
           "path": "templates/06-snes-url-homebrew/image/player.html",
-          "size": 37925,
-          "sha256": "280029ff0395f6d8440ac67d70b28d545b619b373c1790964762fe3d8387f368"
+          "size": 41735,
+          "sha256": "5647a16fe0a6b334c52d76cf50afe8089b45357610069837f27c0fe4b7390b22"
         },
         {
           "path": "templates/06-snes-url-homebrew/image/serve.py",
-          "size": 2022,
-          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 303963,
+      "size": 312216,
       "verified": true
     },
     {
@@ -668,16 +668,16 @@
         },
         {
           "path": "templates/07-snes-local-homebrew/image/player.html",
-          "size": 37927,
-          "sha256": "b81f066bc360a0d79b31ea08a6c0475e59d6b3222e514fbc9eb76e0811ad908a"
+          "size": 41737,
+          "sha256": "69fb924459814375bd632325d8edb78bdd13c870a84a36285d175bba6c66f2b9"
         },
         {
           "path": "templates/07-snes-local-homebrew/image/serve.py",
-          "size": 2022,
-          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 303787,
+      "size": 312040,
       "verified": true
     },
     {
@@ -755,16 +755,16 @@
         },
         {
           "path": "templates/08-snes-six-button/image/player.html",
-          "size": 37923,
-          "sha256": "d5bc643386e93f5655c60621b1ae471e03d734c04cd91c8ae1928347679f0d34"
+          "size": 41733,
+          "sha256": "cee114582942156fd877fce17f5b9be1e7e0608bcfef1ae54fd8db00db2505cb"
         },
         {
           "path": "templates/08-snes-six-button/image/serve.py",
-          "size": 2022,
-          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 303943,
+      "size": 312196,
       "verified": true
     },
     {
@@ -841,16 +841,16 @@
         },
         {
           "path": "templates/09-snes-audio-off/image/player.html",
-          "size": 37922,
-          "sha256": "c6c4bca0f12c87abdd1f0c2386a61833543764b03d03ef69004a5a0ac2cdd8fc"
+          "size": 41732,
+          "sha256": "3fd00068a7a410b061cae28078e29547ec501f5b4535d2928119b1e302059cca"
         },
         {
           "path": "templates/09-snes-audio-off/image/serve.py",
-          "size": 2022,
-          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 303938,
+      "size": 312191,
       "verified": true
     },
     {
@@ -959,8 +959,8 @@
         },
         {
           "path": "templates/10-console-duo/image/player.html",
-          "size": 36627,
-          "sha256": "ae017445e803a1e595ae850a6b32f2beb7da75288f9aded48b31de1632b4f528"
+          "size": 40437,
+          "sha256": "f3ba1b12a81d6384c545129116ff218345866c9225b3b52748642593f9500705"
         },
         {
           "path": "templates/10-console-duo/image/serve.py",
@@ -984,8 +984,8 @@
         },
         {
           "path": "templates/10-console-duo/image-nes/player.html",
-          "size": 36637,
-          "sha256": "5e14ee6d323041a42c661be1c0c6dcf334ee2a0337ca03c4284c426f6822e20e"
+          "size": 40447,
+          "sha256": "4ac1364356b949a611c4de8016c864715383a0c3a891bf61ceab2d78d8f711b3"
         },
         {
           "path": "templates/10-console-duo/image-nes/serve.py",
@@ -999,16 +999,16 @@
         },
         {
           "path": "templates/10-console-duo/image-snes/player.html",
-          "size": 37930,
-          "sha256": "20fb78fbcf0714f6f4e069a8673114c4fde597773ec5f0a8c07e49e98019dc7d"
+          "size": 41740,
+          "sha256": "0d8bbeb3668132f73ecb6cb30e214ee5ff040ada56a11a12e579e117cf10086d"
         },
         {
           "path": "templates/10-console-duo/image-snes/serve.py",
-          "size": 2022,
-          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 696022,
+      "size": 711895,
       "verified": true
     },
     {
@@ -1108,8 +1108,8 @@
         },
         {
           "path": "consoles/jsnes-nes/image/player.html",
-          "size": 36578,
-          "sha256": "03e357842c0ee1d8801b74942892b9357b7e4b53bff7afaac73a2071627456f7"
+          "size": 40388,
+          "sha256": "574b1cacc2eb58f265c1e402d3675f524a825e5b7d754f37c50f79508c02b5fc"
         },
         {
           "path": "consoles/jsnes-nes/image/serve.py",
@@ -1117,7 +1117,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 175436,
+      "size": 179246,
       "verified": true
     },
     {
@@ -1211,16 +1211,16 @@
         },
         {
           "path": "consoles/emulatorjs-snes/image/player.html",
-          "size": 38152,
-          "sha256": "1f5a39ca1cf4c26c2f469a2817580825672b74f7c0f6a9c1d3f7716642cfc060"
+          "size": 41962,
+          "sha256": "70b5724b2d487afc24a9bf1131132dfe7a4fdb917cb11d1deddc2834f2bdd0de"
         },
         {
           "path": "consoles/emulatorjs-snes/image/serve.py",
-          "size": 2022,
-          "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40903,
+      "size": 49156,
       "verified": true
     },
     {
@@ -1337,16 +1337,16 @@
         },
         {
           "path": "consoles/ejs-nes-fceumm/image/player.html",
-          "size": 37773,
-          "sha256": "232fbc2f3ada4500d891db44b24d3b4e81ddf352561a71fc091d2844cd42e1de"
+          "size": 41583,
+          "sha256": "2e50f80cb0bf8f431c13ba551fc02f6f4ece368825204295c8369654911af35c"
         },
         {
           "path": "consoles/ejs-nes-fceumm/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40218,
+      "size": 48552,
       "verified": true
     },
     {
@@ -1464,16 +1464,16 @@
         },
         {
           "path": "consoles/ejs-nes-nestopia/image/player.html",
-          "size": 37789,
-          "sha256": "7a98c7e612494cbaef79042c69d4f0cf7cb489eb50049342ded83ed6d0e3951c"
+          "size": 41599,
+          "sha256": "11de38bca18f5c2c3ef3176a6d6c92ee6f7c18d29fc714a9f0848edb2ff90800"
         },
         {
           "path": "consoles/ejs-nes-nestopia/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40236,
+      "size": 48570,
       "verified": true
     },
     {
@@ -1591,16 +1591,16 @@
         },
         {
           "path": "consoles/ejs-snes-snes9x/image/player.html",
-          "size": 37925,
-          "sha256": "3b27f2c7c45bc41ff66f8129091d7d1dc64c130dce501ea1a698c095a0a7197d"
+          "size": 41735,
+          "sha256": "a472d273a6bb4d73e27ef614de553cf14db16396761ee218bff03a538cf23f11"
         },
         {
           "path": "consoles/ejs-snes-snes9x/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40362,
+      "size": 48696,
       "verified": true
     },
     {
@@ -1717,16 +1717,16 @@
         },
         {
           "path": "consoles/ejs-gb-gambatte/image/player.html",
-          "size": 37749,
-          "sha256": "007fe87a98eaab7451e8b9e677ab0e0a3eac76f6a82cc7a266463ea83ba245a1"
+          "size": 41559,
+          "sha256": "09bc696a6e4eca3c36a0782bd05b0b4d9b8f1a9448f32edeb767c3bd71715369"
         },
         {
           "path": "consoles/ejs-gb-gambatte/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40190,
+      "size": 48524,
       "verified": true
     },
     {
@@ -1844,16 +1844,16 @@
         },
         {
           "path": "consoles/ejs-gb-mgba/image/player.html",
-          "size": 37741,
-          "sha256": "7e1c1e620fc7e645d9afd63ce6478c63d0ac91cf86714aa296889a527f63b686"
+          "size": 41551,
+          "sha256": "ef2747e5c48b0dbbbdf2e9b15810586e46f1373eb2c9d684bd6517dc1c87498e"
         },
         {
           "path": "consoles/ejs-gb-mgba/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40178,
+      "size": 48512,
       "verified": true
     },
     {
@@ -1971,16 +1971,16 @@
         },
         {
           "path": "consoles/ejs-gbc-gambatte/image/player.html",
-          "size": 37782,
-          "sha256": "7a670f61eca841ef89e657db92c34c9d0fdcbb166504f190f97650463849ec7b"
+          "size": 41592,
+          "sha256": "2f25a43ac403e838ff403b9c77c95cee678a6ff69911bd42a2335c3c247b6368"
         },
         {
           "path": "consoles/ejs-gbc-gambatte/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40230,
+      "size": 48564,
       "verified": true
     },
     {
@@ -2098,16 +2098,16 @@
         },
         {
           "path": "consoles/ejs-gbc-mgba/image/player.html",
-          "size": 37774,
-          "sha256": "b469bf9327b30da5d393eff1d13a2656e39b030dc9e561b712a44645f7354158"
+          "size": 41584,
+          "sha256": "811d0b04bfe6f7e1af05ed57b98c97c39f750e88acb0b29135d6e2b04686890f"
         },
         {
           "path": "consoles/ejs-gbc-mgba/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40218,
+      "size": 48552,
       "verified": true
     },
     {
@@ -2224,16 +2224,16 @@
         },
         {
           "path": "consoles/ejs-gba-mgba/image/player.html",
-          "size": 37782,
-          "sha256": "60428742b449d93daf1853faf689932fc9d6b662ed0b072c3d3fbf5199697e94"
+          "size": 41592,
+          "sha256": "1b78940efb28e3387676d03d04f59faad3a8ad0cffe26f3832d86ac7c03a4681"
         },
         {
           "path": "consoles/ejs-gba-mgba/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40228,
+      "size": 48562,
       "verified": true
     },
     {
@@ -2353,16 +2353,16 @@
         },
         {
           "path": "consoles/ejs-a2600-stella/image/player.html",
-          "size": 37788,
-          "sha256": "4965015dcca2a1785ca9c7fc09a0fead38337a3ccd0a05c7cfa359d132fa9be1"
+          "size": 41598,
+          "sha256": "37e5565fde3d4ec32c0327ab3b77d049effbab1512481beb936e971b88852385"
         },
         {
           "path": "consoles/ejs-a2600-stella/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40237,
+      "size": 48571,
       "verified": true
     },
     {
@@ -2482,16 +2482,16 @@
         },
         {
           "path": "consoles/ejs-sms-smsplus/image/player.html",
-          "size": 37807,
-          "sha256": "3ed8d531261dfbec5d749ecd5b8414ab9a264fd3de3817397b04f503e791798d"
+          "size": 41617,
+          "sha256": "37837f3b7b59b3e35f4a1c6dfeded898559440095ab66da710ad2c71d1a7a30e"
         },
         {
           "path": "consoles/ejs-sms-smsplus/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40258,
+      "size": 48592,
       "verified": true
     },
     {
@@ -2609,16 +2609,16 @@
         },
         {
           "path": "consoles/ejs-ngp-mednafen/image/player.html",
-          "size": 37784,
-          "sha256": "1145c616a4f1484b83703b8cb8735c8a00816a3d7809a9502a453c1985026a1c"
+          "size": 41594,
+          "sha256": "1cf866e218363a44140647b863ef7917439486302046cf69aec53a3bff2c4892"
         },
         {
           "path": "consoles/ejs-ngp-mednafen/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40232,
+      "size": 48566,
       "verified": true
     },
     {
@@ -2735,16 +2735,16 @@
         },
         {
           "path": "consoles/ejs-ws-mednafen/image/player.html",
-          "size": 37759,
-          "sha256": "e1dfd3cd674d7045fad4c6e7b16b1a6308f8cd21c4bacd123766356075cce9ad"
+          "size": 41569,
+          "sha256": "3a2ade1defb33ace24a0c8df16c5a9607d757198dc653feaa93db1fc80042545"
         },
         {
           "path": "consoles/ejs-ws-mednafen/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40202,
+      "size": 48536,
       "verified": true
     },
     {
@@ -2861,16 +2861,16 @@
         },
         {
           "path": "consoles/ejs-vb-beetle/image/player.html",
-          "size": 37764,
-          "sha256": "45d5237e6e2fb8cfe3a322266a495f025e9a80b05ed55dc42d7d4f30b4243c4c"
+          "size": 41574,
+          "sha256": "cb1760140d61bd49aecdea1c18232c8b9febd08da0f7fdc2b088222565edc63e"
         },
         {
           "path": "consoles/ejs-vb-beetle/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40209,
+      "size": 48543,
       "verified": true
     },
     {
@@ -2991,16 +2991,16 @@
         },
         {
           "path": "consoles/ejs-md-genesis/image/player.html",
-          "size": 38018,
-          "sha256": "92d042566d738c6b9c25e4f0ff6a8b3915440a24f39c4926628dc9f57f66bcf3"
+          "size": 41828,
+          "sha256": "b4cdc3003b5e7b5fbf3c9723bf283bc0f0ee216a55dbc1be4ae5bf839ea7abc7"
         },
         {
           "path": "consoles/ejs-md-genesis/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40478,
+      "size": 48812,
       "verified": true
     },
     {
@@ -3121,16 +3121,16 @@
         },
         {
           "path": "consoles/ejs-md-picodrive/image/player.html",
-          "size": 38014,
-          "sha256": "bc3c99b4ad0ee44a4df5541cfa26c7bfeefd4115abccb0db641779002e09ce53"
+          "size": 41824,
+          "sha256": "8b0d5c905af2ba28df8629f7f0851a601e0cfbca5dc5a34f0179d76f643a8d50"
         },
         {
           "path": "consoles/ejs-md-picodrive/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40468,
+      "size": 48802,
       "verified": true
     },
     {
@@ -3250,16 +3250,16 @@
         },
         {
           "path": "consoles/ejs-sms-picodrive/image/player.html",
-          "size": 37819,
-          "sha256": "a231f95989c363e1f9e8b78b0ecbc0f3f5c364b36f773700c0506e01851fb26c"
+          "size": 41629,
+          "sha256": "7bd2f35d0554ad64610dfd83071fcfebacdf93d84a60e497f0aea3e33dd79166"
         },
         {
           "path": "consoles/ejs-sms-picodrive/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40272,
+      "size": 48606,
       "verified": true
     },
     {
@@ -3379,16 +3379,16 @@
         },
         {
           "path": "consoles/ejs-lynx-handy/image/player.html",
-          "size": 37948,
-          "sha256": "bc647a0047815565e47c1ce6f248b43526bea0c8ef377918b620cc54895165b0"
+          "size": 41758,
+          "sha256": "aad6ec9326f8034d0ef94067d5e8bab2e2080146919f6f07ae2a67595f818620"
         },
         {
           "path": "consoles/ejs-lynx-handy/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40389,
+      "size": 48723,
       "verified": true
     },
     {
@@ -3510,16 +3510,16 @@
         },
         {
           "path": "consoles/ejs-a5200-a5200/image/player.html",
-          "size": 37961,
-          "sha256": "d8794c47b6a06456e123a4f102064aed3e3c894e3212d1f72ed23f1012c3a07d"
+          "size": 41771,
+          "sha256": "1ac51f4fa12f5a021c73fd96c33d12334093ebe29988c101a2e1dfa5ad733068"
         },
         {
           "path": "consoles/ejs-a5200-a5200/image/serve.py",
-          "size": 1941,
-          "sha256": "15f9ade628d26d6f2e357911637accfcaf9001a04b2c020849fdecd9cb1103b0"
+          "size": 6465,
+          "sha256": "29accc9259ac9bbd6454031a07c0b99e969f2d9470fb66be9a6e0f65fee5cbeb"
         }
       ],
-      "size": 40403,
+      "size": 48737,
       "verified": true
     },
     {

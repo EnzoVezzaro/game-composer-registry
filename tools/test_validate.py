@@ -304,6 +304,68 @@ class BuildPlayersTests(unittest.TestCase):
                               capture_output=True, text=True, check=True)
         self.assertEqual(json.loads(done.stdout), {"nes": {"build": "./image-nes", "title": "Kit's Game", "platform": "nes"}})
 
+    def test_emulatorjs_images_ship_the_checkpoint_server(self):
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if node is None:
+            self.skipTest("node is not installed")
+        script = "console.log(JSON.stringify(require(process.argv[1]).pages().map((p) => [p.path, p.engine])))"
+        done = subprocess.run([node, "-e", script, str(validate.ROOT / "tools" / "build_players.cjs")],
+                              capture_output=True, text=True, check=True)
+        server = (validate.ROOT / "tools" / "player-shell" / "emulatorjs-serve.py").read_bytes()
+        engines = {}
+        for page, engine in json.loads(done.stdout):
+            engines[engine] = engines.get(engine, 0) + 1
+            serve = (validate.ROOT / page).parent / "serve.py"
+            if engine == "emulatorjs":
+                self.assertEqual(serve.read_bytes(), server, f"{serve} is not the checkpoint server")
+            else:
+                self.assertNotEqual(serve.read_bytes(), server, f"{serve} must keep its own server")
+        self.assertEqual(engines.get("emulatorjs"), 24)
+
+    def test_checkpoint_server_round_trip(self):
+        import hashlib
+        import importlib.util
+        import threading
+        import urllib.error
+        import urllib.request
+        spec = importlib.util.spec_from_file_location(
+            "ejs_serve", validate.ROOT / "tools" / "player-shell" / "emulatorjs-serve.py")
+        serve = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(serve)
+        with tempfile.TemporaryDirectory() as tmp:
+            rom = Path(tmp) / "game.rom"
+            rom.write_bytes(b"rom bytes")
+            server = serve.ThreadingHTTPServer(("127.0.0.1", 0), serve.Player)
+            server.rom, server.save_dir, server.assets = rom, Path(tmp) / "saves", {}
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            base = f"http://127.0.0.1:{server.server_address[1]}"
+
+            def call(method="GET", data=None, origin=base, slot=1):
+                headers = {"X-Game-Composer": "checkpoint", "Content-Type": "application/octet-stream"}
+                if origin:
+                    headers["Origin"] = origin
+                request = urllib.request.Request(f"{base}/checkpoint/snes9x/{slot}", data=data, method=method, headers=headers)
+                try:
+                    with urllib.request.urlopen(request) as reply:
+                        return reply.status, reply.read()
+                except urllib.error.HTTPError as error:
+                    return error.code, b""
+            try:
+                self.assertEqual(call(), (404, b""))
+                self.assertEqual(call("POST", b"state", origin="http://evil.example"), (403, b""))
+                self.assertEqual(call("POST", b"state"), (204, b""))
+                self.assertEqual(call(), (200, b"state"))
+                saved = (Path(tmp) / "saves" / "emulatorjs" / "snes9x" / hashlib.sha256(b"rom bytes").hexdigest()
+                         / "slot-1.state")
+                self.assertTrue(saved.read_bytes().startswith(b"KITTY-EJS-1\n"))
+                saved.write_bytes(saved.read_bytes()[:-1] + b"X")
+                self.assertEqual(call(), (422, b""))
+            finally:
+                server.shutdown()
+                server.server_close()
+
 
 class BuildIndexTests(unittest.TestCase):
     def test_index_is_up_to_date_and_deterministic(self):

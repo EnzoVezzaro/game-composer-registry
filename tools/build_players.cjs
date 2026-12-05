@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Regenerate every console player page from the shared Kitty player shell.
+// Regenerate every console and template player page from the shared Kitty player shell.
 //
-//   node tools/build_players.cjs           # write consoles/*/image/player.html
-//   node tools/build_players.cjs --check   # exit 1 if a page is stale
+//   node tools/build_players.cjs           # write consoles/*/image/player.html and templates/*/image*/player.html
+//   node tools/build_players.cjs --check   # exit 1 if a page is stale or a template title disagrees with its manifest
 //
 // tools/player-shell/shell.css and shell.js are byte copies of the app's
 // templates/_shared/player-shell (game-composer, see SHELL_SOURCE below). The
@@ -54,11 +54,74 @@ const ORIGINAL_PAGES = [
   { id: 'emulatorjs-snes', engine: 'emulatorjs', title: 'EmulatorJS (SNES) · Kitty player', game: 'SNES', platform: 'snes', core: 'snes9x', hook: '__GC_SNES_INPUT__' },
 ];
 
+// Template image folders and the manifest service each one serves. The game
+// name and platform are read from that service in the template's
+// gamecomposer.yml, so a page can never show a different game than the
+// template runs. templates/10-console-duo/image is not referenced by any
+// service; it keeps the NES service's page, as it always has.
+const TEMPLATE_PAGES = [
+  ['01-nes-url-homebrew', 'image', 'nes'], ['02-nes-local-homebrew', 'image', 'nes'],
+  ['03-nes-keyboard-first', 'image', 'nes'], ['04-nes-resource-boost', 'image', 'nes'],
+  ['05-nes-no-network', 'image', 'nes'], ['06-snes-url-homebrew', 'image', 'snes'],
+  ['07-snes-local-homebrew', 'image', 'snes'], ['08-snes-six-button', 'image', 'snes'],
+  ['09-snes-audio-off', 'image', 'snes'], ['10-console-duo', 'image', 'nes'],
+  ['10-console-duo', 'image-nes', 'nes'], ['10-console-duo', 'image-snes', 'snes'],
+];
+// Engine per platform: the template images ship jsnes for NES and the
+// EmulatorJS loader for SNES (see each image's serve.py).
+const TEMPLATE_ENGINES = { nes: { engine: 'jsnes' }, snes: { engine: 'emulatorjs', core: 'snes9x' } };
+
+function unquote(value) {
+  const v = value.trim();
+  if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) return v.slice(1, -1);
+  return v;
+}
+
+// Reads services.<name>.environment.build and services.<name>.game.{title,platform}
+// from a template manifest. The template manifests use plain two-space block YAML.
+function templateServices(text) {
+  const services = {};
+  let inServices = false; let service = null; let block = null;
+  for (const raw of text.split('\n')) {
+    const line = raw.replace(/\s+#.*$/, '');
+    if (!line.trim()) continue;
+    const indent = line.length - line.trimStart().length;
+    const match = /^\s*([A-Za-z0-9_-]+):\s*(.*)$/.exec(line);
+    if (indent === 0) { inServices = match && match[1] === 'services'; service = null; continue; }
+    if (!inServices || !match) continue;
+    if (indent === 2) { service = match[1]; services[service] = {}; block = null; continue; }
+    if (!service) continue;
+    if (indent === 4) { block = match[1]; continue; }
+    if (indent === 6 && block === 'environment' && match[1] === 'build') services[service].build = unquote(match[2]);
+    if (indent === 6 && block === 'game' && (match[1] === 'title' || match[1] === 'platform')) services[service][match[1]] = unquote(match[2]);
+  }
+  return services;
+}
+
+function templatePages() {
+  return TEMPLATE_PAGES.map(([template, folder, serviceName]) => {
+    const manifestPath = `templates/${template}/gamecomposer.yml`;
+    const services = templateServices(fs.readFileSync(path.join(ROOT, manifestPath), 'utf8'));
+    const service = services[serviceName];
+    if (!service || !service.title || !service.platform) throw new Error(`${manifestPath}: service ${serviceName} has no game title and platform`);
+    const users = Object.entries(services).filter(([, s]) => s.build === `./${folder}`).map(([name]) => name);
+    if (users.length && !users.includes(serviceName)) throw new Error(`${manifestPath}: ./${folder} is built by ${users.join(', ')}, not ${serviceName}`);
+    const engine = TEMPLATE_ENGINES[service.platform];
+    if (!engine) throw new Error(`${manifestPath}: no template player engine for platform ${service.platform}`);
+    return Object.assign({
+      path: `templates/${template}/${folder}/player.html`,
+      id: folder === 'image' ? template : `${template}-${folder}`,
+      title: `${service.title} · Kitty player`, game: service.title, platform: service.platform,
+    }, engine);
+  });
+}
+
 function pages() {
   const fromSpec = SPEC.consoles.map((c) => ({
     id: c.id, engine: 'emulatorjs', title: `${c.name} · Kitty player`, game: c.model, platform: c.platform, core: c.core,
   }));
-  return ORIGINAL_PAGES.concat(fromSpec).map((p) => Object.assign({ path: `consoles/${p.id}/image/player.html` }, p));
+  const consoles = ORIGINAL_PAGES.concat(fromSpec).map((p) => Object.assign({ path: `consoles/${p.id}/image/player.html` }, p));
+  return consoles.concat(templatePages());
 }
 
 function escapeHtml(text) {
@@ -222,4 +285,4 @@ function main(argv) {
 }
 
 if (require.main === module) process.exitCode = main(process.argv.slice(2));
-module.exports = { render, configFor, pages, PLATFORMS };
+module.exports = { render, configFor, pages, templatePages, templateServices, PLATFORMS };

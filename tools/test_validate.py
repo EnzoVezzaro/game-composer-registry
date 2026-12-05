@@ -265,6 +265,45 @@ class BuildPlayersTests(unittest.TestCase):
                               capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr)
 
+    def test_template_pages_show_the_game_their_template_runs(self):
+        import re
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if node is None:
+            self.skipTest("node is not installed")
+        script = "console.log(JSON.stringify(require(process.argv[1]).templatePages()))"
+        done = subprocess.run([node, "-e", script, str(validate.ROOT / "tools" / "build_players.cjs")],
+                              capture_output=True, text=True, check=True)
+        pages = json.loads(done.stdout)
+        index = json.loads((validate.ROOT / "index.json").read_text(encoding="utf-8"))
+        templates = {e["id"]: e for e in index["entries"] if e["kind"] == "template"}
+        shipped = sorted(f["path"] for e in templates.values() for f in e["files"] if f["path"].endswith("/player.html"))
+        self.assertEqual(sorted(p["path"] for p in pages), shipped, "every shipped template player is generated")
+        for page in pages:
+            template = templates[page["path"].split("/")[1]]
+            titles = {a.get("title") for a in template.get("assets", [])}
+            self.assertIn(page["game"], titles, page["path"])
+            html = (validate.ROOT / page["path"]).read_text(encoding="utf-8")
+            self.assertIn("KITTY PLAYER SHELL v1", html, page["path"])
+            config = json.loads(re.search(r"window\.__GC_PLAYER_CONFIG__ = ([\s\S]*?);\n", html).group(1))
+            self.assertEqual((config["game"], config["platform"], config["engine"]),
+                             (page["game"], page["platform"], page["engine"]), page["path"])
+            self.assertIn(f"<title>{page['game']} · Kitty player</title>", html, page["path"])
+
+    def test_template_manifest_reader(self):
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if node is None:
+            self.skipTest("node is not installed")
+        text = ("apiVersion: x\nservices:\n  nes:\n    environment:\n      build: ./image-nes  # comment\n"
+                "    game:\n      title: \"Kit's Game\"\n      platform: nes\nother:\n  title: no\n")
+        script = "console.log(JSON.stringify(require(process.argv[1]).templateServices(process.argv[2])))"
+        done = subprocess.run([node, "-e", script, str(validate.ROOT / "tools" / "build_players.cjs"), text],
+                              capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(done.stdout), {"nes": {"build": "./image-nes", "title": "Kit's Game", "platform": "nes"}})
+
 
 class BuildIndexTests(unittest.TestCase):
     def test_index_is_up_to_date_and_deterministic(self):

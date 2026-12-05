@@ -95,8 +95,8 @@
         },
         {
           "path": "templates/01-nes-url-homebrew/image/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36632,
+          "sha256": "9bfa323cdd0dca1c1c0916e24c84f0ac928f673a4e02113fd64e08993305407f"
         },
         {
           "path": "templates/01-nes-url-homebrew/image/serve.py",
@@ -104,7 +104,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 184457,
+      "size": 217545,
       "verified": true
     },
     {
@@ -198,8 +198,8 @@
         },
         {
           "path": "templates/02-nes-local-homebrew/image/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36634,
+          "sha256": "9f3954f2b80472d71152d13452667118fd8c6f503a1ab334827c883d37f46517"
         },
         {
           "path": "templates/02-nes-local-homebrew/image/serve.py",
@@ -207,7 +207,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 184309,
+      "size": 217399,
       "verified": true
     },
     {
@@ -295,8 +295,8 @@
         },
         {
           "path": "templates/03-nes-keyboard-first/image/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36634,
+          "sha256": "4eb037d5aba09962522d236d61db9dd3b15898b9649d944fdde7c34fdd77b454"
         },
         {
           "path": "templates/03-nes-keyboard-first/image/serve.py",
@@ -304,7 +304,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 184431,
+      "size": 217521,
       "verified": true
     },
     {
@@ -391,8 +391,8 @@
         },
         {
           "path": "templates/04-nes-resource-boost/image/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36634,
+          "sha256": "d2ed008b8df6d6429a67cce3134857fd8f1f4084160b0cddbf7cf1d9028f8bc4"
         },
         {
           "path": "templates/04-nes-resource-boost/image/serve.py",
@@ -400,7 +400,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 184454,
+      "size": 217544,
       "verified": true
     },
     {
@@ -494,8 +494,8 @@
         },
         {
           "path": "templates/05-nes-no-network/image/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36630,
+          "sha256": "fdc9933d7d1415bf2f3d0f942ba588296356585528da949f1a3d71d4def1a123"
         },
         {
           "path": "templates/05-nes-no-network/image/serve.py",
@@ -503,7 +503,7 @@
           "sha256": "d55d85bdc5cba07e72cd7216a76b6da69ed42275dd6aecac1635e2a516bd048c"
         }
       ],
-      "size": 184263,
+      "size": 217349,
       "verified": true
     },
     {
@@ -581,8 +581,8 @@
         },
         {
           "path": "templates/06-snes-url-homebrew/image/player.html",
-          "size": 2457,
-          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+          "size": 37925,
+          "sha256": "280029ff0395f6d8440ac67d70b28d545b619b373c1790964762fe3d8387f368"
         },
         {
           "path": "templates/06-snes-url-homebrew/image/serve.py",
@@ -590,7 +590,7 @@
           "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
         }
       ],
-      "size": 268495,
+      "size": 303963,
       "verified": true
     },
     {
@@ -668,8 +668,8 @@
         },
         {
           "path": "templates/07-snes-local-homebrew/image/player.html",
-          "size": 2457,
-          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+          "size": 37927,
+          "sha256": "b81f066bc360a0d79b31ea08a6c0475e59d6b3222e514fbc9eb76e0811ad908a"
         },
         {
           "path": "templates/07-snes-local-homebrew/image/serve.py",
@@ -677,7 +677,7 @@
           "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
         }
       ],
-      "size": 268317,
+      "size": 303787,
       "verified": true
     },
     {
@@ -755,8 +755,8 @@
         },
         {
           "path": "templates/08-snes-six-button/image/player.html",
-          "size": 2457,
-          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+          "size": 37923,
+          "sha256": "d5bc643386e93f5655c60621b1ae471e03d734c04cd91c8ae1928347679f0d34"
         },
         {
           "path": "templates/08-snes-six-button/image/serve.py",
@@ -764,7 +764,7 @@
           "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
         }
       ],
-      "size": 268477,
+      "size": 303943,
       "verified": true
     },
     {
@@ -841,8 +841,8 @@
         },
         {
           "path": "templates/09-snes-audio-off/image/player.html",
-          "size": 2457,
-          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+          "size": 37922,
+          "sha256": "c6c4bca0f12c87abdd1f0c2386a61833543764b03d03ef69004a5a0ac2cdd8fc"
         },
         {
           "path": "templates/09-snes-audio-off/image/serve.py",
@@ -850,7 +850,7 @@
           "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
         }
       ],
-      "size": 268473,
+      "size": 303938,
       "verified": true
     },
     {
@@ -959,8 +959,8 @@
         },
         {
           "path": "templates/10-console-duo/image/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36627,
+          "sha256": "ae017445e803a1e595ae850a6b32f2beb7da75288f9aded48b31de1632b4f528"
         },
         {
           "path": "templates/10-console-duo/image/serve.py",
@@ -984,8 +984,8 @@
         },
         {
           "path": "templates/10-console-duo/image-nes/player.html",
-          "size": 3544,
-          "sha256": "757dd3e2d16ea03fff7e31a71dacd11dbcbcddbfce5108997e9b72abe543ee97"
+          "size": 36637,
+          "sha256": "5e14ee6d323041a42c661be1c0c6dcf334ee2a0337ca03c4284c426f6822e20e"
         },
         {
           "path": "templates/10-console-duo/image-nes/serve.py",
@@ -999,8 +999,8 @@
         },
         {
           "path": "templates/10-console-duo/image-snes/player.html",
-          "size": 2457,
-          "sha256": "506e34dd160b5653054b7edc3f7c0a1324ad19aa607d115f6590cccfe40366db"
+          "size": 37930,
+          "sha256": "20fb78fbcf0714f6f4e069a8673114c4fde597773ec5f0a8c07e49e98019dc7d"
         },
         {
           "path": "templates/10-console-duo/image-snes/serve.py",
@@ -1008,7 +1008,7 @@
           "sha256": "50b8a8a9a4d124c331ea025be4b3dd2e510abe64d8c4fb43a2e3f42a41259de9"
         }
       ],
-      "size": 594373,
+      "size": 696022,
       "verified": true
     },
     {

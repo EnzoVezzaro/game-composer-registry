@@ -6,13 +6,14 @@ Releases are date-based tags (`YYYY.MM.DD`); see [Versioning](README.md#versioni
 
 ## 2026.12.05
 
-Player shell update only: no entry added, removed or re-licensed.
+Player shell update only: no entry added, removed or re-licensed, and no ROM, emulator or licence file changed.
 
 ### Changed
 
 - All 20 console player pages are regenerated from the Kitty player shell at app commit `89f2179` (`tools/player-shell/shell.js`; `shell.css` is unchanged). The 13 EmulatorJS pages shared with the app are byte-identical to the app's `build.cjs --registry-dir` output.
   - EmulatorJS consoles: Play pressed before the EmulatorJS loader has arrived now waits for it instead of failing with "EmulatorJS loader is not ready". The player says Playing only after EmulatorJS reports the game started, shows EmulatorJS's own load error, and ignores a second Play or Enter while starting.
   - `jsnes-nes` and other non-stream pages only take the shared changes; the stream-engine resume and last-frame fix applies to the app's template 02 host, not to registry consoles.
+- The 12 player pages in the 10 templates (`templates/*/image*/player.html`) now come from the same shell. Until now they were the original pre-shell pages from the first registry commit. `tools/build_players.cjs` writes them and takes each page's game name and platform from the template manifest service that builds that image folder (`templates/10-console-duo/image`, which no service builds, keeps the NES service's page). NES templates use the jsnes engine, including the existing `/checkpoint` save; SNES templates use EmulatorJS snes9x. Page titles change from `<game> · Game Composer` to `<game> · Kitty player`. A tool test checks that every shipped template player is generated and names a game the template lists.
 - `index.json` pins the new page sizes and SHA-256 values.
 
 ## 2026.11.29.1

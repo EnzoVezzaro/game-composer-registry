@@ -17,7 +17,7 @@ const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
 const HERE = path.join(__dirname, 'player-shell');
-const SHELL_SOURCE = 'EnzoVezzaro/game-composer templates/_shared/player-shell @ b356c09 (shell unchanged since feffeb7)';
+const SHELL_SOURCE = 'EnzoVezzaro/game-composer templates/_shared/player-shell @ 89f2179 (shell.js changed in b64eb5e and 89f2179; shell.css unchanged since feffeb7)';
 const CSS = fs.readFileSync(path.join(HERE, 'shell.css'), 'utf8');
 const JS = fs.readFileSync(path.join(HERE, 'shell.js'), 'utf8');
 const SPEC = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools', 'catalog-spec.json'), 'utf8'));

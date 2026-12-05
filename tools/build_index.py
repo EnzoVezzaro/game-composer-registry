@@ -27,7 +27,7 @@ SPEC = json.loads((ROOT / "tools" / "catalog-spec.json").read_text(encoding="utf
 # Entry version for the original entries (unchanged since 1.0.0).
 REGISTRY_VERSION = "1.0.0"
 # Catalog release: date-based, matches the git tag (YYYY.MM.DD). Bump on release.
-CATALOG_VERSION = "2026.11.29.1"
+CATALOG_VERSION = "2026.12.05"
 PUBLISHER = "Game Composer"
 
 JSNES_URL = "https://unpkg.com/jsnes@2.1.0/dist/jsnes.min.js"

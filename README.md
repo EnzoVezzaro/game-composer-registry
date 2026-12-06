@@ -213,6 +213,12 @@ The index tools are Python standard library; the player generator needs Node 18+
 
 Metadata for the original entries lives in `tools/build_index.py`; metadata for the EmulatorJS consoles, their controllers and games lives in [`tools/catalog-spec.json`](tools/catalog-spec.json). An entry with a `hold` reason stays in the spec but is not published. Four games are on hold today; the changelog says why.
 
+## Sponsor
+
+Sponsoring the Game Composer Registry helps keep templates current and test new registry entries. You can support the work through [GitHub Sponsors](https://github.com/sponsors/EnzoVezzaro).
+
+**Company sponsorships:** The [monthly README sponsorship tier](https://github.com/sponsors/EnzoVezzaro) includes space for your company’s name or logo here.
+
 ## Licenses
 
 The registry's own code and metadata (the tools, `index.json`, the generated placeholder art, templates and player pages written for this repo) are [MIT](LICENSE). Each listed game, emulator and core keeps its own license, recorded in its entry and, for games, in `licenses/`.

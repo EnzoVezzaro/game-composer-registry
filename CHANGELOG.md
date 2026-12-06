@@ -20,6 +20,10 @@ Player shell and player server update only: no entry added, removed or re-licens
   - Tool tests check that every EmulatorJS image ships that server, and run a save, read and damaged-file round trip against it.
 - `index.json` pins the new page and server sizes and SHA-256 values.
 
+### Known issue (not changed by this release)
+
+- **Pocket Bugs** (SNES templates 06–09 and `10-console-duo/image-snes`) goes to a black screen after START, and later START, Left and X presses do not bring the picture back. This was observed on 2026-12-05 in Kitty with EmulatorJS 4.2.3 and snes9x. The same flow on the previous registry commit `d58199a`, with the old template page (`506e34dd…`), turns equally black after START, so the cause is the game or core, not the new page. On the new pages, Pocket Bugs reaches its first frame and inputs reach the core. Continued play past START was not shown, and neither was a visible Save/Load restore, because the screen stays black. The checkpoint file is written and read back. Continued play and visible checkpoint restores were checked on Kit's Rooftop Run, through Kitty's SNES template and an `ejs-snes-snes9x` console world.
+
 ## 2026.11.29.1
 
 Round 2: review of every entry, the shared player shell on every console, five new consoles, eight new games and six new controllers. Evidence: [`docs/ROUND-2.md`](docs/ROUND-2.md).

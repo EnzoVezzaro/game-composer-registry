@@ -4,6 +4,10 @@ Releases are date-based tags (`YYYY.MM.DD`); see [Versioning](README.md#versioni
 
 ## Unreleased
 
+### Docs
+
+- Reviewed the [15 SNES homebrew games featured by Marvelous Gamers](docs/SNES-HOMEBREW-SOURCE-REVIEW.md). The playable catalog is unchanged.
+
 ## 2026.12.05
 
 Player shell and player server update only: no entry added, removed or re-licensed, and no ROM, emulator, Dockerfile or licence file changed.

@@ -210,7 +210,7 @@ def check_license(rep: Report, where: str, entry: dict) -> None:
             rep.error(where, f"licenseFile {lic_file} is too short to be a licence notice")
 
 
-def check_game_policy(rep: Report, where: str, entry: dict) -> None:
+def check_public_game_policy(rep: Report, where: str, entry: dict) -> None:
     haystack = " ".join(str(entry.get(k, "")) for k in ("id", "name"))
     rom = entry.get("rom") if isinstance(entry.get("rom"), dict) else {}
     haystack += " " + str(rom.get("fileName", ""))
@@ -220,28 +220,37 @@ def check_game_policy(rep: Report, where: str, entry: dict) -> None:
             rep.error(where, f"matches commercial-title denylist term {term!r}")
     if not entry.get("licenseFile"):
         rep.error(where, "games must ship a licenseFile under licenses/")
-    if not rom:
-        return
-    if not isinstance(rom.get("fileName"), str) or not rom.get("fileName"):
-        rep.error(where, "rom.fileName is required")
-    if rom.get("bundled") and "url" not in rom:
-        # Local form: the ROM is stored here; its bytes are checked through files[].
-        if not isinstance(rom.get("sha256"), str) or not SHA256.match(rom["sha256"]):
-            rep.error(f"{where}.rom", "sha256 must be 64 lowercase hex characters")
-    else:
-        # Remote form (an optional upstream url may also accompany a bundled ROM).
-        check_url_pin(rep, f"{where}.rom", rom)
     if rom.get("bundled"):
         if entry.get("license") not in REHOST_OK:
             rep.error(where, f"ROM bytes are stored here but {entry.get('license')!r} is not in REHOST_OK; "
                              "pin it by URL + SHA-256 instead")
+
+
+def check_game_source(rep: Report, where: str, entry: dict) -> None:
+    rom = entry.get("rom")
+    if not isinstance(rom, dict) or not rom:
+        rep.error(where, "rom requires a direct HTTPS source or a pinned local file")
+        return
+    if not isinstance(rom.get("fileName"), str) or not rom["fileName"].strip():
+        rep.error(where, "rom.fileName is required")
+    if not isinstance(rom.get("bundled"), bool):
+        rep.error(where, "rom.bundled must be true or false")
+    if type(rom.get("size")) is not int or not 0 < rom["size"] <= MAX_FILE_BYTES:
+        rep.error(where, f"rom.size must be a positive integer no greater than {MAX_FILE_BYTES}")
+    if not rom.get("bundled") or "url" in rom:
+        # A bundled file may keep its pinned upstream source for attribution.
+        check_url_pin(rep, f"{where}.rom", rom)
+    if rom.get("bundled"):
         path = rom.get("path")
+        if not isinstance(path, str) or not safe_path(path):
+            rep.error(where, "bundled rom.path must name a safe repo-relative file")
+            return
         pins = {f.get("path"): f for f in entry.get("files", []) if isinstance(f, dict)}
         if path not in pins:
             rep.error(where, "bundled rom.path must be listed in files")
-        elif pins[path].get("sha256") != rom.get("sha256"):
-            rep.error(where, "bundled rom.sha256 differs from its file pin")
-    elif rom.get("path"):
+        elif (pins[path].get("sha256"), pins[path].get("size")) != (rom.get("sha256"), rom.get("size")):
+            rep.error(where, "bundled ROM SHA-256 or size differs from its file pin")
+    elif "path" in rom:
         rep.error(where, "a ROM that is not bundled must not have a path")
 
 
@@ -303,7 +312,8 @@ def check_entry(rep: Report, n: int, entry, seen: set) -> None:
         rep.warn(where, "verified is not true")
     kind = entry["kind"]
     if kind == "game":
-        check_game_policy(rep, where, entry)
+        check_game_source(rep, where, entry)
+        check_public_game_policy(rep, where, entry)
     elif kind == "console":
         emu = entry.get("emulator") if isinstance(entry.get("emulator"), dict) else {}
         check_source(rep, f"{where}.emulator.source", emu.get("source"), size_key="maxBytes")

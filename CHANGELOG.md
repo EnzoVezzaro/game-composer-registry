@@ -4,6 +4,10 @@ Releases are date-based tags (`YYYY.MM.DD`); see [Versioning](README.md#versioni
 
 ## Unreleased
 
+### Verification
+
+- Require a direct, pinned playable source and a run receipt for newly added or source-changed games and emulator plugins. A private local import does not change the public registry.
+
 ### Docs
 
 - Reviewed the [15 SNES homebrew games featured by Marvelous Gamers](docs/SNES-HOMEBREW-SOURCE-REVIEW.md). The playable catalog is unchanged.

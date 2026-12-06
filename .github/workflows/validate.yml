@@ -40,6 +40,14 @@ jobs:
         run: python tools/validate.py
       - name: Tool tests
         run: python -m unittest discover -s tools -p 'test_*.py' -v
+      - name: Require run evidence for new or changed game and emulator sources
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git show "$BASE_SHA:index.json" > "$RUNNER_TEMP/kitty-base-index.json"
+          python tools/check_registration.py --base-index "$RUNNER_TEMP/kitty-base-index.json"
       - name: Whitespace
         if: github.event_name == 'pull_request'
         run: |

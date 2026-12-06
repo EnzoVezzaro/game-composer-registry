@@ -1,0 +1,159 @@
+{
+  "runtime": {
+    "consoleId": "ejs-snes-snes9x",
+    "emulatorVersion": "4.2.3",
+    "loaderSha256": "69e0903bf1e2f62ced78895e7e511fa26e11316f7eb734925c35e919ba1287b2",
+    "playerSha256": "a472d273a6bb4d73e27ef614de553cf14db16396761ee218bff03a538cf23f11",
+    "browser": "Chrome",
+    "setup": "Local Kitty registry player and server, outside the desktop world library"
+  },
+  "runs": [
+    {
+      "game": "Uwol: Quest for Money",
+      "source": "https://www.portabledev.com/jeux/supernes/uwol-snes/",
+      "format": "Official ZIP; extracted ROM",
+      "bytes": 262144,
+      "romSha256": "29167fd1f77bfb039f33e716c69afbbd6b7db04f77ac7db492318e871fbec107",
+      "testedAt": "2026-12-06T18:26:59.199Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 5,
+      "frameBefore": "c24beb9536ba9a1ce975e80b2d631bfd238227e87d6aef8f0ce060dfcf8a53da",
+      "frameAfter": "090754213cc81bd0409d5ec70fd1fb2b117a8239f92b75a2cb3385b9bcc98ed9"
+    },
+    {
+      "game": "Desolate",
+      "source": "https://crispulent-crisps.itch.io/desolate",
+      "format": "Official ZIP; extracted ROM",
+      "bytes": 262143,
+      "romSha256": "57e6d5ca0c8a21ca032292d94255ea3f178e6e36ad83079bfcf4010cd26ee0b4",
+      "testedAt": "2026-12-06T18:28:26.521Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 7,
+      "frameBefore": "d68161c8deb9027437fd50fc725b90f5b196c3d58f90d50a22c966b3db97582f",
+      "frameAfter": "9beca35d2da2e0169528fe3d58ddbe721d2a55a520f8f70bb2acd92aa42078f8"
+    },
+    {
+      "game": "Dottie Dreads Nought",
+      "source": "https://goldlocke.itch.io/dottie-dreads-nought",
+      "format": "Official ZIP; extracted ROM",
+      "bytes": 1048576,
+      "romSha256": "895e05acd1f65d8709f867978fe251428c4c48d553db7147599dc79335fbc51c",
+      "testedAt": "2026-12-06T18:28:26.474Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 8,
+      "frameBefore": "ea0c462caecfd7594a0c8c8ed42c85feebb99d2d29b3e4c5b81b88b324a182ea",
+      "frameAfter": "29da3a82e61df5d5e2afccc30f5f9474806c90ca9c03f6009144f8cd3e2b46ab"
+    },
+    {
+      "game": "Dottie Flowers",
+      "source": "https://goldlocke.itch.io/dottie-flowers",
+      "format": "Official itch.io download; ROM file",
+      "bytes": 1048576,
+      "romSha256": "a985e4585d723cfdb0f7312cb474e31c68221f63619832603085bdcc919b170a",
+      "testedAt": "2026-12-06T18:28:27.167Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 8,
+      "frameBefore": "a277eaae8f2606162f243a48fe8d373095b2f42c62ec2177aa1810005c923167",
+      "frameAfter": "33af343a127a58c782ceb9e09a934fa36a6459bbaf864ad914a7d1cec0223dcb"
+    },
+    {
+      "game": "Super Bug Hunters",
+      "source": "https://maxwelolinda.itch.io/super-bug-hunters",
+      "format": "Official itch.io download; ROM file",
+      "bytes": 262144,
+      "romSha256": "c1222db6f429e2b4ae90d21eff596327257012e2697c9db4647f17f10c75e732",
+      "testedAt": "2026-12-06T18:28:27.909Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 3,
+      "frameBefore": "20aae9bb7b5c128d90bcc4aa25dd1ac11b96c12b03bdec8ebc7d39c86c8b1567",
+      "frameAfter": "773fa25e19f0efaf4a163c19b677a9629d4bca89a8eca679c5959fb5203c0f22"
+    },
+    {
+      "game": "Jet Pilot Rising",
+      "source": "https://forum.snesfreaks.com/viewtopic.php?f=157&t=13187",
+      "format": "Original release ZIP; extracted ROM",
+      "bytes": 1048576,
+      "romSha256": "23baf5786c97fc20ad72bccff176f66c9ae214d4dcbcb17840e979692c3261d8",
+      "testedAt": "2026-12-06T18:28:51.439Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 7,
+      "frameBefore": "cca6754530debff0e625ad7d4327e0831001a8a2a350f766a2f20a8ab2ac03b3",
+      "frameAfter": "6809db09623394df0642bafc354d5b50a991fcc89091e9854200d46386c31376"
+    },
+    {
+      "game": "Super Boss Gaiden",
+      "source": "https://superbossgaiden.superfamicom.org/",
+      "format": "Official ZIP; extracted SNES cartridge version, not SuperDisc",
+      "bytes": 524288,
+      "romSha256": "9e973b25eabf29af221373fc93b649156f9b4ca41fc5e5ce35bae1b4e4674eed",
+      "testedAt": "2026-12-06T18:29:23.596Z",
+      "checks": {
+        "player_http_ok": true,
+        "kitty_shell": true,
+        "emulator_started": true,
+        "core_matches": true,
+        "frame_captured": true,
+        "gamepad_seen_by_shell": true,
+        "input_reached_core": true,
+        "frame_changed_after_input": true
+      },
+      "distinctFrames": 8,
+      "frameBefore": "7fcb306dea9b7f900f48f27fca19810a8ad8049a83ba1623a335326a40e754e6",
+      "frameAfter": "51e4fdc4336dd73257cc55e59a2a92f1473de6858364e4c4d94736f4a4954be4"
+    }
+  ]
+}

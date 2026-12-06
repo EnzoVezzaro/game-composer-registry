@@ -4,7 +4,19 @@ Thanks for helping grow the catalog. This repo only lists things anyone may lega
 
 Start with an issue if you are unsure: **New game**, **New console** or **New controller** under [Issues → New issue](../../issues/new/choose). A maintainer will say whether it fits before you do the work.
 
-## Licence requirements
+## Technical acceptance: games and emulators
+
+A listing, storefront, video, repository homepage or screenshot is not a playable source.
+
+- **Game:** select an actual ROM. In a private Kitty world, use a local file you can access or a URL that returns the ROM bytes. In this public index, use a pinned direct HTTPS source or a pinned repository-relative path. If the official download arrives as an archive, extract the intended ROM for a private world; do not use the archive or the download page as the ROM URL.
+- **Emulator:** select the actual emulator source and build context, not the plugin listing. Start the emulator with a known-good game on that platform, and verify the expected core starts and handles controller input.
+- **Verify:** check that the exact source is readable and matches its size and digest. Run the game or plugin in Kitty, verify it starts and game input reaches the core, and record a frame change and any limitations. A download, HTTP status, or a "started" process on its own is not a pass. Keep absolute paths, credentials and downloaded private copies out of public commits.
+
+Public publication is a separate decision. A ROM that boots from your local
+disk is usable in your private world without qualifying for inclusion here.
+The public index format and publication policy below are unchanged.
+
+## Public catalog publication requirements
 
 A game is accepted only when **all** of these hold:
 
@@ -80,7 +92,7 @@ Templates and the original NES/SNES entries are defined in [`tools/build_index.p
 
 ### Holding an entry back
 
-Add `"hold": "<reason>"` to a spec entry to keep it out of `index.json` without deleting its metadata. Use it when a licence or cross-reference is still unconfirmed.
+Add `"hold": "<reason>"` to a spec entry to keep it out of `index.json` while its source, runtime test, or public publication review is pending. A held spec entry is not a registered game or plugin.
 
 ## Running the validator
 
@@ -99,7 +111,23 @@ CI runs the same offline checks on every push and pull request, and the online c
 
 ## Testing in a real session
 
-New consoles and controllers, and games on a new console, need proof that they actually run: in the Kitty app, create a sandbox from the console, game and controller, start it, and confirm the player page loads, the emulator starts, input reaches the game and the picture changes. Put what you saw (screenshots or logs) in the PR. [`docs/ROUND-2.md`](docs/ROUND-2.md) shows the evidence format used for the catalog's own entries.
+New games and emulator plugins, and changes to existing ROM or emulator
+sources, need a fresh run receipt. Create a disposable sandbox with the actual
+game and core, using the harness in `tools/session/run_sessions.py`. Pass the
+candidate `index.json` through the checkout as documented in the harness;
+use `--out` outside the repository. Review its JSON, then copy only the
+successful receipt into `docs/evidence/registration/` with a descriptive file
+name. Remove any machine-specific absolute path, credentials or other private
+details first. **Do not commit the downloaded ROM or generated frame files.**
+New controllers still need real input-path testing as described in
+[`docs/ROUND-2.md`](docs/ROUND-2.md).
+
+The receipt pins the tested game and emulator configuration. The PR check
+rejects missing or stale receipts, startup failures, missing input at the
+core, and captures without a different frame. It checks submitted evidence;
+it does not emulate games on the CI runner. A new compatibility claim on an
+existing game needs a receipt for the new game/core pairing. Documentation-only
+edits don't require a rerun.
 
 ## Review checklist (for maintainers)
 
@@ -109,7 +137,7 @@ New consoles and controllers, and games on a new console, need proof that they a
 - [ ] No BIOS, firmware, box art or commercial assets anywhere in the diff
 - [ ] ROM bytes are in the repo only under a `REHOST_OK` license; otherwise URL + SHA-256
 - [ ] The URL is a release asset or a commit-pinned raw URL where possible
-- [ ] Session evidence for new consoles, controllers and games on new platforms
+- [ ] Session evidence for every added or source-changed game or emulator plugin, and for new controllers
 - [ ] Icons, covers and layouts are placeholders, not upstream artwork
 - [ ] `CHANGELOG.md` updated under `Unreleased`
 

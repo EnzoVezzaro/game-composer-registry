@@ -24,6 +24,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+from check_registration import fingerprint  # noqa: E402
 HERE = Path(__file__).resolve().parent
 URL_RE = re.compile(r"http://127\.0\.0\.1:\d+/")
 SEQ = ["start", "start", "south", "east", "dpad-right", "dpad-down", "west", "north", "start"]
@@ -82,7 +84,8 @@ def main(argv: list[str] | None = None) -> int:
         platform = by_id[console]["platform"]
         name = f"kr2-{n:02d}-{console}"[:48]
         rec = {"session": n, "sandbox": name, "consoleId": console, "gameId": game, "controllerId": controller,
-               "platform": platform, "start": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+               "platform": platform, "start": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+               "registration": {"game": fingerprint(by_id[game]), "console": fingerprint(by_id[console])}}
         base = {"dataDir": str(data), "cacheDir": str(cache), "registryUrl": registry_url}
         created = api.request("sandbox.create", {**base, "name": name, "consoleId": console,
                                                   "gameId": game, "controllerId": controller})
